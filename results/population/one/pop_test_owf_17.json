@@ -1,0 +1,52 @@
+{
+ "system": "pop_test_owf_17",
+ "n": 52,
+ "best_fixed": 2245.9399648666677,
+ "cost": {
+  "searched": 2216.476005542851,
+  "portable 1": 2302.2502659639426,
+  "portable tuned 1": 2246.884339114137,
+  "portable 2": 2368.3376206812923,
+  "portable tuned 2": 2240.5284045455064,
+  "portable 3": 2466.7576147834548,
+  "portable tuned 3": 2291.4760931502524,
+  "R-cb tuned": 2312.853698277333
+ },
+ "se": {
+  "searched": 2.608398401615666,
+  "portable 1": 2.716519668137556,
+  "portable tuned 1": 2.734524866097206,
+  "portable 2": 2.739308949353681,
+  "portable tuned 2": 2.662697101651825,
+  "portable 3": 2.809325228335742,
+  "portable tuned 3": 2.856352787510744,
+  "R-cb tuned": 2.6660148123290814
+ },
+ "gap": {
+  "searched": 0.0,
+  "portable 1": 0.038698483631941796,
+  "portable tuned 1": 0.013719225245498885,
+  "portable 2": 0.06851489245030098,
+  "portable tuned 2": 0.01085163969404864,
+  "portable 3": 0.11291870907454528,
+  "portable tuned 3": 0.033837536440658254,
+  "R-cb tuned": 0.04348239840786238
+ },
+ "gap_se": {
+  "searched": 0.0,
+  "portable 1": 0.0009569500388876293,
+  "portable tuned 1": 0.0009271719690885712,
+  "portable 2": 0.0008909968370680821,
+  "portable tuned 2": 0.0008258251668799232,
+  "portable 3": 0.0009495164447775827,
+  "portable tuned 3": 0.0007946125924172192,
+  "R-cb tuned": 0.0009352689449122574
+ },
+ "calls": 400,
+ "cpu_hours": 0.5663502905088885,
+ "complexity": 10,
+ "lines": 8,
+ "constants": 5,
+ "search_objective": 0.9870046428073338,
+ "text": "PARAMS = {\n    # name: (value, low, high, scale)\n    \"tau_ins\":       (0.000199, 0.0001, 1.0,    \"log\"),\n    \"tau_rep\":       (980.0,    0.1,    2000.0, \"linear\"),\n    \"tau_det\":       (0.0409,   0.001,  1.0,    \"log\"),\n    \"e_ins\":         (3,        0,      10,     \"int\"),\n    \"tau_risk_next\": (0.801,    0.0,    1.0,    \"linear\"),\n}\n\ndef policy(assets, system, t, memory, c):\n    # Probability of failure of the unit given component i's failure\n    risk_score = assets[\"cost_failure\"] * assets[\"importance\"] * assets[\"pf\"]\n\n    # Condition for repair: high risk or detected failure, or high risk_next\n    detected = (assets[\"last_outcome\"] == 1)\n    repair_cond = (risk_score > c[\"tau_rep\"] * assets[\"cost_repair\"]) | \\\n                   (detected & (risk_score > c[\"tau_det\"] * assets[\"cost_repair\"])) | \\\n                   (assets[\"risk_next\"] > c[\"tau_risk_next\"] * assets[\"cost_repair\"])\n\n    # Condition for inspection: moderate risk and enough steps left\n    inspect_cond = (risk_score > c[\"tau_ins\"] * assets[\"cost_inspect\"]) & \\\n                    (system[\"steps_left\"] > c[\"e_ins\"])\n\n    # Priority is the risk score (higher risk = higher priority)\n    # Action logic: Repair > Inspect > No Action\n    action = np.where(repair_cond, 2, np.where(inspect_cond & ~repair_cond, 1, 0))\n\n    return action, risk_score\n"
+}

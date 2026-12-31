@@ -1,0 +1,34 @@
+\begin{table}[tbp]
+\centering
+\caption{Normalized cost on the 50 unseen systems. Bold marks the lowest normalized cost in each column}
+\label{tab:unseen}
+\begin{tabular}{@{}l@{\hspace{9pt}}c@{\hspace{9pt}}c@{\hspace{9pt}}c@{\hspace{9pt}}c@{\hspace{9pt}}c@{\hspace{9pt}}c@{\hspace{9pt}}c@{}}
+\toprule
+ & & $k$-out- & Wind & & & & Saving \\
+Rule & All & of-$n$ & farm & Small & Medium & Large & (\%) \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Portable rule}} \\
+\hspace{0.6em}Seed 1 & \textbf{1.070} & 1.102 & \textbf{1.039} & 1.087 & 1.065 & 1.057 & 7.5 [4.6, 10.5] \\
+\hspace{0.6em}Seed 2 & \textbf{1.070} & 1.078 & 1.063 & \textbf{1.064} & 1.094 & \textbf{1.054} & 7.5 [5.1, 9.9] \\
+\hspace{0.6em}Seed 3 & 1.087 & \textbf{1.077} & 1.097 & 1.100 & \textbf{1.058} & 1.103 & 6.0 [3.1, 8.9] \\
+\hspace{0.6em}Mean of the seeds & 1.076 & 1.086 & 1.066 & 1.084 & 1.072 & 1.071 & 7.0 [4.5, 9.5] \\
+\hspace{0.6em}Printed rule (Seed 3, pruned) & 1.090 & 1.082 & 1.098 & 1.101 & \textbf{1.058} & 1.109 & 5.8 [2.8, 8.8] \\
+\multicolumn{8}{@{}l}{\textit{Genetic programming}} \\
+\hspace{0.6em}Seed 1 & 1.136 & 1.129 & 1.143 & 1.116 & 1.141 & 1.153 & 1.8 [$-$1.7, 5.0] \\
+\hspace{0.6em}Seed 2 & 1.100 & 1.136 & 1.064 & 1.105 & 1.111 & 1.084 & 4.9 [2.2, 7.6] \\
+\hspace{0.6em}Seed 3 & 1.094 & 1.128 & 1.060 & 1.088 & 1.107 & 1.088 & 5.4 [2.9, 8.0] \\
+\hspace{0.6em}Mean of the seeds & 1.110 & 1.131 & 1.089 & 1.103 & 1.120 & 1.108 & 4.1 [1.4, 6.6] \\
+\multicolumn{8}{@{}l}{\textit{Hand-written rules}} \\
+\hspace{0.6em}Cost-benefit, limited inspections & 1.157 & 1.178 & 1.136 & 1.129 & 1.169 & 1.176 & -- \\
+\hspace{0.6em}Cost-benefit & 1.167 & 1.175 & 1.159 & 1.139 & 1.181 & 1.184 & $-$0.8 [$-$2.0, 0.1] \\
+\hspace{0.6em}Cost-benefit, shared risk & 1.173 & 1.185 & 1.161 & 1.168 & 1.144 & 1.208 & $-$1.4 [$-$4.0, 0.8] \\
+\hspace{0.6em}Risk-threshold & 1.210 & 1.270 & 1.150 & 1.348 & 1.144 & 1.121 & $-$4.6 [$-$16.7, 3.2] \\
+\hspace{0.6em}Belief-threshold & 2.328 & 3.084 & 1.573 & 2.019 & 2.355 & 2.650 & $-$101.2 [$-$143.3, $-$64.1] \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\noindent\begin{minipage}{\textwidth}
+\textit{\textbf{Note:} Saving is the reduction of the mean normalized cost relative to the cost-benefit rule with limited inspections, the best hand-written rule, with its 95\% interval.}
+\end{minipage}
+\end{table}

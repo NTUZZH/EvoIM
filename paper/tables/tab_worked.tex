@@ -1,0 +1,31 @@
+\begin{table}[tbp]
+\centering
+\caption{Decisions of the printed rule in two unseen systems, in the cost units of the benchmark}
+\label{tab:worked}
+\begin{tabular}{@{}lrrrrrrl@{}}
+\toprule
+ & $p_i$ & \multicolumn{2}{c}{Repair} & \multicolumn{3}{c}{Inspection} & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}
+Component & (\%) & Gain & Required & Value & Limit & Surplus & Action \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{17-out-of-18 system, Step 12; prices: repair 20, inspection 0.48, campaign 3.05}} \\
+Component 1 & 0.57 & 17.1 & 80.6 & 24.9 & 2.4 & 20.0 & Inspect \\
+Component 4 & 6.8 & 107.5 & 78.5 & 53.8 & 2.4 & -- & Repair \\
+Component 12 & 0.53 & 5.5 & 76.4 & 23.7 & 2.4 & 18.8 & Inspect \\
+Each of the other 15 & 0.016 & 0.2 & 78.1 & 2.1 & 2.4 & 0.0 & None \\
+\multicolumn{6}{@{}l}{Sum of the surpluses (limit for opening a campaign: 9.4)} & 38.8 & \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Wind farm with two turbines, Step 8; prices: repair 10 and 30, inspection 0.23 and 1.15, campaign 7.10}} \\
+Turbine 1, Level 1 & 0.033 & 38.1 & 39.0 & 21.2 & 1.2 & 18.9 & Inspect \\
+Turbine 1, Level 2 & 1.8 & 43.8 & 30.6 & 33.1 & 5.9 & -- & Repair \\
+Turbine 2, Level 1 & 0.0018 & $-$0.1 & 39.1 & 3.3 & 1.2 & 1.0 & Inspect \\
+Turbine 2, Level 2 & 0.0059 & 5.9 & 30.0 & 3.5 & 5.9 & 0.0 & None \\
+\multicolumn{6}{@{}l}{Sum of the surpluses (limit for opening a campaign: 16.2)} & 19.9 & \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\noindent\begin{minipage}{\textwidth}
+\textit{\textbf{Note:} Gain is the gain of a repair after the discount by rank. Required is the gain that a repair must exceed, 3.91 times the repair price (1 at Level 2 of a turbine) plus 0.473 times the shared risk. Value is the inspection value plus half of the risk of waiting, and Limit is 5.1 times the inspection price. Surplus is the value above 10.2 times the inspection price. Pairs of prices refer to Levels 1 and 2.}
+\end{minipage}
+\end{table}

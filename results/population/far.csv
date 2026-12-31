@@ -1,0 +1,1301 @@
+rule,system,family,subset,n,campaign,normalized,b
+R-raw,far_struct_uc_00,struct_uc,size,131,False,3.33042,50.9561
+R-raw,far_struct_uc_01,struct_uc,size,117,True,1.51634,98.3814
+R-raw,far_struct_uc_02,struct_uc,size,123,False,2.72151,99.5139
+R-raw,far_struct_uc_03,struct_uc,size,172,True,7.88007,328.187
+R-raw,far_struct_uc_04,struct_uc,inspect,66,False,13.6699,481.088
+R-raw,far_struct_uc_05,struct_uc,inspect,6,True,1.11013,14.2674
+R-raw,far_struct_uc_06,struct_uc,inspect,4,False,2.49976,8.09503
+R-raw,far_struct_uc_07,struct_uc,failure,6,True,3.41984,5.52297
+R-raw,far_struct_uc_08,struct_uc,failure,14,False,12.2226,149.43
+R-raw,far_struct_uc_09,struct_uc,failure,4,True,1.20693,12.6927
+R-raw,far_struct_uc_10,struct_uc,campaign,7,True,1.80784,8.94105
+R-raw,far_struct_uc_11,struct_uc,campaign,14,True,2.4169,330.694
+R-raw,far_struct_uc_12,struct_uc,campaign,25,True,2.50268,92.6413
+R-raw,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+R-raw,far_struct_uc_14,struct_uc,speed,15,False,1.04972,152.616
+R-raw,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+R-raw,far_struct_uc_16,struct_uc,speed,3,False,1.13738,22.9763
+R-raw,far_struct_uc_17,struct_uc,detection,10,True,1.12408,62.583
+R-raw,far_struct_uc_18,struct_uc,detection,56,False,2.43592,56.5218
+R-raw,far_struct_uc_19,struct_uc,detection,40,True,1.85786,262.08
+R-raw,far_struct_uc_20,struct_uc,far,112,True,1,429.549
+R-raw,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+R-raw,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+R-raw,far_struct_uc_23,struct_uc,far,198,True,1.31537,669.123
+R-raw,far_struct_uc_24,struct_uc,far,149,True,4.96006,1080.46
+R-raw,far_owf_00,owf,size,108,False,1.39445,1850.11
+R-raw,far_owf_01,owf,size,186,True,2.01574,3693.64
+R-raw,far_owf_02,owf,size,116,False,1.23201,5761.61
+R-raw,far_owf_03,owf,size,190,True,1.41361,2650.5
+R-raw,far_owf_04,owf,inspect,18,False,1.06209,165.319
+R-raw,far_owf_05,owf,inspect,4,True,1.71223,92.1806
+R-raw,far_owf_06,owf,inspect,12,False,1.15717,239.702
+R-raw,far_owf_07,owf,failure,22,True,2.32675,1278.62
+R-raw,far_owf_08,owf,failure,76,False,1.06611,215.325
+R-raw,far_owf_09,owf,failure,6,True,2.52889,628.455
+R-raw,far_owf_10,owf,campaign,76,True,2.48374,2384.67
+R-raw,far_owf_11,owf,campaign,16,True,1.83504,283.179
+R-raw,far_owf_12,owf,campaign,4,True,1.85148,92.3887
+R-raw,far_owf_13,owf,speed,76,True,1.84154,401.174
+R-raw,far_owf_14,owf,speed,20,False,1.86339,1942.07
+R-raw,far_owf_15,owf,speed,44,True,1.35564,180.158
+R-raw,far_owf_16,owf,speed,18,False,1.69521,1356.96
+R-raw,far_owf_17,owf,detection,44,True,1.39106,411.028
+R-raw,far_owf_18,owf,detection,12,False,1.43038,231.964
+R-raw,far_owf_19,owf,detection,52,True,1.55467,744.815
+R-raw,far_owf_20,owf,far,152,True,2.60697,21548.5
+R-raw,far_owf_21,owf,far,184,True,1,256.706
+R-raw,far_owf_22,owf,far,156,True,1.37372,3819.12
+R-raw,far_owf_23,owf,far,178,True,3.32526,98290.3
+R-raw,far_owf_24,owf,far,188,True,1.3241,5595.88
+R-money,far_struct_uc_00,struct_uc,size,131,False,1.64431,50.9561
+R-money,far_struct_uc_01,struct_uc,size,117,True,1.05455,98.3814
+R-money,far_struct_uc_02,struct_uc,size,123,False,1.45047,99.5139
+R-money,far_struct_uc_03,struct_uc,size,172,True,1.4675,328.187
+R-money,far_struct_uc_04,struct_uc,inspect,66,False,1.33967,481.088
+R-money,far_struct_uc_05,struct_uc,inspect,6,True,1.36176,14.2674
+R-money,far_struct_uc_06,struct_uc,inspect,4,False,1.15802,8.09503
+R-money,far_struct_uc_07,struct_uc,failure,6,True,2.85454,5.52297
+R-money,far_struct_uc_08,struct_uc,failure,14,False,1.05282,149.43
+R-money,far_struct_uc_09,struct_uc,failure,4,True,1.16919,12.6927
+R-money,far_struct_uc_10,struct_uc,campaign,7,True,1.07022,8.94105
+R-money,far_struct_uc_11,struct_uc,campaign,14,True,1.33672,330.694
+R-money,far_struct_uc_12,struct_uc,campaign,25,True,1.27832,92.6413
+R-money,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+R-money,far_struct_uc_14,struct_uc,speed,15,False,1.07256,152.616
+R-money,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+R-money,far_struct_uc_16,struct_uc,speed,3,False,1.07962,22.9763
+R-money,far_struct_uc_17,struct_uc,detection,10,True,1.81491,62.583
+R-money,far_struct_uc_18,struct_uc,detection,56,False,1.77487,56.5218
+R-money,far_struct_uc_19,struct_uc,detection,40,True,1.07629,262.08
+R-money,far_struct_uc_20,struct_uc,far,112,True,1.41386,429.549
+R-money,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+R-money,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+R-money,far_struct_uc_23,struct_uc,far,198,True,1.10872,669.123
+R-money,far_struct_uc_24,struct_uc,far,149,True,2.19721,1080.46
+R-money,far_owf_00,owf,size,108,False,1.04361,1850.11
+R-money,far_owf_01,owf,size,186,True,1.03278,3693.64
+R-money,far_owf_02,owf,size,116,False,1.08215,5761.61
+R-money,far_owf_03,owf,size,190,True,1.15878,2650.5
+R-money,far_owf_04,owf,inspect,18,False,1.03357,165.319
+R-money,far_owf_05,owf,inspect,4,True,1.60218,92.1806
+R-money,far_owf_06,owf,inspect,12,False,1.19447,239.702
+R-money,far_owf_07,owf,failure,22,True,1.15707,1278.62
+R-money,far_owf_08,owf,failure,76,False,1.19226,215.325
+R-money,far_owf_09,owf,failure,6,True,1.2731,628.455
+R-money,far_owf_10,owf,campaign,76,True,1.09998,2384.67
+R-money,far_owf_11,owf,campaign,16,True,1.04896,283.179
+R-money,far_owf_12,owf,campaign,4,True,3.39948,92.3887
+R-money,far_owf_13,owf,speed,76,True,1.20797,401.174
+R-money,far_owf_14,owf,speed,20,False,1.33966,1942.07
+R-money,far_owf_15,owf,speed,44,True,1.28699,180.158
+R-money,far_owf_16,owf,speed,18,False,1.14744,1356.96
+R-money,far_owf_17,owf,detection,44,True,1.15721,411.028
+R-money,far_owf_18,owf,detection,12,False,1.1599,231.964
+R-money,far_owf_19,owf,detection,52,True,1.08284,744.815
+R-money,far_owf_20,owf,far,152,True,1.83818,21548.5
+R-money,far_owf_21,owf,far,184,True,2.22556,256.706
+R-money,far_owf_22,owf,far,156,True,1.12106,3819.12
+R-money,far_owf_23,owf,far,178,True,2.90399,98290.3
+R-money,far_owf_24,owf,far,188,True,1.08439,5595.88
+R-cb,far_struct_uc_00,struct_uc,size,131,False,2.02304,50.9561
+R-cb,far_struct_uc_01,struct_uc,size,117,True,1.27234,98.3814
+R-cb,far_struct_uc_02,struct_uc,size,123,False,1.76784,99.5139
+R-cb,far_struct_uc_03,struct_uc,size,172,True,1.91815,328.187
+R-cb,far_struct_uc_04,struct_uc,inspect,66,False,1.81402,481.088
+R-cb,far_struct_uc_05,struct_uc,inspect,6,True,1.11643,14.2674
+R-cb,far_struct_uc_06,struct_uc,inspect,4,False,1.24151,8.09503
+R-cb,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+R-cb,far_struct_uc_08,struct_uc,failure,14,False,1.11768,149.43
+R-cb,far_struct_uc_09,struct_uc,failure,4,True,1.12914,12.6927
+R-cb,far_struct_uc_10,struct_uc,campaign,7,True,1.10083,8.94105
+R-cb,far_struct_uc_11,struct_uc,campaign,14,True,1.35094,330.694
+R-cb,far_struct_uc_12,struct_uc,campaign,25,True,1.18296,92.6413
+R-cb,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+R-cb,far_struct_uc_14,struct_uc,speed,15,False,1.43739,152.616
+R-cb,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+R-cb,far_struct_uc_16,struct_uc,speed,3,False,1.0982,22.9763
+R-cb,far_struct_uc_17,struct_uc,detection,10,True,1.61712,62.583
+R-cb,far_struct_uc_18,struct_uc,detection,56,False,1.80572,56.5218
+R-cb,far_struct_uc_19,struct_uc,detection,40,True,1.01119,262.08
+R-cb,far_struct_uc_20,struct_uc,far,112,True,1,429.549
+R-cb,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+R-cb,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+R-cb,far_struct_uc_23,struct_uc,far,198,True,1.32558,669.123
+R-cb,far_struct_uc_24,struct_uc,far,149,True,1,1080.46
+R-cb,far_owf_00,owf,size,108,False,1.05898,1850.11
+R-cb,far_owf_01,owf,size,186,True,1.16743,3693.64
+R-cb,far_owf_02,owf,size,116,False,1.08011,5761.61
+R-cb,far_owf_03,owf,size,190,True,1.13333,2650.5
+R-cb,far_owf_04,owf,inspect,18,False,1.2302,165.319
+R-cb,far_owf_05,owf,inspect,4,True,1.07332,92.1806
+R-cb,far_owf_06,owf,inspect,12,False,1.14865,239.702
+R-cb,far_owf_07,owf,failure,22,True,1.37368,1278.62
+R-cb,far_owf_08,owf,failure,76,False,1.015,215.325
+R-cb,far_owf_09,owf,failure,6,True,1.40257,628.455
+R-cb,far_owf_10,owf,campaign,76,True,1.09375,2384.67
+R-cb,far_owf_11,owf,campaign,16,True,1.13728,283.179
+R-cb,far_owf_12,owf,campaign,4,True,1.33829,92.3887
+R-cb,far_owf_13,owf,speed,76,True,1.11468,401.174
+R-cb,far_owf_14,owf,speed,20,False,1.37347,1942.07
+R-cb,far_owf_15,owf,speed,44,True,1.21984,180.158
+R-cb,far_owf_16,owf,speed,18,False,1.35983,1356.96
+R-cb,far_owf_17,owf,detection,44,True,1.01573,411.028
+R-cb,far_owf_18,owf,detection,12,False,1.17002,231.964
+R-cb,far_owf_19,owf,detection,52,True,1.09452,744.815
+R-cb,far_owf_20,owf,far,152,True,1.35349,21548.5
+R-cb,far_owf_21,owf,far,184,True,1,256.706
+R-cb,far_owf_22,owf,far,156,True,1.05495,3819.12
+R-cb,far_owf_23,owf,far,178,True,1.25475,98290.3
+R-cb,far_owf_24,owf,far,188,True,1.1441,5595.88
+R-cb+cap,far_struct_uc_00,struct_uc,size,131,False,1.99422,50.9561
+R-cb+cap,far_struct_uc_01,struct_uc,size,117,True,1.1525,98.3814
+R-cb+cap,far_struct_uc_02,struct_uc,size,123,False,1.74734,99.5139
+R-cb+cap,far_struct_uc_03,struct_uc,size,172,True,1.89561,328.187
+R-cb+cap,far_struct_uc_04,struct_uc,inspect,66,False,1.81491,481.088
+R-cb+cap,far_struct_uc_05,struct_uc,inspect,6,True,1.0819,14.2674
+R-cb+cap,far_struct_uc_06,struct_uc,inspect,4,False,1.24614,8.09503
+R-cb+cap,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+R-cb+cap,far_struct_uc_08,struct_uc,failure,14,False,1.12068,149.43
+R-cb+cap,far_struct_uc_09,struct_uc,failure,4,True,1.089,12.6927
+R-cb+cap,far_struct_uc_10,struct_uc,campaign,7,True,1.09201,8.94105
+R-cb+cap,far_struct_uc_11,struct_uc,campaign,14,True,1.10297,330.694
+R-cb+cap,far_struct_uc_12,struct_uc,campaign,25,True,1.18007,92.6413
+R-cb+cap,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+R-cb+cap,far_struct_uc_14,struct_uc,speed,15,False,1.43739,152.616
+R-cb+cap,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+R-cb+cap,far_struct_uc_16,struct_uc,speed,3,False,1.09504,22.9763
+R-cb+cap,far_struct_uc_17,struct_uc,detection,10,True,1.11155,62.583
+R-cb+cap,far_struct_uc_18,struct_uc,detection,56,False,1.85053,56.5218
+R-cb+cap,far_struct_uc_19,struct_uc,detection,40,True,1.00777,262.08
+R-cb+cap,far_struct_uc_20,struct_uc,far,112,True,1,429.549
+R-cb+cap,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+R-cb+cap,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+R-cb+cap,far_struct_uc_23,struct_uc,far,198,True,1.26095,669.123
+R-cb+cap,far_struct_uc_24,struct_uc,far,149,True,1,1080.46
+R-cb+cap,far_owf_00,owf,size,108,False,1.05898,1850.11
+R-cb+cap,far_owf_01,owf,size,186,True,1.1674,3693.64
+R-cb+cap,far_owf_02,owf,size,116,False,1.08011,5761.61
+R-cb+cap,far_owf_03,owf,size,190,True,1.12567,2650.5
+R-cb+cap,far_owf_04,owf,inspect,18,False,1.2302,165.319
+R-cb+cap,far_owf_05,owf,inspect,4,True,1.2493,92.1806
+R-cb+cap,far_owf_06,owf,inspect,12,False,1.14865,239.702
+R-cb+cap,far_owf_07,owf,failure,22,True,1.42326,1278.62
+R-cb+cap,far_owf_08,owf,failure,76,False,1.015,215.325
+R-cb+cap,far_owf_09,owf,failure,6,True,1.40257,628.455
+R-cb+cap,far_owf_10,owf,campaign,76,True,1.09384,2384.67
+R-cb+cap,far_owf_11,owf,campaign,16,True,1.13466,283.179
+R-cb+cap,far_owf_12,owf,campaign,4,True,1.33829,92.3887
+R-cb+cap,far_owf_13,owf,speed,76,True,1.04835,401.174
+R-cb+cap,far_owf_14,owf,speed,20,False,1.3792,1942.07
+R-cb+cap,far_owf_15,owf,speed,44,True,1.06294,180.158
+R-cb+cap,far_owf_16,owf,speed,18,False,1.35983,1356.96
+R-cb+cap,far_owf_17,owf,detection,44,True,1.0153,411.028
+R-cb+cap,far_owf_18,owf,detection,12,False,1.17002,231.964
+R-cb+cap,far_owf_19,owf,detection,52,True,1.09149,744.815
+R-cb+cap,far_owf_20,owf,far,152,True,1.35349,21548.5
+R-cb+cap,far_owf_21,owf,far,184,True,1,256.706
+R-cb+cap,far_owf_22,owf,far,156,True,1.05522,3819.12
+R-cb+cap,far_owf_23,owf,far,178,True,1.25475,98290.3
+R-cb+cap,far_owf_24,owf,far,188,True,1.14426,5595.88
+belief Haiku 1,far_struct_uc_00,struct_uc,size,131,False,1.14905,50.9561
+belief Haiku 1,far_struct_uc_01,struct_uc,size,117,True,1.0554,98.3814
+belief Haiku 1,far_struct_uc_02,struct_uc,size,123,False,1.25082,99.5139
+belief Haiku 1,far_struct_uc_03,struct_uc,size,172,True,1.64089,328.187
+belief Haiku 1,far_struct_uc_04,struct_uc,inspect,66,False,1.63512,481.088
+belief Haiku 1,far_struct_uc_05,struct_uc,inspect,6,True,1.40742,14.2674
+belief Haiku 1,far_struct_uc_06,struct_uc,inspect,4,False,1.51508,8.09503
+belief Haiku 1,far_struct_uc_07,struct_uc,failure,6,True,2.57619,5.52297
+belief Haiku 1,far_struct_uc_08,struct_uc,failure,14,False,1.30395,149.43
+belief Haiku 1,far_struct_uc_09,struct_uc,failure,4,True,1.35445,12.6927
+belief Haiku 1,far_struct_uc_10,struct_uc,campaign,7,True,1.17437,8.94105
+belief Haiku 1,far_struct_uc_11,struct_uc,campaign,14,True,1.37167,330.694
+belief Haiku 1,far_struct_uc_12,struct_uc,campaign,25,True,1.37711,92.6413
+belief Haiku 1,far_struct_uc_13,struct_uc,speed,90,True,2.25029,8.16516
+belief Haiku 1,far_struct_uc_14,struct_uc,speed,15,False,1.47309,152.616
+belief Haiku 1,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+belief Haiku 1,far_struct_uc_16,struct_uc,speed,3,False,1.11442,22.9763
+belief Haiku 1,far_struct_uc_17,struct_uc,detection,10,True,1.24429,62.583
+belief Haiku 1,far_struct_uc_18,struct_uc,detection,56,False,1.35185,56.5218
+belief Haiku 1,far_struct_uc_19,struct_uc,detection,40,True,1.13154,262.08
+belief Haiku 1,far_struct_uc_20,struct_uc,far,112,True,1.94614,429.549
+belief Haiku 1,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+belief Haiku 1,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+belief Haiku 1,far_struct_uc_23,struct_uc,far,198,True,1.2474,669.123
+belief Haiku 1,far_struct_uc_24,struct_uc,far,149,True,5.67685,1080.46
+belief Haiku 1,far_owf_00,owf,size,108,False,1.06974,1850.11
+belief Haiku 1,far_owf_01,owf,size,186,True,1.35053,3693.64
+belief Haiku 1,far_owf_02,owf,size,116,False,1.11908,5761.61
+belief Haiku 1,far_owf_03,owf,size,190,True,1.19054,2650.5
+belief Haiku 1,far_owf_04,owf,inspect,18,False,2.31314,165.319
+belief Haiku 1,far_owf_05,owf,inspect,4,True,1.3841,92.1806
+belief Haiku 1,far_owf_06,owf,inspect,12,False,1.46185,239.702
+belief Haiku 1,far_owf_07,owf,failure,22,True,1.36499,1278.62
+belief Haiku 1,far_owf_08,owf,failure,76,False,2.81722,215.325
+belief Haiku 1,far_owf_09,owf,failure,6,True,1.4819,628.455
+belief Haiku 1,far_owf_10,owf,campaign,76,True,1.37298,2384.67
+belief Haiku 1,far_owf_11,owf,campaign,16,True,1.15322,283.179
+belief Haiku 1,far_owf_12,owf,campaign,4,True,1.963,92.3887
+belief Haiku 1,far_owf_13,owf,speed,76,True,1.09429,401.174
+belief Haiku 1,far_owf_14,owf,speed,20,False,1.22228,1942.07
+belief Haiku 1,far_owf_15,owf,speed,44,True,1.68781,180.158
+belief Haiku 1,far_owf_16,owf,speed,18,False,1.0721,1356.96
+belief Haiku 1,far_owf_17,owf,detection,44,True,1.42291,411.028
+belief Haiku 1,far_owf_18,owf,detection,12,False,1.20242,231.964
+belief Haiku 1,far_owf_19,owf,detection,52,True,1.23351,744.815
+belief Haiku 1,far_owf_20,owf,far,152,True,1.76721,21548.5
+belief Haiku 1,far_owf_21,owf,far,184,True,5.30349,256.706
+belief Haiku 1,far_owf_22,owf,far,156,True,1.4391,3819.12
+belief Haiku 1,far_owf_23,owf,far,178,True,2.14657,98290.3
+belief Haiku 1,far_owf_24,owf,far,188,True,1.34148,5595.88
+belief Haiku 2,far_struct_uc_00,struct_uc,size,131,False,1.83624,50.9561
+belief Haiku 2,far_struct_uc_01,struct_uc,size,117,True,1.47667,98.3814
+belief Haiku 2,far_struct_uc_02,struct_uc,size,123,False,1.90932,99.5139
+belief Haiku 2,far_struct_uc_03,struct_uc,size,172,True,1.44851,328.187
+belief Haiku 2,far_struct_uc_04,struct_uc,inspect,66,False,3.04394,481.088
+belief Haiku 2,far_struct_uc_05,struct_uc,inspect,6,True,1.27093,14.2674
+belief Haiku 2,far_struct_uc_06,struct_uc,inspect,4,False,2.03935,8.09503
+belief Haiku 2,far_struct_uc_07,struct_uc,failure,6,True,2.22483,5.52297
+belief Haiku 2,far_struct_uc_08,struct_uc,failure,14,False,2.68666,149.43
+belief Haiku 2,far_struct_uc_09,struct_uc,failure,4,True,1.17071,12.6927
+belief Haiku 2,far_struct_uc_10,struct_uc,campaign,7,True,1.24158,8.94105
+belief Haiku 2,far_struct_uc_11,struct_uc,campaign,14,True,1.41939,330.694
+belief Haiku 2,far_struct_uc_12,struct_uc,campaign,25,True,1.14136,92.6413
+belief Haiku 2,far_struct_uc_13,struct_uc,speed,90,True,7.64731,8.16516
+belief Haiku 2,far_struct_uc_14,struct_uc,speed,15,False,1.12964,152.616
+belief Haiku 2,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+belief Haiku 2,far_struct_uc_16,struct_uc,speed,3,False,1.05161,22.9763
+belief Haiku 2,far_struct_uc_17,struct_uc,detection,10,True,1.08533,62.583
+belief Haiku 2,far_struct_uc_18,struct_uc,detection,56,False,1.55326,56.5218
+belief Haiku 2,far_struct_uc_19,struct_uc,detection,40,True,1.30918,262.08
+belief Haiku 2,far_struct_uc_20,struct_uc,far,112,True,2.26628,429.549
+belief Haiku 2,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+belief Haiku 2,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+belief Haiku 2,far_struct_uc_23,struct_uc,far,198,True,1.14458,669.123
+belief Haiku 2,far_struct_uc_24,struct_uc,far,149,True,2.20735,1080.46
+belief Haiku 2,far_owf_00,owf,size,108,False,1.15558,1850.11
+belief Haiku 2,far_owf_01,owf,size,186,True,1.12249,3693.64
+belief Haiku 2,far_owf_02,owf,size,116,False,1.21396,5761.61
+belief Haiku 2,far_owf_03,owf,size,190,True,1.29234,2650.5
+belief Haiku 2,far_owf_04,owf,inspect,18,False,2.83032,165.319
+belief Haiku 2,far_owf_05,owf,inspect,4,True,1.55785,92.1806
+belief Haiku 2,far_owf_06,owf,inspect,12,False,1.70301,239.702
+belief Haiku 2,far_owf_07,owf,failure,22,True,1.35522,1278.62
+belief Haiku 2,far_owf_08,owf,failure,76,False,3.1401,215.325
+belief Haiku 2,far_owf_09,owf,failure,6,True,1.40541,628.455
+belief Haiku 2,far_owf_10,owf,campaign,76,True,1.14958,2384.67
+belief Haiku 2,far_owf_11,owf,campaign,16,True,1.25433,283.179
+belief Haiku 2,far_owf_12,owf,campaign,4,True,3.18857,92.3887
+belief Haiku 2,far_owf_13,owf,speed,76,True,1.72526,401.174
+belief Haiku 2,far_owf_14,owf,speed,20,False,1.3655,1942.07
+belief Haiku 2,far_owf_15,owf,speed,44,True,2.14764,180.158
+belief Haiku 2,far_owf_16,owf,speed,18,False,1.30152,1356.96
+belief Haiku 2,far_owf_17,owf,detection,44,True,1.44101,411.028
+belief Haiku 2,far_owf_18,owf,detection,12,False,1.1743,231.964
+belief Haiku 2,far_owf_19,owf,detection,52,True,1.09922,744.815
+belief Haiku 2,far_owf_20,owf,far,152,True,1.85719,21548.5
+belief Haiku 2,far_owf_21,owf,far,184,True,15.7191,256.706
+belief Haiku 2,far_owf_22,owf,far,156,True,1.16226,3819.12
+belief Haiku 2,far_owf_23,owf,far,178,True,1.87942,98290.3
+belief Haiku 2,far_owf_24,owf,far,188,True,1.1041,5595.88
+belief Haiku 3,far_struct_uc_00,struct_uc,size,131,False,1.69011,50.9561
+belief Haiku 3,far_struct_uc_01,struct_uc,size,117,True,1.11477,98.3814
+belief Haiku 3,far_struct_uc_02,struct_uc,size,123,False,1.40773,99.5139
+belief Haiku 3,far_struct_uc_03,struct_uc,size,172,True,1.68249,328.187
+belief Haiku 3,far_struct_uc_04,struct_uc,inspect,66,False,1.82954,481.088
+belief Haiku 3,far_struct_uc_05,struct_uc,inspect,6,True,1.14687,14.2674
+belief Haiku 3,far_struct_uc_06,struct_uc,inspect,4,False,1.56343,8.09503
+belief Haiku 3,far_struct_uc_07,struct_uc,failure,6,True,2.06544,5.52297
+belief Haiku 3,far_struct_uc_08,struct_uc,failure,14,False,1.42408,149.43
+belief Haiku 3,far_struct_uc_09,struct_uc,failure,4,True,1.02717,12.6927
+belief Haiku 3,far_struct_uc_10,struct_uc,campaign,7,True,1.29327,8.94105
+belief Haiku 3,far_struct_uc_11,struct_uc,campaign,14,True,1.09773,330.694
+belief Haiku 3,far_struct_uc_12,struct_uc,campaign,25,True,1.37479,92.6413
+belief Haiku 3,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+belief Haiku 3,far_struct_uc_14,struct_uc,speed,15,False,1.40022,152.616
+belief Haiku 3,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+belief Haiku 3,far_struct_uc_16,struct_uc,speed,3,False,1.08477,22.9763
+belief Haiku 3,far_struct_uc_17,struct_uc,detection,10,True,1.0875,62.583
+belief Haiku 3,far_struct_uc_18,struct_uc,detection,56,False,1.52763,56.5218
+belief Haiku 3,far_struct_uc_19,struct_uc,detection,40,True,1.03976,262.08
+belief Haiku 3,far_struct_uc_20,struct_uc,far,112,True,1.67366,429.549
+belief Haiku 3,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+belief Haiku 3,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+belief Haiku 3,far_struct_uc_23,struct_uc,far,198,True,1.10778,669.123
+belief Haiku 3,far_struct_uc_24,struct_uc,far,149,True,2.33743,1080.46
+belief Haiku 3,far_owf_00,owf,size,108,False,1.02238,1850.11
+belief Haiku 3,far_owf_01,owf,size,186,True,1.08979,3693.64
+belief Haiku 3,far_owf_02,owf,size,116,False,1.19095,5761.61
+belief Haiku 3,far_owf_03,owf,size,190,True,1.11674,2650.5
+belief Haiku 3,far_owf_04,owf,inspect,18,False,2.26746,165.319
+belief Haiku 3,far_owf_05,owf,inspect,4,True,1.37998,92.1806
+belief Haiku 3,far_owf_06,owf,inspect,12,False,1.57089,239.702
+belief Haiku 3,far_owf_07,owf,failure,22,True,1.28021,1278.62
+belief Haiku 3,far_owf_08,owf,failure,76,False,2.85055,215.325
+belief Haiku 3,far_owf_09,owf,failure,6,True,1.48042,628.455
+belief Haiku 3,far_owf_10,owf,campaign,76,True,1.28188,2384.67
+belief Haiku 3,far_owf_11,owf,campaign,16,True,1.08079,283.179
+belief Haiku 3,far_owf_12,owf,campaign,4,True,2.76654,92.3887
+belief Haiku 3,far_owf_13,owf,speed,76,True,1.13529,401.174
+belief Haiku 3,far_owf_14,owf,speed,20,False,1.28187,1942.07
+belief Haiku 3,far_owf_15,owf,speed,44,True,1.40234,180.158
+belief Haiku 3,far_owf_16,owf,speed,18,False,1.17353,1356.96
+belief Haiku 3,far_owf_17,owf,detection,44,True,1.32365,411.028
+belief Haiku 3,far_owf_18,owf,detection,12,False,1.13511,231.964
+belief Haiku 3,far_owf_19,owf,detection,52,True,1.2301,744.815
+belief Haiku 3,far_owf_20,owf,far,152,True,2.46269,21548.5
+belief Haiku 3,far_owf_21,owf,far,184,True,4.8911,256.706
+belief Haiku 3,far_owf_22,owf,far,156,True,1.16088,3819.12
+belief Haiku 3,far_owf_23,owf,far,178,True,3.6557,98290.3
+belief Haiku 3,far_owf_24,owf,far,188,True,1.18318,5595.88
+cost Haiku 1,far_struct_uc_00,struct_uc,size,131,False,1.8454,50.9561
+cost Haiku 1,far_struct_uc_01,struct_uc,size,117,True,1.17724,98.3814
+cost Haiku 1,far_struct_uc_02,struct_uc,size,123,False,1.67717,99.5139
+cost Haiku 1,far_struct_uc_03,struct_uc,size,172,True,1.46135,328.187
+cost Haiku 1,far_struct_uc_04,struct_uc,inspect,66,False,1.31197,481.088
+cost Haiku 1,far_struct_uc_05,struct_uc,inspect,6,True,1.19972,14.2674
+cost Haiku 1,far_struct_uc_06,struct_uc,inspect,4,False,0.98064,8.09503
+cost Haiku 1,far_struct_uc_07,struct_uc,failure,6,True,1.78071,5.52297
+cost Haiku 1,far_struct_uc_08,struct_uc,failure,14,False,1.0044,149.43
+cost Haiku 1,far_struct_uc_09,struct_uc,failure,4,True,1.02052,12.6927
+cost Haiku 1,far_struct_uc_10,struct_uc,campaign,7,True,0.955641,8.94105
+cost Haiku 1,far_struct_uc_11,struct_uc,campaign,14,True,1.03188,330.694
+cost Haiku 1,far_struct_uc_12,struct_uc,campaign,25,True,1.13351,92.6413
+cost Haiku 1,far_struct_uc_13,struct_uc,speed,90,True,2.96815,8.16516
+cost Haiku 1,far_struct_uc_14,struct_uc,speed,15,False,1.10919,152.616
+cost Haiku 1,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost Haiku 1,far_struct_uc_16,struct_uc,speed,3,False,1.03849,22.9763
+cost Haiku 1,far_struct_uc_17,struct_uc,detection,10,True,1.36128,62.583
+cost Haiku 1,far_struct_uc_18,struct_uc,detection,56,False,1.82911,56.5218
+cost Haiku 1,far_struct_uc_19,struct_uc,detection,40,True,1.11521,262.08
+cost Haiku 1,far_struct_uc_20,struct_uc,far,112,True,1.39976,429.549
+cost Haiku 1,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost Haiku 1,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost Haiku 1,far_struct_uc_23,struct_uc,far,198,True,1.1498,669.123
+cost Haiku 1,far_struct_uc_24,struct_uc,far,149,True,2.02281,1080.46
+cost Haiku 1,far_owf_00,owf,size,108,False,1.03596,1850.11
+cost Haiku 1,far_owf_01,owf,size,186,True,0.985084,3693.64
+cost Haiku 1,far_owf_02,owf,size,116,False,1.06011,5761.61
+cost Haiku 1,far_owf_03,owf,size,190,True,1.04923,2650.5
+cost Haiku 1,far_owf_04,owf,inspect,18,False,1.10261,165.319
+cost Haiku 1,far_owf_05,owf,inspect,4,True,1.30786,92.1806
+cost Haiku 1,far_owf_06,owf,inspect,12,False,1.06756,239.702
+cost Haiku 1,far_owf_07,owf,failure,22,True,1.04533,1278.62
+cost Haiku 1,far_owf_08,owf,failure,76,False,1.09502,215.325
+cost Haiku 1,far_owf_09,owf,failure,6,True,1.14276,628.455
+cost Haiku 1,far_owf_10,owf,campaign,76,True,1.05658,2384.67
+cost Haiku 1,far_owf_11,owf,campaign,16,True,0.988705,283.179
+cost Haiku 1,far_owf_12,owf,campaign,4,True,1.88193,92.3887
+cost Haiku 1,far_owf_13,owf,speed,76,True,1.06766,401.174
+cost Haiku 1,far_owf_14,owf,speed,20,False,1.14284,1942.07
+cost Haiku 1,far_owf_15,owf,speed,44,True,1.13942,180.158
+cost Haiku 1,far_owf_16,owf,speed,18,False,1.10215,1356.96
+cost Haiku 1,far_owf_17,owf,detection,44,True,1.03225,411.028
+cost Haiku 1,far_owf_18,owf,detection,12,False,1.17632,231.964
+cost Haiku 1,far_owf_19,owf,detection,52,True,1.0334,744.815
+cost Haiku 1,far_owf_20,owf,far,152,True,1.32413,21548.5
+cost Haiku 1,far_owf_21,owf,far,184,True,1.44998,256.706
+cost Haiku 1,far_owf_22,owf,far,156,True,1.02768,3819.12
+cost Haiku 1,far_owf_23,owf,far,178,True,1.1176,98290.3
+cost Haiku 1,far_owf_24,owf,far,188,True,1.00827,5595.88
+cost Haiku 2,far_struct_uc_00,struct_uc,size,131,False,1.46184,50.9561
+cost Haiku 2,far_struct_uc_01,struct_uc,size,117,True,1.08621,98.3814
+cost Haiku 2,far_struct_uc_02,struct_uc,size,123,False,1.274,99.5139
+cost Haiku 2,far_struct_uc_03,struct_uc,size,172,True,1.34541,328.187
+cost Haiku 2,far_struct_uc_04,struct_uc,inspect,66,False,1.19851,481.088
+cost Haiku 2,far_struct_uc_05,struct_uc,inspect,6,True,1.10884,14.2674
+cost Haiku 2,far_struct_uc_06,struct_uc,inspect,4,False,1.20354,8.09503
+cost Haiku 2,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+cost Haiku 2,far_struct_uc_08,struct_uc,failure,14,False,1.06147,149.43
+cost Haiku 2,far_struct_uc_09,struct_uc,failure,4,True,1.04923,12.6927
+cost Haiku 2,far_struct_uc_10,struct_uc,campaign,7,True,1.06361,8.94105
+cost Haiku 2,far_struct_uc_11,struct_uc,campaign,14,True,1.26562,330.694
+cost Haiku 2,far_struct_uc_12,struct_uc,campaign,25,True,0.993494,92.6413
+cost Haiku 2,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+cost Haiku 2,far_struct_uc_14,struct_uc,speed,15,False,1.17505,152.616
+cost Haiku 2,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost Haiku 2,far_struct_uc_16,struct_uc,speed,3,False,1.10696,22.9763
+cost Haiku 2,far_struct_uc_17,struct_uc,detection,10,True,1.40292,62.583
+cost Haiku 2,far_struct_uc_18,struct_uc,detection,56,False,1.58034,56.5218
+cost Haiku 2,far_struct_uc_19,struct_uc,detection,40,True,1.13821,262.08
+cost Haiku 2,far_struct_uc_20,struct_uc,far,112,True,1,429.549
+cost Haiku 2,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost Haiku 2,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost Haiku 2,far_struct_uc_23,struct_uc,far,198,True,1.18927,669.123
+cost Haiku 2,far_struct_uc_24,struct_uc,far,149,True,1.55066,1080.46
+cost Haiku 2,far_owf_00,owf,size,108,False,1.03555,1850.11
+cost Haiku 2,far_owf_01,owf,size,186,True,1.20846,3693.64
+cost Haiku 2,far_owf_02,owf,size,116,False,1.02153,5761.61
+cost Haiku 2,far_owf_03,owf,size,190,True,1.06987,2650.5
+cost Haiku 2,far_owf_04,owf,inspect,18,False,1.52048,165.319
+cost Haiku 2,far_owf_05,owf,inspect,4,True,1.33937,92.1806
+cost Haiku 2,far_owf_06,owf,inspect,12,False,1.4146,239.702
+cost Haiku 2,far_owf_07,owf,failure,22,True,1.06111,1278.62
+cost Haiku 2,far_owf_08,owf,failure,76,False,1.015,215.325
+cost Haiku 2,far_owf_09,owf,failure,6,True,1.14689,628.455
+cost Haiku 2,far_owf_10,owf,campaign,76,True,0.979228,2384.67
+cost Haiku 2,far_owf_11,owf,campaign,16,True,0.9883,283.179
+cost Haiku 2,far_owf_12,owf,campaign,4,True,1.34386,92.3887
+cost Haiku 2,far_owf_13,owf,speed,76,True,1.0229,401.174
+cost Haiku 2,far_owf_14,owf,speed,20,False,1.31135,1942.07
+cost Haiku 2,far_owf_15,owf,speed,44,True,1.05294,180.158
+cost Haiku 2,far_owf_16,owf,speed,18,False,1.00802,1356.96
+cost Haiku 2,far_owf_17,owf,detection,44,True,1.00203,411.028
+cost Haiku 2,far_owf_18,owf,detection,12,False,1.06567,231.964
+cost Haiku 2,far_owf_19,owf,detection,52,True,1.05091,744.815
+cost Haiku 2,far_owf_20,owf,far,152,True,1.15785,21548.5
+cost Haiku 2,far_owf_21,owf,far,184,True,1,256.706
+cost Haiku 2,far_owf_22,owf,far,156,True,1.12342,3819.12
+cost Haiku 2,far_owf_23,owf,far,178,True,1.06316,98290.3
+cost Haiku 2,far_owf_24,owf,far,188,True,1.15634,5595.88
+cost Haiku 3,far_struct_uc_00,struct_uc,size,131,False,1.61539,50.9561
+cost Haiku 3,far_struct_uc_01,struct_uc,size,117,True,0.99001,98.3814
+cost Haiku 3,far_struct_uc_02,struct_uc,size,123,False,1.21437,99.5139
+cost Haiku 3,far_struct_uc_03,struct_uc,size,172,True,1.23376,328.187
+cost Haiku 3,far_struct_uc_04,struct_uc,inspect,66,False,1.2644,481.088
+cost Haiku 3,far_struct_uc_05,struct_uc,inspect,6,True,1.13557,14.2674
+cost Haiku 3,far_struct_uc_06,struct_uc,inspect,4,False,1.19546,8.09503
+cost Haiku 3,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+cost Haiku 3,far_struct_uc_08,struct_uc,failure,14,False,1.0209,149.43
+cost Haiku 3,far_struct_uc_09,struct_uc,failure,4,True,1.02703,12.6927
+cost Haiku 3,far_struct_uc_10,struct_uc,campaign,7,True,0.978323,8.94105
+cost Haiku 3,far_struct_uc_11,struct_uc,campaign,14,True,1.0086,330.694
+cost Haiku 3,far_struct_uc_12,struct_uc,campaign,25,True,1.03278,92.6413
+cost Haiku 3,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+cost Haiku 3,far_struct_uc_14,struct_uc,speed,15,False,1.29223,152.616
+cost Haiku 3,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost Haiku 3,far_struct_uc_16,struct_uc,speed,3,False,1.0972,22.9763
+cost Haiku 3,far_struct_uc_17,struct_uc,detection,10,True,1.15986,62.583
+cost Haiku 3,far_struct_uc_18,struct_uc,detection,56,False,1.67308,56.5218
+cost Haiku 3,far_struct_uc_19,struct_uc,detection,40,True,1.15491,262.08
+cost Haiku 3,far_struct_uc_20,struct_uc,far,112,True,1,429.549
+cost Haiku 3,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost Haiku 3,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost Haiku 3,far_struct_uc_23,struct_uc,far,198,True,0.990975,669.123
+cost Haiku 3,far_struct_uc_24,struct_uc,far,149,True,1.06271,1080.46
+cost Haiku 3,far_owf_00,owf,size,108,False,1.09622,1850.11
+cost Haiku 3,far_owf_01,owf,size,186,True,1.03174,3693.64
+cost Haiku 3,far_owf_02,owf,size,116,False,1.12557,5761.61
+cost Haiku 3,far_owf_03,owf,size,190,True,1.09872,2650.5
+cost Haiku 3,far_owf_04,owf,inspect,18,False,1.2302,165.319
+cost Haiku 3,far_owf_05,owf,inspect,4,True,1.37759,92.1806
+cost Haiku 3,far_owf_06,owf,inspect,12,False,1.26046,239.702
+cost Haiku 3,far_owf_07,owf,failure,22,True,1.08324,1278.62
+cost Haiku 3,far_owf_08,owf,failure,76,False,1.015,215.325
+cost Haiku 3,far_owf_09,owf,failure,6,True,1.06096,628.455
+cost Haiku 3,far_owf_10,owf,campaign,76,True,0.990745,2384.67
+cost Haiku 3,far_owf_11,owf,campaign,16,True,1.02366,283.179
+cost Haiku 3,far_owf_12,owf,campaign,4,True,1.33829,92.3887
+cost Haiku 3,far_owf_13,owf,speed,76,True,1.04254,401.174
+cost Haiku 3,far_owf_14,owf,speed,20,False,1.23221,1942.07
+cost Haiku 3,far_owf_15,owf,speed,44,True,1.05508,180.158
+cost Haiku 3,far_owf_16,owf,speed,18,False,1.04931,1356.96
+cost Haiku 3,far_owf_17,owf,detection,44,True,1.12227,411.028
+cost Haiku 3,far_owf_18,owf,detection,12,False,1.14389,231.964
+cost Haiku 3,far_owf_19,owf,detection,52,True,1.05656,744.815
+cost Haiku 3,far_owf_20,owf,far,152,True,1.45152,21548.5
+cost Haiku 3,far_owf_21,owf,far,184,True,1,256.706
+cost Haiku 3,far_owf_22,owf,far,156,True,1.08492,3819.12
+cost Haiku 3,far_owf_23,owf,far,178,True,1.15358,98290.3
+cost Haiku 3,far_owf_24,owf,far,188,True,1.08608,5595.88
+cost Sonnet 1,far_struct_uc_00,struct_uc,size,131,False,1.28191,50.9561
+cost Sonnet 1,far_struct_uc_01,struct_uc,size,117,True,0.986459,98.3814
+cost Sonnet 1,far_struct_uc_02,struct_uc,size,123,False,1.2065,99.5139
+cost Sonnet 1,far_struct_uc_03,struct_uc,size,172,True,1.20984,328.187
+cost Sonnet 1,far_struct_uc_04,struct_uc,inspect,66,False,1.05739,481.088
+cost Sonnet 1,far_struct_uc_05,struct_uc,inspect,6,True,1.0514,14.2674
+cost Sonnet 1,far_struct_uc_06,struct_uc,inspect,4,False,1.04304,8.09503
+cost Sonnet 1,far_struct_uc_07,struct_uc,failure,6,True,1.6698,5.52297
+cost Sonnet 1,far_struct_uc_08,struct_uc,failure,14,False,1.04148,149.43
+cost Sonnet 1,far_struct_uc_09,struct_uc,failure,4,True,1.02644,12.6927
+cost Sonnet 1,far_struct_uc_10,struct_uc,campaign,7,True,0.941907,8.94105
+cost Sonnet 1,far_struct_uc_11,struct_uc,campaign,14,True,1.06841,330.694
+cost Sonnet 1,far_struct_uc_12,struct_uc,campaign,25,True,1.10346,92.6413
+cost Sonnet 1,far_struct_uc_13,struct_uc,speed,90,True,2.55135,8.16516
+cost Sonnet 1,far_struct_uc_14,struct_uc,speed,15,False,1.13131,152.616
+cost Sonnet 1,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost Sonnet 1,far_struct_uc_16,struct_uc,speed,3,False,1.22578,22.9763
+cost Sonnet 1,far_struct_uc_17,struct_uc,detection,10,True,1.20819,62.583
+cost Sonnet 1,far_struct_uc_18,struct_uc,detection,56,False,1.62423,56.5218
+cost Sonnet 1,far_struct_uc_19,struct_uc,detection,40,True,1.25352,262.08
+cost Sonnet 1,far_struct_uc_20,struct_uc,far,112,True,1.48716,429.549
+cost Sonnet 1,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost Sonnet 1,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost Sonnet 1,far_struct_uc_23,struct_uc,far,198,True,0.966927,669.123
+cost Sonnet 1,far_struct_uc_24,struct_uc,far,149,True,2.63606,1080.46
+cost Sonnet 1,far_owf_00,owf,size,108,False,1.01449,1850.11
+cost Sonnet 1,far_owf_01,owf,size,186,True,1.0025,3693.64
+cost Sonnet 1,far_owf_02,owf,size,116,False,0.999052,5761.61
+cost Sonnet 1,far_owf_03,owf,size,190,True,1.02969,2650.5
+cost Sonnet 1,far_owf_04,owf,inspect,18,False,1.03243,165.319
+cost Sonnet 1,far_owf_05,owf,inspect,4,True,1.00945,92.1806
+cost Sonnet 1,far_owf_06,owf,inspect,12,False,1.28336,239.702
+cost Sonnet 1,far_owf_07,owf,failure,22,True,1.0413,1278.62
+cost Sonnet 1,far_owf_08,owf,failure,76,False,1.10631,215.325
+cost Sonnet 1,far_owf_09,owf,failure,6,True,1.14749,628.455
+cost Sonnet 1,far_owf_10,owf,campaign,76,True,1.01848,2384.67
+cost Sonnet 1,far_owf_11,owf,campaign,16,True,1.03244,283.179
+cost Sonnet 1,far_owf_12,owf,campaign,4,True,1.24857,92.3887
+cost Sonnet 1,far_owf_13,owf,speed,76,True,1.00517,401.174
+cost Sonnet 1,far_owf_14,owf,speed,20,False,1.27789,1942.07
+cost Sonnet 1,far_owf_15,owf,speed,44,True,1.0204,180.158
+cost Sonnet 1,far_owf_16,owf,speed,18,False,1.02784,1356.96
+cost Sonnet 1,far_owf_17,owf,detection,44,True,1.15467,411.028
+cost Sonnet 1,far_owf_18,owf,detection,12,False,1.06489,231.964
+cost Sonnet 1,far_owf_19,owf,detection,52,True,1.0722,744.815
+cost Sonnet 1,far_owf_20,owf,far,152,True,1.07411,21548.5
+cost Sonnet 1,far_owf_21,owf,far,184,True,1,256.706
+cost Sonnet 1,far_owf_22,owf,far,156,True,1.03618,3819.12
+cost Sonnet 1,far_owf_23,owf,far,178,True,1.1176,98290.3
+cost Sonnet 1,far_owf_24,owf,far,188,True,0.985963,5595.88
+cost Sonnet 1 pruned,far_struct_uc_00,struct_uc,size,131,False,1.32729,50.9561
+cost Sonnet 1 pruned,far_struct_uc_01,struct_uc,size,117,True,0.966876,98.3814
+cost Sonnet 1 pruned,far_struct_uc_02,struct_uc,size,123,False,1.19306,99.5139
+cost Sonnet 1 pruned,far_struct_uc_03,struct_uc,size,172,True,1.14389,328.187
+cost Sonnet 1 pruned,far_struct_uc_04,struct_uc,inspect,66,False,1.04567,481.088
+cost Sonnet 1 pruned,far_struct_uc_05,struct_uc,inspect,6,True,1.0514,14.2674
+cost Sonnet 1 pruned,far_struct_uc_06,struct_uc,inspect,4,False,1.0328,8.09503
+cost Sonnet 1 pruned,far_struct_uc_07,struct_uc,failure,6,True,1.6698,5.52297
+cost Sonnet 1 pruned,far_struct_uc_08,struct_uc,failure,14,False,1.04797,149.43
+cost Sonnet 1 pruned,far_struct_uc_09,struct_uc,failure,4,True,1.02593,12.6927
+cost Sonnet 1 pruned,far_struct_uc_10,struct_uc,campaign,7,True,0.996119,8.94105
+cost Sonnet 1 pruned,far_struct_uc_11,struct_uc,campaign,14,True,1.01409,330.694
+cost Sonnet 1 pruned,far_struct_uc_12,struct_uc,campaign,25,True,1.09927,92.6413
+cost Sonnet 1 pruned,far_struct_uc_13,struct_uc,speed,90,True,2.18143,8.16516
+cost Sonnet 1 pruned,far_struct_uc_14,struct_uc,speed,15,False,1.18826,152.616
+cost Sonnet 1 pruned,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost Sonnet 1 pruned,far_struct_uc_16,struct_uc,speed,3,False,1.26231,22.9763
+cost Sonnet 1 pruned,far_struct_uc_17,struct_uc,detection,10,True,1.19178,62.583
+cost Sonnet 1 pruned,far_struct_uc_18,struct_uc,detection,56,False,1.89294,56.5218
+cost Sonnet 1 pruned,far_struct_uc_19,struct_uc,detection,40,True,1.20179,262.08
+cost Sonnet 1 pruned,far_struct_uc_20,struct_uc,far,112,True,1.56753,429.549
+cost Sonnet 1 pruned,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost Sonnet 1 pruned,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost Sonnet 1 pruned,far_struct_uc_23,struct_uc,far,198,True,0.976764,669.123
+cost Sonnet 1 pruned,far_struct_uc_24,struct_uc,far,149,True,2.73564,1080.46
+cost Sonnet 1 pruned,far_owf_00,owf,size,108,False,1.01449,1850.11
+cost Sonnet 1 pruned,far_owf_01,owf,size,186,True,1.01503,3693.64
+cost Sonnet 1 pruned,far_owf_02,owf,size,116,False,0.999052,5761.61
+cost Sonnet 1 pruned,far_owf_03,owf,size,190,True,1.02643,2650.5
+cost Sonnet 1 pruned,far_owf_04,owf,inspect,18,False,1.03243,165.319
+cost Sonnet 1 pruned,far_owf_05,owf,inspect,4,True,0.999736,92.1806
+cost Sonnet 1 pruned,far_owf_06,owf,inspect,12,False,1.28336,239.702
+cost Sonnet 1 pruned,far_owf_07,owf,failure,22,True,1.0465,1278.62
+cost Sonnet 1 pruned,far_owf_08,owf,failure,76,False,1.10456,215.325
+cost Sonnet 1 pruned,far_owf_09,owf,failure,6,True,1.14749,628.455
+cost Sonnet 1 pruned,far_owf_10,owf,campaign,76,True,1.01931,2384.67
+cost Sonnet 1 pruned,far_owf_11,owf,campaign,16,True,1.04056,283.179
+cost Sonnet 1 pruned,far_owf_12,owf,campaign,4,True,1.24857,92.3887
+cost Sonnet 1 pruned,far_owf_13,owf,speed,76,True,1.00979,401.174
+cost Sonnet 1 pruned,far_owf_14,owf,speed,20,False,1.27789,1942.07
+cost Sonnet 1 pruned,far_owf_15,owf,speed,44,True,1.01976,180.158
+cost Sonnet 1 pruned,far_owf_16,owf,speed,18,False,1.02784,1356.96
+cost Sonnet 1 pruned,far_owf_17,owf,detection,44,True,1.07809,411.028
+cost Sonnet 1 pruned,far_owf_18,owf,detection,12,False,1.06489,231.964
+cost Sonnet 1 pruned,far_owf_19,owf,detection,52,True,1.07637,744.815
+cost Sonnet 1 pruned,far_owf_20,owf,far,152,True,1.07411,21548.5
+cost Sonnet 1 pruned,far_owf_21,owf,far,184,True,1,256.706
+cost Sonnet 1 pruned,far_owf_22,owf,far,156,True,1.04832,3819.12
+cost Sonnet 1 pruned,far_owf_23,owf,far,178,True,1.1176,98290.3
+cost Sonnet 1 pruned,far_owf_24,owf,far,188,True,0.988515,5595.88
+cost Sonnet 2,far_struct_uc_00,struct_uc,size,131,False,1.5787,50.9561
+cost Sonnet 2,far_struct_uc_01,struct_uc,size,117,True,0.973001,98.3814
+cost Sonnet 2,far_struct_uc_02,struct_uc,size,123,False,1.36769,99.5139
+cost Sonnet 2,far_struct_uc_03,struct_uc,size,172,True,1.28477,328.187
+cost Sonnet 2,far_struct_uc_04,struct_uc,inspect,66,False,1.18195,481.088
+cost Sonnet 2,far_struct_uc_05,struct_uc,inspect,6,True,1.00561,14.2674
+cost Sonnet 2,far_struct_uc_06,struct_uc,inspect,4,False,1.00421,8.09503
+cost Sonnet 2,far_struct_uc_07,struct_uc,failure,6,True,1.55737,5.52297
+cost Sonnet 2,far_struct_uc_08,struct_uc,failure,14,False,1.02202,149.43
+cost Sonnet 2,far_struct_uc_09,struct_uc,failure,4,True,1.13805,12.6927
+cost Sonnet 2,far_struct_uc_10,struct_uc,campaign,7,True,0.943934,8.94105
+cost Sonnet 2,far_struct_uc_11,struct_uc,campaign,14,True,1.04322,330.694
+cost Sonnet 2,far_struct_uc_12,struct_uc,campaign,25,True,1.10428,92.6413
+cost Sonnet 2,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+cost Sonnet 2,far_struct_uc_14,struct_uc,speed,15,False,1.07134,152.616
+cost Sonnet 2,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost Sonnet 2,far_struct_uc_16,struct_uc,speed,3,False,1.15911,22.9763
+cost Sonnet 2,far_struct_uc_17,struct_uc,detection,10,True,1.24592,62.583
+cost Sonnet 2,far_struct_uc_18,struct_uc,detection,56,False,1.886,56.5218
+cost Sonnet 2,far_struct_uc_19,struct_uc,detection,40,True,1.14466,262.08
+cost Sonnet 2,far_struct_uc_20,struct_uc,far,112,True,1.35928,429.549
+cost Sonnet 2,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost Sonnet 2,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost Sonnet 2,far_struct_uc_23,struct_uc,far,198,True,1.01501,669.123
+cost Sonnet 2,far_struct_uc_24,struct_uc,far,149,True,2.48687,1080.46
+cost Sonnet 2,far_owf_00,owf,size,108,False,1.07682,1850.11
+cost Sonnet 2,far_owf_01,owf,size,186,True,1.04672,3693.64
+cost Sonnet 2,far_owf_02,owf,size,116,False,1.03857,5761.61
+cost Sonnet 2,far_owf_03,owf,size,190,True,1.09143,2650.5
+cost Sonnet 2,far_owf_04,owf,inspect,18,False,1.0417,165.319
+cost Sonnet 2,far_owf_05,owf,inspect,4,True,1.1374,92.1806
+cost Sonnet 2,far_owf_06,owf,inspect,12,False,1.14865,239.702
+cost Sonnet 2,far_owf_07,owf,failure,22,True,1.09212,1278.62
+cost Sonnet 2,far_owf_08,owf,failure,76,False,1.05664,215.325
+cost Sonnet 2,far_owf_09,owf,failure,6,True,1.41918,628.455
+cost Sonnet 2,far_owf_10,owf,campaign,76,True,1.05861,2384.67
+cost Sonnet 2,far_owf_11,owf,campaign,16,True,1.0181,283.179
+cost Sonnet 2,far_owf_12,owf,campaign,4,True,1.44165,92.3887
+cost Sonnet 2,far_owf_13,owf,speed,76,True,1.09426,401.174
+cost Sonnet 2,far_owf_14,owf,speed,20,False,1.16101,1942.07
+cost Sonnet 2,far_owf_15,owf,speed,44,True,0.992793,180.158
+cost Sonnet 2,far_owf_16,owf,speed,18,False,1.00931,1356.96
+cost Sonnet 2,far_owf_17,owf,detection,44,True,1.03191,411.028
+cost Sonnet 2,far_owf_18,owf,detection,12,False,1.10223,231.964
+cost Sonnet 2,far_owf_19,owf,detection,52,True,1.02645,744.815
+cost Sonnet 2,far_owf_20,owf,far,152,True,1.31751,21548.5
+cost Sonnet 2,far_owf_21,owf,far,184,True,1.27607,256.706
+cost Sonnet 2,far_owf_22,owf,far,156,True,0.997906,3819.12
+cost Sonnet 2,far_owf_23,owf,far,178,True,1.21412,98290.3
+cost Sonnet 2,far_owf_24,owf,far,188,True,1.02529,5595.88
+cost Sonnet 2 pruned,far_struct_uc_00,struct_uc,size,131,False,1.39494,50.9561
+cost Sonnet 2 pruned,far_struct_uc_01,struct_uc,size,117,True,0.981173,98.3814
+cost Sonnet 2 pruned,far_struct_uc_02,struct_uc,size,123,False,1.21023,99.5139
+cost Sonnet 2 pruned,far_struct_uc_03,struct_uc,size,172,True,1.28079,328.187
+cost Sonnet 2 pruned,far_struct_uc_04,struct_uc,inspect,66,False,1.18383,481.088
+cost Sonnet 2 pruned,far_struct_uc_05,struct_uc,inspect,6,True,1.00343,14.2674
+cost Sonnet 2 pruned,far_struct_uc_06,struct_uc,inspect,4,False,0.980484,8.09503
+cost Sonnet 2 pruned,far_struct_uc_07,struct_uc,failure,6,True,1.55737,5.52297
+cost Sonnet 2 pruned,far_struct_uc_08,struct_uc,failure,14,False,1.02665,149.43
+cost Sonnet 2 pruned,far_struct_uc_09,struct_uc,failure,4,True,1.13847,12.6927
+cost Sonnet 2 pruned,far_struct_uc_10,struct_uc,campaign,7,True,0.9125,8.94105
+cost Sonnet 2 pruned,far_struct_uc_11,struct_uc,campaign,14,True,1.047,330.694
+cost Sonnet 2 pruned,far_struct_uc_12,struct_uc,campaign,25,True,1.02041,92.6413
+cost Sonnet 2 pruned,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+cost Sonnet 2 pruned,far_struct_uc_14,struct_uc,speed,15,False,1.0953,152.616
+cost Sonnet 2 pruned,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost Sonnet 2 pruned,far_struct_uc_16,struct_uc,speed,3,False,1.12778,22.9763
+cost Sonnet 2 pruned,far_struct_uc_17,struct_uc,detection,10,True,1.25167,62.583
+cost Sonnet 2 pruned,far_struct_uc_18,struct_uc,detection,56,False,1.69453,56.5218
+cost Sonnet 2 pruned,far_struct_uc_19,struct_uc,detection,40,True,1.16124,262.08
+cost Sonnet 2 pruned,far_struct_uc_20,struct_uc,far,112,True,1.36527,429.549
+cost Sonnet 2 pruned,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost Sonnet 2 pruned,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost Sonnet 2 pruned,far_struct_uc_23,struct_uc,far,198,True,1.01615,669.123
+cost Sonnet 2 pruned,far_struct_uc_24,struct_uc,far,149,True,2.51085,1080.46
+cost Sonnet 2 pruned,far_owf_00,owf,size,108,False,1.05413,1850.11
+cost Sonnet 2 pruned,far_owf_01,owf,size,186,True,1.04814,3693.64
+cost Sonnet 2 pruned,far_owf_02,owf,size,116,False,1.01026,5761.61
+cost Sonnet 2 pruned,far_owf_03,owf,size,190,True,1.09245,2650.5
+cost Sonnet 2 pruned,far_owf_04,owf,inspect,18,False,1.03243,165.319
+cost Sonnet 2 pruned,far_owf_05,owf,inspect,4,True,1.15764,92.1806
+cost Sonnet 2 pruned,far_owf_06,owf,inspect,12,False,1.06756,239.702
+cost Sonnet 2 pruned,far_owf_07,owf,failure,22,True,1.06073,1278.62
+cost Sonnet 2 pruned,far_owf_08,owf,failure,76,False,1.0565,215.325
+cost Sonnet 2 pruned,far_owf_09,owf,failure,6,True,1.40212,628.455
+cost Sonnet 2 pruned,far_owf_10,owf,campaign,76,True,1.0654,2384.67
+cost Sonnet 2 pruned,far_owf_11,owf,campaign,16,True,1.04661,283.179
+cost Sonnet 2 pruned,far_owf_12,owf,campaign,4,True,1.50861,92.3887
+cost Sonnet 2 pruned,far_owf_13,owf,speed,76,True,1.10056,401.174
+cost Sonnet 2 pruned,far_owf_14,owf,speed,20,False,1.14625,1942.07
+cost Sonnet 2 pruned,far_owf_15,owf,speed,44,True,0.993372,180.158
+cost Sonnet 2 pruned,far_owf_16,owf,speed,18,False,1.02242,1356.96
+cost Sonnet 2 pruned,far_owf_17,owf,detection,44,True,1.04369,411.028
+cost Sonnet 2 pruned,far_owf_18,owf,detection,12,False,1.1218,231.964
+cost Sonnet 2 pruned,far_owf_19,owf,detection,52,True,1.02977,744.815
+cost Sonnet 2 pruned,far_owf_20,owf,far,152,True,1.46282,21548.5
+cost Sonnet 2 pruned,far_owf_21,owf,far,184,True,1.43683,256.706
+cost Sonnet 2 pruned,far_owf_22,owf,far,156,True,1.00283,3819.12
+cost Sonnet 2 pruned,far_owf_23,owf,far,178,True,1.21412,98290.3
+cost Sonnet 2 pruned,far_owf_24,owf,far,188,True,1.02528,5595.88
+cost Sonnet 3,far_struct_uc_00,struct_uc,size,131,False,1.17119,50.9561
+cost Sonnet 3,far_struct_uc_01,struct_uc,size,117,True,0.969503,98.3814
+cost Sonnet 3,far_struct_uc_02,struct_uc,size,123,False,1.06964,99.5139
+cost Sonnet 3,far_struct_uc_03,struct_uc,size,172,True,1.28862,328.187
+cost Sonnet 3,far_struct_uc_04,struct_uc,inspect,66,False,1.11214,481.088
+cost Sonnet 3,far_struct_uc_05,struct_uc,inspect,6,True,1.1126,14.2674
+cost Sonnet 3,far_struct_uc_06,struct_uc,inspect,4,False,0.980808,8.09503
+cost Sonnet 3,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+cost Sonnet 3,far_struct_uc_08,struct_uc,failure,14,False,1.01205,149.43
+cost Sonnet 3,far_struct_uc_09,struct_uc,failure,4,True,1.01384,12.6927
+cost Sonnet 3,far_struct_uc_10,struct_uc,campaign,7,True,0.862307,8.94105
+cost Sonnet 3,far_struct_uc_11,struct_uc,campaign,14,True,1.09526,330.694
+cost Sonnet 3,far_struct_uc_12,struct_uc,campaign,25,True,1.01595,92.6413
+cost Sonnet 3,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+cost Sonnet 3,far_struct_uc_14,struct_uc,speed,15,False,1.66167,152.616
+cost Sonnet 3,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost Sonnet 3,far_struct_uc_16,struct_uc,speed,3,False,1.10602,22.9763
+cost Sonnet 3,far_struct_uc_17,struct_uc,detection,10,True,1.27871,62.583
+cost Sonnet 3,far_struct_uc_18,struct_uc,detection,56,False,1.33994,56.5218
+cost Sonnet 3,far_struct_uc_19,struct_uc,detection,40,True,1.24335,262.08
+cost Sonnet 3,far_struct_uc_20,struct_uc,far,112,True,1,429.549
+cost Sonnet 3,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost Sonnet 3,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost Sonnet 3,far_struct_uc_23,struct_uc,far,198,True,1.06812,669.123
+cost Sonnet 3,far_struct_uc_24,struct_uc,far,149,True,1.02722,1080.46
+cost Sonnet 3,far_owf_00,owf,size,108,False,1.09387,1850.11
+cost Sonnet 3,far_owf_01,owf,size,186,True,0.97796,3693.64
+cost Sonnet 3,far_owf_02,owf,size,116,False,1.14394,5761.61
+cost Sonnet 3,far_owf_03,owf,size,190,True,1.06412,2650.5
+cost Sonnet 3,far_owf_04,owf,inspect,18,False,1.2302,165.319
+cost Sonnet 3,far_owf_05,owf,inspect,4,True,1.23063,92.1806
+cost Sonnet 3,far_owf_06,owf,inspect,12,False,1.60181,239.702
+cost Sonnet 3,far_owf_07,owf,failure,22,True,1.06681,1278.62
+cost Sonnet 3,far_owf_08,owf,failure,76,False,1.015,215.325
+cost Sonnet 3,far_owf_09,owf,failure,6,True,1.27925,628.455
+cost Sonnet 3,far_owf_10,owf,campaign,76,True,1.08099,2384.67
+cost Sonnet 3,far_owf_11,owf,campaign,16,True,0.976538,283.179
+cost Sonnet 3,far_owf_12,owf,campaign,4,True,1.33829,92.3887
+cost Sonnet 3,far_owf_13,owf,speed,76,True,1.01892,401.174
+cost Sonnet 3,far_owf_14,owf,speed,20,False,1.19063,1942.07
+cost Sonnet 3,far_owf_15,owf,speed,44,True,1.04606,180.158
+cost Sonnet 3,far_owf_16,owf,speed,18,False,1.06243,1356.96
+cost Sonnet 3,far_owf_17,owf,detection,44,True,1.0149,411.028
+cost Sonnet 3,far_owf_18,owf,detection,12,False,1.0839,231.964
+cost Sonnet 3,far_owf_19,owf,detection,52,True,1.01081,744.815
+cost Sonnet 3,far_owf_20,owf,far,152,True,1.58803,21548.5
+cost Sonnet 3,far_owf_21,owf,far,184,True,1,256.706
+cost Sonnet 3,far_owf_22,owf,far,156,True,1.00545,3819.12
+cost Sonnet 3,far_owf_23,owf,far,178,True,1.28511,98290.3
+cost Sonnet 3,far_owf_24,owf,far,188,True,0.970907,5595.88
+cost Sonnet 3 pruned,far_struct_uc_00,struct_uc,size,131,False,1.17185,50.9561
+cost Sonnet 3 pruned,far_struct_uc_01,struct_uc,size,117,True,0.969705,98.3814
+cost Sonnet 3 pruned,far_struct_uc_02,struct_uc,size,123,False,1.07158,99.5139
+cost Sonnet 3 pruned,far_struct_uc_03,struct_uc,size,172,True,1.28835,328.187
+cost Sonnet 3 pruned,far_struct_uc_04,struct_uc,inspect,66,False,1.11228,481.088
+cost Sonnet 3 pruned,far_struct_uc_05,struct_uc,inspect,6,True,1.1126,14.2674
+cost Sonnet 3 pruned,far_struct_uc_06,struct_uc,inspect,4,False,0.980735,8.09503
+cost Sonnet 3 pruned,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+cost Sonnet 3 pruned,far_struct_uc_08,struct_uc,failure,14,False,1.01267,149.43
+cost Sonnet 3 pruned,far_struct_uc_09,struct_uc,failure,4,True,1.01124,12.6927
+cost Sonnet 3 pruned,far_struct_uc_10,struct_uc,campaign,7,True,0.870798,8.94105
+cost Sonnet 3 pruned,far_struct_uc_11,struct_uc,campaign,14,True,1.14064,330.694
+cost Sonnet 3 pruned,far_struct_uc_12,struct_uc,campaign,25,True,1.0318,92.6413
+cost Sonnet 3 pruned,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+cost Sonnet 3 pruned,far_struct_uc_14,struct_uc,speed,15,False,1.92648,152.616
+cost Sonnet 3 pruned,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost Sonnet 3 pruned,far_struct_uc_16,struct_uc,speed,3,False,1.1062,22.9763
+cost Sonnet 3 pruned,far_struct_uc_17,struct_uc,detection,10,True,1.28674,62.583
+cost Sonnet 3 pruned,far_struct_uc_18,struct_uc,detection,56,False,1.3709,56.5218
+cost Sonnet 3 pruned,far_struct_uc_19,struct_uc,detection,40,True,1.25103,262.08
+cost Sonnet 3 pruned,far_struct_uc_20,struct_uc,far,112,True,1,429.549
+cost Sonnet 3 pruned,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost Sonnet 3 pruned,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost Sonnet 3 pruned,far_struct_uc_23,struct_uc,far,198,True,1.06752,669.123
+cost Sonnet 3 pruned,far_struct_uc_24,struct_uc,far,149,True,1.02764,1080.46
+cost Sonnet 3 pruned,far_owf_00,owf,size,108,False,1.09387,1850.11
+cost Sonnet 3 pruned,far_owf_01,owf,size,186,True,0.977976,3693.64
+cost Sonnet 3 pruned,far_owf_02,owf,size,116,False,1.14394,5761.61
+cost Sonnet 3 pruned,far_owf_03,owf,size,190,True,1.06412,2650.5
+cost Sonnet 3 pruned,far_owf_04,owf,inspect,18,False,1.2302,165.319
+cost Sonnet 3 pruned,far_owf_05,owf,inspect,4,True,1.24836,92.1806
+cost Sonnet 3 pruned,far_owf_06,owf,inspect,12,False,1.60181,239.702
+cost Sonnet 3 pruned,far_owf_07,owf,failure,22,True,1.07074,1278.62
+cost Sonnet 3 pruned,far_owf_08,owf,failure,76,False,1.015,215.325
+cost Sonnet 3 pruned,far_owf_09,owf,failure,6,True,1.28575,628.455
+cost Sonnet 3 pruned,far_owf_10,owf,campaign,76,True,1.08141,2384.67
+cost Sonnet 3 pruned,far_owf_11,owf,campaign,16,True,0.976914,283.179
+cost Sonnet 3 pruned,far_owf_12,owf,campaign,4,True,1.33829,92.3887
+cost Sonnet 3 pruned,far_owf_13,owf,speed,76,True,1.01892,401.174
+cost Sonnet 3 pruned,far_owf_14,owf,speed,20,False,1.1749,1942.07
+cost Sonnet 3 pruned,far_owf_15,owf,speed,44,True,1.04606,180.158
+cost Sonnet 3 pruned,far_owf_16,owf,speed,18,False,1.06243,1356.96
+cost Sonnet 3 pruned,far_owf_17,owf,detection,44,True,1.0149,411.028
+cost Sonnet 3 pruned,far_owf_18,owf,detection,12,False,1.0839,231.964
+cost Sonnet 3 pruned,far_owf_19,owf,detection,52,True,1.00747,744.815
+cost Sonnet 3 pruned,far_owf_20,owf,far,152,True,1.58848,21548.5
+cost Sonnet 3 pruned,far_owf_21,owf,far,184,True,1,256.706
+cost Sonnet 3 pruned,far_owf_22,owf,far,156,True,1.00525,3819.12
+cost Sonnet 3 pruned,far_owf_23,owf,far,178,True,1.28511,98290.3
+cost Sonnet 3 pruned,far_owf_24,owf,far,188,True,0.969535,5595.88
+cost GP small grammar 1,far_struct_uc_00,struct_uc,size,131,False,2.0231,50.9561
+cost GP small grammar 1,far_struct_uc_01,struct_uc,size,117,True,1.14802,98.3814
+cost GP small grammar 1,far_struct_uc_02,struct_uc,size,123,False,1.76796,99.5139
+cost GP small grammar 1,far_struct_uc_03,struct_uc,size,172,True,1.92101,328.187
+cost GP small grammar 1,far_struct_uc_04,struct_uc,inspect,66,False,1.8156,481.088
+cost GP small grammar 1,far_struct_uc_05,struct_uc,inspect,6,True,1.08186,14.2674
+cost GP small grammar 1,far_struct_uc_06,struct_uc,inspect,4,False,1.24624,8.09503
+cost GP small grammar 1,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+cost GP small grammar 1,far_struct_uc_08,struct_uc,failure,14,False,1.12141,149.43
+cost GP small grammar 1,far_struct_uc_09,struct_uc,failure,4,True,1.089,12.6927
+cost GP small grammar 1,far_struct_uc_10,struct_uc,campaign,7,True,1.10077,8.94105
+cost GP small grammar 1,far_struct_uc_11,struct_uc,campaign,14,True,1.05939,330.694
+cost GP small grammar 1,far_struct_uc_12,struct_uc,campaign,25,True,1.18212,92.6413
+cost GP small grammar 1,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+cost GP small grammar 1,far_struct_uc_14,struct_uc,speed,15,False,1.43739,152.616
+cost GP small grammar 1,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost GP small grammar 1,far_struct_uc_16,struct_uc,speed,3,False,1.09541,22.9763
+cost GP small grammar 1,far_struct_uc_17,struct_uc,detection,10,True,1.06931,62.583
+cost GP small grammar 1,far_struct_uc_18,struct_uc,detection,56,False,1.88046,56.5218
+cost GP small grammar 1,far_struct_uc_19,struct_uc,detection,40,True,1.01632,262.08
+cost GP small grammar 1,far_struct_uc_20,struct_uc,far,112,True,1,429.549
+cost GP small grammar 1,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost GP small grammar 1,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost GP small grammar 1,far_struct_uc_23,struct_uc,far,198,True,1.26737,669.123
+cost GP small grammar 1,far_struct_uc_24,struct_uc,far,149,True,1,1080.46
+cost GP small grammar 1,far_owf_00,owf,size,108,False,1.05898,1850.11
+cost GP small grammar 1,far_owf_01,owf,size,186,True,1.16738,3693.64
+cost GP small grammar 1,far_owf_02,owf,size,116,False,1.08011,5761.61
+cost GP small grammar 1,far_owf_03,owf,size,190,True,1.08605,2650.5
+cost GP small grammar 1,far_owf_04,owf,inspect,18,False,1.2302,165.319
+cost GP small grammar 1,far_owf_05,owf,inspect,4,True,1.28052,92.1806
+cost GP small grammar 1,far_owf_06,owf,inspect,12,False,1.14865,239.702
+cost GP small grammar 1,far_owf_07,owf,failure,22,True,1.35787,1278.62
+cost GP small grammar 1,far_owf_08,owf,failure,76,False,1.015,215.325
+cost GP small grammar 1,far_owf_09,owf,failure,6,True,1.40396,628.455
+cost GP small grammar 1,far_owf_10,owf,campaign,76,True,1.09349,2384.67
+cost GP small grammar 1,far_owf_11,owf,campaign,16,True,1.13487,283.179
+cost GP small grammar 1,far_owf_12,owf,campaign,4,True,1.33829,92.3887
+cost GP small grammar 1,far_owf_13,owf,speed,76,True,1.02442,401.174
+cost GP small grammar 1,far_owf_14,owf,speed,20,False,1.3792,1942.07
+cost GP small grammar 1,far_owf_15,owf,speed,44,True,1.02612,180.158
+cost GP small grammar 1,far_owf_16,owf,speed,18,False,1.35983,1356.96
+cost GP small grammar 1,far_owf_17,owf,detection,44,True,1.01531,411.028
+cost GP small grammar 1,far_owf_18,owf,detection,12,False,1.17002,231.964
+cost GP small grammar 1,far_owf_19,owf,detection,52,True,1.09136,744.815
+cost GP small grammar 1,far_owf_20,owf,far,152,True,1.35349,21548.5
+cost GP small grammar 1,far_owf_21,owf,far,184,True,1,256.706
+cost GP small grammar 1,far_owf_22,owf,far,156,True,1.05524,3819.12
+cost GP small grammar 1,far_owf_23,owf,far,178,True,1.25475,98290.3
+cost GP small grammar 1,far_owf_24,owf,far,188,True,1.14705,5595.88
+cost GP 1,far_struct_uc_00,struct_uc,size,131,False,1.46936,50.9561
+cost GP 1,far_struct_uc_01,struct_uc,size,117,True,1.06273,98.3814
+cost GP 1,far_struct_uc_02,struct_uc,size,123,False,1.3247,99.5139
+cost GP 1,far_struct_uc_03,struct_uc,size,172,True,1.77373,328.187
+cost GP 1,far_struct_uc_04,struct_uc,inspect,66,False,1.34614,481.088
+cost GP 1,far_struct_uc_05,struct_uc,inspect,6,True,1.0887,14.2674
+cost GP 1,far_struct_uc_06,struct_uc,inspect,4,False,1.06905,8.09503
+cost GP 1,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+cost GP 1,far_struct_uc_08,struct_uc,failure,14,False,1.02384,149.43
+cost GP 1,far_struct_uc_09,struct_uc,failure,4,True,1.13402,12.6927
+cost GP 1,far_struct_uc_10,struct_uc,campaign,7,True,0.966614,8.94105
+cost GP 1,far_struct_uc_11,struct_uc,campaign,14,True,1.2901,330.694
+cost GP 1,far_struct_uc_12,struct_uc,campaign,25,True,1.03844,92.6413
+cost GP 1,far_struct_uc_13,struct_uc,speed,90,True,2.25466,8.16516
+cost GP 1,far_struct_uc_14,struct_uc,speed,15,False,1.21746,152.616
+cost GP 1,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost GP 1,far_struct_uc_16,struct_uc,speed,3,False,1.04262,22.9763
+cost GP 1,far_struct_uc_17,struct_uc,detection,10,True,1.6137,62.583
+cost GP 1,far_struct_uc_18,struct_uc,detection,56,False,1.55881,56.5218
+cost GP 1,far_struct_uc_19,struct_uc,detection,40,True,1.16698,262.08
+cost GP 1,far_struct_uc_20,struct_uc,far,112,True,1.50053,429.549
+cost GP 1,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost GP 1,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost GP 1,far_struct_uc_23,struct_uc,far,198,True,1.09769,669.123
+cost GP 1,far_struct_uc_24,struct_uc,far,149,True,1.94603,1080.46
+cost GP 1,far_owf_00,owf,size,108,False,1.136,1850.11
+cost GP 1,far_owf_01,owf,size,186,True,1.0243,3693.64
+cost GP 1,far_owf_02,owf,size,116,False,1.04885,5761.61
+cost GP 1,far_owf_03,owf,size,190,True,1.06734,2650.5
+cost GP 1,far_owf_04,owf,inspect,18,False,1.2302,165.319
+cost GP 1,far_owf_05,owf,inspect,4,True,1,92.1806
+cost GP 1,far_owf_06,owf,inspect,12,False,1.28336,239.702
+cost GP 1,far_owf_07,owf,failure,22,True,1.16035,1278.62
+cost GP 1,far_owf_08,owf,failure,76,False,1.015,215.325
+cost GP 1,far_owf_09,owf,failure,6,True,1.15167,628.455
+cost GP 1,far_owf_10,owf,campaign,76,True,1.03822,2384.67
+cost GP 1,far_owf_11,owf,campaign,16,True,1.03557,283.179
+cost GP 1,far_owf_12,owf,campaign,4,True,1.28299,92.3887
+cost GP 1,far_owf_13,owf,speed,76,True,1.17805,401.174
+cost GP 1,far_owf_14,owf,speed,20,False,1.21811,1942.07
+cost GP 1,far_owf_15,owf,speed,44,True,1.17816,180.158
+cost GP 1,far_owf_16,owf,speed,18,False,1.17771,1356.96
+cost GP 1,far_owf_17,owf,detection,44,True,1.06946,411.028
+cost GP 1,far_owf_18,owf,detection,12,False,1.33217,231.964
+cost GP 1,far_owf_19,owf,detection,52,True,1.02336,744.815
+cost GP 1,far_owf_20,owf,far,152,True,1.37102,21548.5
+cost GP 1,far_owf_21,owf,far,184,True,1,256.706
+cost GP 1,far_owf_22,owf,far,156,True,1.05001,3819.12
+cost GP 1,far_owf_23,owf,far,178,True,1.21135,98290.3
+cost GP 1,far_owf_24,owf,far,188,True,1.03223,5595.88
+cost GP 1 pruned,far_struct_uc_00,struct_uc,size,131,False,1.46895,50.9561
+cost GP 1 pruned,far_struct_uc_01,struct_uc,size,117,True,1.06197,98.3814
+cost GP 1 pruned,far_struct_uc_02,struct_uc,size,123,False,1.32647,99.5139
+cost GP 1 pruned,far_struct_uc_03,struct_uc,size,172,True,1.77402,328.187
+cost GP 1 pruned,far_struct_uc_04,struct_uc,inspect,66,False,1.3465,481.088
+cost GP 1 pruned,far_struct_uc_05,struct_uc,inspect,6,True,1.0887,14.2674
+cost GP 1 pruned,far_struct_uc_06,struct_uc,inspect,4,False,0.991291,8.09503
+cost GP 1 pruned,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+cost GP 1 pruned,far_struct_uc_08,struct_uc,failure,14,False,1.02366,149.43
+cost GP 1 pruned,far_struct_uc_09,struct_uc,failure,4,True,1.13402,12.6927
+cost GP 1 pruned,far_struct_uc_10,struct_uc,campaign,7,True,0.970293,8.94105
+cost GP 1 pruned,far_struct_uc_11,struct_uc,campaign,14,True,1.09792,330.694
+cost GP 1 pruned,far_struct_uc_12,struct_uc,campaign,25,True,1.037,92.6413
+cost GP 1 pruned,far_struct_uc_13,struct_uc,speed,90,True,2.35436,8.16516
+cost GP 1 pruned,far_struct_uc_14,struct_uc,speed,15,False,1.2199,152.616
+cost GP 1 pruned,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost GP 1 pruned,far_struct_uc_16,struct_uc,speed,3,False,1.04741,22.9763
+cost GP 1 pruned,far_struct_uc_17,struct_uc,detection,10,True,1.07828,62.583
+cost GP 1 pruned,far_struct_uc_18,struct_uc,detection,56,False,1.55942,56.5218
+cost GP 1 pruned,far_struct_uc_19,struct_uc,detection,40,True,1.16958,262.08
+cost GP 1 pruned,far_struct_uc_20,struct_uc,far,112,True,1.50664,429.549
+cost GP 1 pruned,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost GP 1 pruned,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost GP 1 pruned,far_struct_uc_23,struct_uc,far,198,True,1.09778,669.123
+cost GP 1 pruned,far_struct_uc_24,struct_uc,far,149,True,1.94605,1080.46
+cost GP 1 pruned,far_owf_00,owf,size,108,False,1.1358,1850.11
+cost GP 1 pruned,far_owf_01,owf,size,186,True,1.02463,3693.64
+cost GP 1 pruned,far_owf_02,owf,size,116,False,1.04885,5761.61
+cost GP 1 pruned,far_owf_03,owf,size,190,True,1.06811,2650.5
+cost GP 1 pruned,far_owf_04,owf,inspect,18,False,1.2302,165.319
+cost GP 1 pruned,far_owf_05,owf,inspect,4,True,1,92.1806
+cost GP 1 pruned,far_owf_06,owf,inspect,12,False,1.28336,239.702
+cost GP 1 pruned,far_owf_07,owf,failure,22,True,1.16295,1278.62
+cost GP 1 pruned,far_owf_08,owf,failure,76,False,1.015,215.325
+cost GP 1 pruned,far_owf_09,owf,failure,6,True,1.15097,628.455
+cost GP 1 pruned,far_owf_10,owf,campaign,76,True,1.0389,2384.67
+cost GP 1 pruned,far_owf_11,owf,campaign,16,True,1.03671,283.179
+cost GP 1 pruned,far_owf_12,owf,campaign,4,True,1.28299,92.3887
+cost GP 1 pruned,far_owf_13,owf,speed,76,True,1.17887,401.174
+cost GP 1 pruned,far_owf_14,owf,speed,20,False,1.21814,1942.07
+cost GP 1 pruned,far_owf_15,owf,speed,44,True,1.1802,180.158
+cost GP 1 pruned,far_owf_16,owf,speed,18,False,1.17841,1356.96
+cost GP 1 pruned,far_owf_17,owf,detection,44,True,1.07277,411.028
+cost GP 1 pruned,far_owf_18,owf,detection,12,False,1.34074,231.964
+cost GP 1 pruned,far_owf_19,owf,detection,52,True,1.02378,744.815
+cost GP 1 pruned,far_owf_20,owf,far,152,True,1.37102,21548.5
+cost GP 1 pruned,far_owf_21,owf,far,184,True,1,256.706
+cost GP 1 pruned,far_owf_22,owf,far,156,True,1.04987,3819.12
+cost GP 1 pruned,far_owf_23,owf,far,178,True,1.21135,98290.3
+cost GP 1 pruned,far_owf_24,owf,far,188,True,1.03287,5595.88
+cost GP 2,far_struct_uc_00,struct_uc,size,131,False,1.86342,50.9561
+cost GP 2,far_struct_uc_01,struct_uc,size,117,True,1.03966,98.3814
+cost GP 2,far_struct_uc_02,struct_uc,size,123,False,1.62758,99.5139
+cost GP 2,far_struct_uc_03,struct_uc,size,172,True,1.34829,328.187
+cost GP 2,far_struct_uc_04,struct_uc,inspect,66,False,1.33221,481.088
+cost GP 2,far_struct_uc_05,struct_uc,inspect,6,True,1.04492,14.2674
+cost GP 2,far_struct_uc_06,struct_uc,inspect,4,False,1.104,8.09503
+cost GP 2,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+cost GP 2,far_struct_uc_08,struct_uc,failure,14,False,1.02473,149.43
+cost GP 2,far_struct_uc_09,struct_uc,failure,4,True,1.089,12.6927
+cost GP 2,far_struct_uc_10,struct_uc,campaign,7,True,1.00689,8.94105
+cost GP 2,far_struct_uc_11,struct_uc,campaign,14,True,1.02718,330.694
+cost GP 2,far_struct_uc_12,struct_uc,campaign,25,True,1.18196,92.6413
+cost GP 2,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+cost GP 2,far_struct_uc_14,struct_uc,speed,15,False,1.10019,152.616
+cost GP 2,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost GP 2,far_struct_uc_16,struct_uc,speed,3,False,1.08649,22.9763
+cost GP 2,far_struct_uc_17,struct_uc,detection,10,True,1.05243,62.583
+cost GP 2,far_struct_uc_18,struct_uc,detection,56,False,2.07369,56.5218
+cost GP 2,far_struct_uc_19,struct_uc,detection,40,True,1.11189,262.08
+cost GP 2,far_struct_uc_20,struct_uc,far,112,True,1.63033,429.549
+cost GP 2,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost GP 2,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost GP 2,far_struct_uc_23,struct_uc,far,198,True,1.07455,669.123
+cost GP 2,far_struct_uc_24,struct_uc,far,149,True,1.2531,1080.46
+cost GP 2,far_owf_00,owf,size,108,False,1.16928,1850.11
+cost GP 2,far_owf_01,owf,size,186,True,0.999518,3693.64
+cost GP 2,far_owf_02,owf,size,116,False,1.06317,5761.61
+cost GP 2,far_owf_03,owf,size,190,True,1.10843,2650.5
+cost GP 2,far_owf_04,owf,inspect,18,False,1.2302,165.319
+cost GP 2,far_owf_05,owf,inspect,4,True,1.17969,92.1806
+cost GP 2,far_owf_06,owf,inspect,12,False,1.28336,239.702
+cost GP 2,far_owf_07,owf,failure,22,True,1.04861,1278.62
+cost GP 2,far_owf_08,owf,failure,76,False,1.10934,215.325
+cost GP 2,far_owf_09,owf,failure,6,True,1.18612,628.455
+cost GP 2,far_owf_10,owf,campaign,76,True,1.02213,2384.67
+cost GP 2,far_owf_11,owf,campaign,16,True,1.03289,283.179
+cost GP 2,far_owf_12,owf,campaign,4,True,1.24857,92.3887
+cost GP 2,far_owf_13,owf,speed,76,True,1.01732,401.174
+cost GP 2,far_owf_14,owf,speed,20,False,1.26205,1942.07
+cost GP 2,far_owf_15,owf,speed,44,True,1.02628,180.158
+cost GP 2,far_owf_16,owf,speed,18,False,1.09897,1356.96
+cost GP 2,far_owf_17,owf,detection,44,True,1.09427,411.028
+cost GP 2,far_owf_18,owf,detection,12,False,1.0843,231.964
+cost GP 2,far_owf_19,owf,detection,52,True,1.0044,744.815
+cost GP 2,far_owf_20,owf,far,152,True,1.31483,21548.5
+cost GP 2,far_owf_21,owf,far,184,True,1,256.706
+cost GP 2,far_owf_22,owf,far,156,True,0.995905,3819.12
+cost GP 2,far_owf_23,owf,far,178,True,1.22979,98290.3
+cost GP 2,far_owf_24,owf,far,188,True,1.0305,5595.88
+cost GP 2 pruned,far_struct_uc_00,struct_uc,size,131,False,1.84643,50.9561
+cost GP 2 pruned,far_struct_uc_01,struct_uc,size,117,True,1.02468,98.3814
+cost GP 2 pruned,far_struct_uc_02,struct_uc,size,123,False,1.59706,99.5139
+cost GP 2 pruned,far_struct_uc_03,struct_uc,size,172,True,1.34091,328.187
+cost GP 2 pruned,far_struct_uc_04,struct_uc,inspect,66,False,1.33041,481.088
+cost GP 2 pruned,far_struct_uc_05,struct_uc,inspect,6,True,1.04493,14.2674
+cost GP 2 pruned,far_struct_uc_06,struct_uc,inspect,4,False,1.0949,8.09503
+cost GP 2 pruned,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+cost GP 2 pruned,far_struct_uc_08,struct_uc,failure,14,False,1.02227,149.43
+cost GP 2 pruned,far_struct_uc_09,struct_uc,failure,4,True,1.089,12.6927
+cost GP 2 pruned,far_struct_uc_10,struct_uc,campaign,7,True,0.980428,8.94105
+cost GP 2 pruned,far_struct_uc_11,struct_uc,campaign,14,True,1.03318,330.694
+cost GP 2 pruned,far_struct_uc_12,struct_uc,campaign,25,True,1.18033,92.6413
+cost GP 2 pruned,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+cost GP 2 pruned,far_struct_uc_14,struct_uc,speed,15,False,1.09982,152.616
+cost GP 2 pruned,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost GP 2 pruned,far_struct_uc_16,struct_uc,speed,3,False,1.08317,22.9763
+cost GP 2 pruned,far_struct_uc_17,struct_uc,detection,10,True,1.04936,62.583
+cost GP 2 pruned,far_struct_uc_18,struct_uc,detection,56,False,2.05748,56.5218
+cost GP 2 pruned,far_struct_uc_19,struct_uc,detection,40,True,1.11231,262.08
+cost GP 2 pruned,far_struct_uc_20,struct_uc,far,112,True,1.63849,429.549
+cost GP 2 pruned,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost GP 2 pruned,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost GP 2 pruned,far_struct_uc_23,struct_uc,far,198,True,1.06569,669.123
+cost GP 2 pruned,far_struct_uc_24,struct_uc,far,149,True,1.06406,1080.46
+cost GP 2 pruned,far_owf_00,owf,size,108,False,1.16928,1850.11
+cost GP 2 pruned,far_owf_01,owf,size,186,True,0.996389,3693.64
+cost GP 2 pruned,far_owf_02,owf,size,116,False,1.07561,5761.61
+cost GP 2 pruned,far_owf_03,owf,size,190,True,1.07469,2650.5
+cost GP 2 pruned,far_owf_04,owf,inspect,18,False,1.2302,165.319
+cost GP 2 pruned,far_owf_05,owf,inspect,4,True,1.18172,92.1806
+cost GP 2 pruned,far_owf_06,owf,inspect,12,False,1.28336,239.702
+cost GP 2 pruned,far_owf_07,owf,failure,22,True,1.04819,1278.62
+cost GP 2 pruned,far_owf_08,owf,failure,76,False,1.0972,215.325
+cost GP 2 pruned,far_owf_09,owf,failure,6,True,1.18548,628.455
+cost GP 2 pruned,far_owf_10,owf,campaign,76,True,1.01746,2384.67
+cost GP 2 pruned,far_owf_11,owf,campaign,16,True,1.04069,283.179
+cost GP 2 pruned,far_owf_12,owf,campaign,4,True,1.24857,92.3887
+cost GP 2 pruned,far_owf_13,owf,speed,76,True,1.01221,401.174
+cost GP 2 pruned,far_owf_14,owf,speed,20,False,1.26205,1942.07
+cost GP 2 pruned,far_owf_15,owf,speed,44,True,1.03562,180.158
+cost GP 2 pruned,far_owf_16,owf,speed,18,False,1.10309,1356.96
+cost GP 2 pruned,far_owf_17,owf,detection,44,True,1.08616,411.028
+cost GP 2 pruned,far_owf_18,owf,detection,12,False,1.08605,231.964
+cost GP 2 pruned,far_owf_19,owf,detection,52,True,1.00288,744.815
+cost GP 2 pruned,far_owf_20,owf,far,152,True,1.31483,21548.5
+cost GP 2 pruned,far_owf_21,owf,far,184,True,1,256.706
+cost GP 2 pruned,far_owf_22,owf,far,156,True,0.994409,3819.12
+cost GP 2 pruned,far_owf_23,owf,far,178,True,1.23275,98290.3
+cost GP 2 pruned,far_owf_24,owf,far,188,True,1.01088,5595.88
+cost GP 3,far_struct_uc_00,struct_uc,size,131,False,1.8491,50.9561
+cost GP 3,far_struct_uc_01,struct_uc,size,117,True,1.02949,98.3814
+cost GP 3,far_struct_uc_02,struct_uc,size,123,False,1.5962,99.5139
+cost GP 3,far_struct_uc_03,struct_uc,size,172,True,1.34239,328.187
+cost GP 3,far_struct_uc_04,struct_uc,inspect,66,False,1.30845,481.088
+cost GP 3,far_struct_uc_05,struct_uc,inspect,6,True,1.03351,14.2674
+cost GP 3,far_struct_uc_06,struct_uc,inspect,4,False,1.22121,8.09503
+cost GP 3,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+cost GP 3,far_struct_uc_08,struct_uc,failure,14,False,1.02302,149.43
+cost GP 3,far_struct_uc_09,struct_uc,failure,4,True,1.089,12.6927
+cost GP 3,far_struct_uc_10,struct_uc,campaign,7,True,1.088,8.94105
+cost GP 3,far_struct_uc_11,struct_uc,campaign,14,True,1.01516,330.694
+cost GP 3,far_struct_uc_12,struct_uc,campaign,25,True,1.17931,92.6413
+cost GP 3,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+cost GP 3,far_struct_uc_14,struct_uc,speed,15,False,1.10185,152.616
+cost GP 3,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost GP 3,far_struct_uc_16,struct_uc,speed,3,False,1.05926,22.9763
+cost GP 3,far_struct_uc_17,struct_uc,detection,10,True,1.05074,62.583
+cost GP 3,far_struct_uc_18,struct_uc,detection,56,False,2.05471,56.5218
+cost GP 3,far_struct_uc_19,struct_uc,detection,40,True,1.10184,262.08
+cost GP 3,far_struct_uc_20,struct_uc,far,112,True,1,429.549
+cost GP 3,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost GP 3,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost GP 3,far_struct_uc_23,struct_uc,far,198,True,1.06624,669.123
+cost GP 3,far_struct_uc_24,struct_uc,far,149,True,1.08223,1080.46
+cost GP 3,far_owf_00,owf,size,108,False,1.16928,1850.11
+cost GP 3,far_owf_01,owf,size,186,True,0.998736,3693.64
+cost GP 3,far_owf_02,owf,size,116,False,1.05603,5761.61
+cost GP 3,far_owf_03,owf,size,190,True,1.06994,2650.5
+cost GP 3,far_owf_04,owf,inspect,18,False,1.2302,165.319
+cost GP 3,far_owf_05,owf,inspect,4,True,1.26532,92.1806
+cost GP 3,far_owf_06,owf,inspect,12,False,1.28336,239.702
+cost GP 3,far_owf_07,owf,failure,22,True,1.0405,1278.62
+cost GP 3,far_owf_08,owf,failure,76,False,1.015,215.325
+cost GP 3,far_owf_09,owf,failure,6,True,1.18936,628.455
+cost GP 3,far_owf_10,owf,campaign,76,True,1.0279,2384.67
+cost GP 3,far_owf_11,owf,campaign,16,True,1.0236,283.179
+cost GP 3,far_owf_12,owf,campaign,4,True,1.24857,92.3887
+cost GP 3,far_owf_13,owf,speed,76,True,1.00631,401.174
+cost GP 3,far_owf_14,owf,speed,20,False,1.26205,1942.07
+cost GP 3,far_owf_15,owf,speed,44,True,1.02208,180.158
+cost GP 3,far_owf_16,owf,speed,18,False,1.10172,1356.96
+cost GP 3,far_owf_17,owf,detection,44,True,1.07348,411.028
+cost GP 3,far_owf_18,owf,detection,12,False,1.10182,231.964
+cost GP 3,far_owf_19,owf,detection,52,True,1.00227,744.815
+cost GP 3,far_owf_20,owf,far,152,True,1.37102,21548.5
+cost GP 3,far_owf_21,owf,far,184,True,1,256.706
+cost GP 3,far_owf_22,owf,far,156,True,0.994024,3819.12
+cost GP 3,far_owf_23,owf,far,178,True,1.15328,98290.3
+cost GP 3,far_owf_24,owf,far,188,True,1.02528,5595.88
+cost GP 3 pruned,far_struct_uc_00,struct_uc,size,131,False,1.84719,50.9561
+cost GP 3 pruned,far_struct_uc_01,struct_uc,size,117,True,1.02623,98.3814
+cost GP 3 pruned,far_struct_uc_02,struct_uc,size,123,False,1.59682,99.5139
+cost GP 3 pruned,far_struct_uc_03,struct_uc,size,172,True,1.34389,328.187
+cost GP 3 pruned,far_struct_uc_04,struct_uc,inspect,66,False,1.33135,481.088
+cost GP 3 pruned,far_struct_uc_05,struct_uc,inspect,6,True,1.01554,14.2674
+cost GP 3 pruned,far_struct_uc_06,struct_uc,inspect,4,False,1.22088,8.09503
+cost GP 3 pruned,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+cost GP 3 pruned,far_struct_uc_08,struct_uc,failure,14,False,1.02234,149.43
+cost GP 3 pruned,far_struct_uc_09,struct_uc,failure,4,True,1.089,12.6927
+cost GP 3 pruned,far_struct_uc_10,struct_uc,campaign,7,True,1.08618,8.94105
+cost GP 3 pruned,far_struct_uc_11,struct_uc,campaign,14,True,1.01988,330.694
+cost GP 3 pruned,far_struct_uc_12,struct_uc,campaign,25,True,1.1772,92.6413
+cost GP 3 pruned,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+cost GP 3 pruned,far_struct_uc_14,struct_uc,speed,15,False,1.0996,152.616
+cost GP 3 pruned,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+cost GP 3 pruned,far_struct_uc_16,struct_uc,speed,3,False,1.07957,22.9763
+cost GP 3 pruned,far_struct_uc_17,struct_uc,detection,10,True,1.26136,62.583
+cost GP 3 pruned,far_struct_uc_18,struct_uc,detection,56,False,2.05471,56.5218
+cost GP 3 pruned,far_struct_uc_19,struct_uc,detection,40,True,1.09471,262.08
+cost GP 3 pruned,far_struct_uc_20,struct_uc,far,112,True,1,429.549
+cost GP 3 pruned,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+cost GP 3 pruned,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+cost GP 3 pruned,far_struct_uc_23,struct_uc,far,198,True,1.06106,669.123
+cost GP 3 pruned,far_struct_uc_24,struct_uc,far,149,True,1.06739,1080.46
+cost GP 3 pruned,far_owf_00,owf,size,108,False,1.16928,1850.11
+cost GP 3 pruned,far_owf_01,owf,size,186,True,0.996658,3693.64
+cost GP 3 pruned,far_owf_02,owf,size,116,False,1.06201,5761.61
+cost GP 3 pruned,far_owf_03,owf,size,190,True,1.07635,2650.5
+cost GP 3 pruned,far_owf_04,owf,inspect,18,False,1.2302,165.319
+cost GP 3 pruned,far_owf_05,owf,inspect,4,True,1.24865,92.1806
+cost GP 3 pruned,far_owf_06,owf,inspect,12,False,1.28336,239.702
+cost GP 3 pruned,far_owf_07,owf,failure,22,True,1.04718,1278.62
+cost GP 3 pruned,far_owf_08,owf,failure,76,False,1.015,215.325
+cost GP 3 pruned,far_owf_09,owf,failure,6,True,1.19037,628.455
+cost GP 3 pruned,far_owf_10,owf,campaign,76,True,1.01908,2384.67
+cost GP 3 pruned,far_owf_11,owf,campaign,16,True,1.02663,283.179
+cost GP 3 pruned,far_owf_12,owf,campaign,4,True,1.24857,92.3887
+cost GP 3 pruned,far_owf_13,owf,speed,76,True,1.00633,401.174
+cost GP 3 pruned,far_owf_14,owf,speed,20,False,1.27789,1942.07
+cost GP 3 pruned,far_owf_15,owf,speed,44,True,1.02532,180.158
+cost GP 3 pruned,far_owf_16,owf,speed,18,False,1.09199,1356.96
+cost GP 3 pruned,far_owf_17,owf,detection,44,True,1.00508,411.028
+cost GP 3 pruned,far_owf_18,owf,detection,12,False,1.08385,231.964
+cost GP 3 pruned,far_owf_19,owf,detection,52,True,1.00119,744.815
+cost GP 3 pruned,far_owf_20,owf,far,152,True,1.31483,21548.5
+cost GP 3 pruned,far_owf_21,owf,far,184,True,1,256.706
+cost GP 3 pruned,far_owf_22,owf,far,156,True,0.99426,3819.12
+cost GP 3 pruned,far_owf_23,owf,far,178,True,1.15075,98290.3
+cost GP 3 pruned,far_owf_24,owf,far,188,True,1.02286,5595.88
+raw Sonnet 1,far_struct_uc_00,struct_uc,size,131,False,3.57435,50.9561
+raw Sonnet 1,far_struct_uc_01,struct_uc,size,117,True,2.24336,98.3814
+raw Sonnet 1,far_struct_uc_02,struct_uc,size,123,False,1.92776,99.5139
+raw Sonnet 1,far_struct_uc_03,struct_uc,size,172,True,1.36763,328.187
+raw Sonnet 1,far_struct_uc_04,struct_uc,inspect,66,False,1.0185,481.088
+raw Sonnet 1,far_struct_uc_05,struct_uc,inspect,6,True,1.03215,14.2674
+raw Sonnet 1,far_struct_uc_06,struct_uc,inspect,4,False,1.11046,8.09503
+raw Sonnet 1,far_struct_uc_07,struct_uc,failure,6,True,1,5.52297
+raw Sonnet 1,far_struct_uc_08,struct_uc,failure,14,False,1.07867,149.43
+raw Sonnet 1,far_struct_uc_09,struct_uc,failure,4,True,1.1175,12.6927
+raw Sonnet 1,far_struct_uc_10,struct_uc,campaign,7,True,0.96426,8.94105
+raw Sonnet 1,far_struct_uc_11,struct_uc,campaign,14,True,1.06087,330.694
+raw Sonnet 1,far_struct_uc_12,struct_uc,campaign,25,True,1.13051,92.6413
+raw Sonnet 1,far_struct_uc_13,struct_uc,speed,90,True,6.72386,8.16516
+raw Sonnet 1,far_struct_uc_14,struct_uc,speed,15,False,1.13267,152.616
+raw Sonnet 1,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+raw Sonnet 1,far_struct_uc_16,struct_uc,speed,3,False,1.06268,22.9763
+raw Sonnet 1,far_struct_uc_17,struct_uc,detection,10,True,1.06917,62.583
+raw Sonnet 1,far_struct_uc_18,struct_uc,detection,56,False,1.96487,56.5218
+raw Sonnet 1,far_struct_uc_19,struct_uc,detection,40,True,1.13203,262.08
+raw Sonnet 1,far_struct_uc_20,struct_uc,far,112,True,1.31586,429.549
+raw Sonnet 1,far_struct_uc_21,struct_uc,far,155,True,940.854,0.270794
+raw Sonnet 1,far_struct_uc_22,struct_uc,far,110,True,2531.97,0.0352303
+raw Sonnet 1,far_struct_uc_23,struct_uc,far,198,True,1.3308,669.123
+raw Sonnet 1,far_struct_uc_24,struct_uc,far,149,True,2.12417,1080.46
+raw Sonnet 1,far_owf_00,owf,size,108,False,1.01505,1850.11
+raw Sonnet 1,far_owf_01,owf,size,186,True,1.01557,3693.64
+raw Sonnet 1,far_owf_02,owf,size,116,False,1.0351,5761.61
+raw Sonnet 1,far_owf_03,owf,size,190,True,1.04995,2650.5
+raw Sonnet 1,far_owf_04,owf,inspect,18,False,1,165.319
+raw Sonnet 1,far_owf_05,owf,inspect,4,True,1.08641,92.1806
+raw Sonnet 1,far_owf_06,owf,inspect,12,False,1.00424,239.702
+raw Sonnet 1,far_owf_07,owf,failure,22,True,1.04841,1278.62
+raw Sonnet 1,far_owf_08,owf,failure,76,False,1.05423,215.325
+raw Sonnet 1,far_owf_09,owf,failure,6,True,1.07455,628.455
+raw Sonnet 1,far_owf_10,owf,campaign,76,True,1.01893,2384.67
+raw Sonnet 1,far_owf_11,owf,campaign,16,True,1.01116,283.179
+raw Sonnet 1,far_owf_12,owf,campaign,4,True,1,92.3887
+raw Sonnet 1,far_owf_13,owf,speed,76,True,1.08521,401.174
+raw Sonnet 1,far_owf_14,owf,speed,20,False,1.03988,1942.07
+raw Sonnet 1,far_owf_15,owf,speed,44,True,1.00315,180.158
+raw Sonnet 1,far_owf_16,owf,speed,18,False,1.05512,1356.96
+raw Sonnet 1,far_owf_17,owf,detection,44,True,1.06917,411.028
+raw Sonnet 1,far_owf_18,owf,detection,12,False,1.09406,231.964
+raw Sonnet 1,far_owf_19,owf,detection,52,True,1.03107,744.815
+raw Sonnet 1,far_owf_20,owf,far,152,True,1.14548,21548.5
+raw Sonnet 1,far_owf_21,owf,far,184,True,1.42699,256.706
+raw Sonnet 1,far_owf_22,owf,far,156,True,1.03703,3819.12
+raw Sonnet 1,far_owf_23,owf,far,178,True,1.06639,98290.3
+raw Sonnet 1,far_owf_24,owf,far,188,True,0.983672,5595.88
+raw Sonnet 2,far_struct_uc_00,struct_uc,size,131,False,2.5709,50.9561
+raw Sonnet 2,far_struct_uc_01,struct_uc,size,117,True,1.76063,98.3814
+raw Sonnet 2,far_struct_uc_02,struct_uc,size,123,False,1.26975,99.5139
+raw Sonnet 2,far_struct_uc_03,struct_uc,size,172,True,1.06358,328.187
+raw Sonnet 2,far_struct_uc_04,struct_uc,inspect,66,False,1.06495,481.088
+raw Sonnet 2,far_struct_uc_05,struct_uc,inspect,6,True,1.0639,14.2674
+raw Sonnet 2,far_struct_uc_06,struct_uc,inspect,4,False,0.948964,8.09503
+raw Sonnet 2,far_struct_uc_07,struct_uc,failure,6,True,1.5619,5.52297
+raw Sonnet 2,far_struct_uc_08,struct_uc,failure,14,False,1.00603,149.43
+raw Sonnet 2,far_struct_uc_09,struct_uc,failure,4,True,1.01128,12.6927
+raw Sonnet 2,far_struct_uc_10,struct_uc,campaign,7,True,1.18381,8.94105
+raw Sonnet 2,far_struct_uc_11,struct_uc,campaign,14,True,1.09691,330.694
+raw Sonnet 2,far_struct_uc_12,struct_uc,campaign,25,True,1.09634,92.6413
+raw Sonnet 2,far_struct_uc_13,struct_uc,speed,90,True,4.98755,8.16516
+raw Sonnet 2,far_struct_uc_14,struct_uc,speed,15,False,1.11957,152.616
+raw Sonnet 2,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+raw Sonnet 2,far_struct_uc_16,struct_uc,speed,3,False,1.04098,22.9763
+raw Sonnet 2,far_struct_uc_17,struct_uc,detection,10,True,1.10216,62.583
+raw Sonnet 2,far_struct_uc_18,struct_uc,detection,56,False,1.5405,56.5218
+raw Sonnet 2,far_struct_uc_19,struct_uc,detection,40,True,1.22045,262.08
+raw Sonnet 2,far_struct_uc_20,struct_uc,far,112,True,1.36072,429.549
+raw Sonnet 2,far_struct_uc_21,struct_uc,far,155,True,841.695,0.270794
+raw Sonnet 2,far_struct_uc_22,struct_uc,far,110,True,2356.02,0.0352303
+raw Sonnet 2,far_struct_uc_23,struct_uc,far,198,True,1.03532,669.123
+raw Sonnet 2,far_struct_uc_24,struct_uc,far,149,True,2.53437,1080.46
+raw Sonnet 2,far_owf_00,owf,size,108,False,1.07848,1850.11
+raw Sonnet 2,far_owf_01,owf,size,186,True,1.03002,3693.64
+raw Sonnet 2,far_owf_02,owf,size,116,False,1.00773,5761.61
+raw Sonnet 2,far_owf_03,owf,size,190,True,1.06876,2650.5
+raw Sonnet 2,far_owf_04,owf,inspect,18,False,1.02732,165.319
+raw Sonnet 2,far_owf_05,owf,inspect,4,True,1.04925,92.1806
+raw Sonnet 2,far_owf_06,owf,inspect,12,False,1.00424,239.702
+raw Sonnet 2,far_owf_07,owf,failure,22,True,1.04756,1278.62
+raw Sonnet 2,far_owf_08,owf,failure,76,False,1.15352,215.325
+raw Sonnet 2,far_owf_09,owf,failure,6,True,1.0959,628.455
+raw Sonnet 2,far_owf_10,owf,campaign,76,True,1.09124,2384.67
+raw Sonnet 2,far_owf_11,owf,campaign,16,True,1.03281,283.179
+raw Sonnet 2,far_owf_12,owf,campaign,4,True,1,92.3887
+raw Sonnet 2,far_owf_13,owf,speed,76,True,1.14567,401.174
+raw Sonnet 2,far_owf_14,owf,speed,20,False,1.13632,1942.07
+raw Sonnet 2,far_owf_15,owf,speed,44,True,1.02971,180.158
+raw Sonnet 2,far_owf_16,owf,speed,18,False,1.04589,1356.96
+raw Sonnet 2,far_owf_17,owf,detection,44,True,1.17542,411.028
+raw Sonnet 2,far_owf_18,owf,detection,12,False,1.13652,231.964
+raw Sonnet 2,far_owf_19,owf,detection,52,True,1.12076,744.815
+raw Sonnet 2,far_owf_20,owf,far,152,True,1.3775,21548.5
+raw Sonnet 2,far_owf_21,owf,far,184,True,1.27304,256.706
+raw Sonnet 2,far_owf_22,owf,far,156,True,1.10976,3819.12
+raw Sonnet 2,far_owf_23,owf,far,178,True,1.61796,98290.3
+raw Sonnet 2,far_owf_24,owf,far,188,True,1.09088,5595.88
+raw Sonnet 3,far_struct_uc_00,struct_uc,size,131,False,1.26386,50.9561
+raw Sonnet 3,far_struct_uc_01,struct_uc,size,117,True,1.02757,98.3814
+raw Sonnet 3,far_struct_uc_02,struct_uc,size,123,False,1.10861,99.5139
+raw Sonnet 3,far_struct_uc_03,struct_uc,size,172,True,1.06256,328.187
+raw Sonnet 3,far_struct_uc_04,struct_uc,inspect,66,False,1.05815,481.088
+raw Sonnet 3,far_struct_uc_05,struct_uc,inspect,6,True,1.07349,14.2674
+raw Sonnet 3,far_struct_uc_06,struct_uc,inspect,4,False,1.00419,8.09503
+raw Sonnet 3,far_struct_uc_07,struct_uc,failure,6,True,2.01697,5.52297
+raw Sonnet 3,far_struct_uc_08,struct_uc,failure,14,False,1.02325,149.43
+raw Sonnet 3,far_struct_uc_09,struct_uc,failure,4,True,1.0622,12.6927
+raw Sonnet 3,far_struct_uc_10,struct_uc,campaign,7,True,1.06872,8.94105
+raw Sonnet 3,far_struct_uc_11,struct_uc,campaign,14,True,1.09766,330.694
+raw Sonnet 3,far_struct_uc_12,struct_uc,campaign,25,True,1.05822,92.6413
+raw Sonnet 3,far_struct_uc_13,struct_uc,speed,90,True,1,8.16516
+raw Sonnet 3,far_struct_uc_14,struct_uc,speed,15,False,1.19001,152.616
+raw Sonnet 3,far_struct_uc_15,struct_uc,speed,56,True,1,0.937981
+raw Sonnet 3,far_struct_uc_16,struct_uc,speed,3,False,1.03328,22.9763
+raw Sonnet 3,far_struct_uc_17,struct_uc,detection,10,True,1.17577,62.583
+raw Sonnet 3,far_struct_uc_18,struct_uc,detection,56,False,1.52475,56.5218
+raw Sonnet 3,far_struct_uc_19,struct_uc,detection,40,True,1.14838,262.08
+raw Sonnet 3,far_struct_uc_20,struct_uc,far,112,True,1.2228,429.549
+raw Sonnet 3,far_struct_uc_21,struct_uc,far,155,True,1,0.270794
+raw Sonnet 3,far_struct_uc_22,struct_uc,far,110,True,1,0.0352303
+raw Sonnet 3,far_struct_uc_23,struct_uc,far,198,True,1.11193,669.123
+raw Sonnet 3,far_struct_uc_24,struct_uc,far,149,True,2.18543,1080.46
+raw Sonnet 3,far_owf_00,owf,size,108,False,1.02372,1850.11
+raw Sonnet 3,far_owf_01,owf,size,186,True,1.01511,3693.64
+raw Sonnet 3,far_owf_02,owf,size,116,False,1.03836,5761.61
+raw Sonnet 3,far_owf_03,owf,size,190,True,1.05338,2650.5
+raw Sonnet 3,far_owf_04,owf,inspect,18,False,1.03901,165.319
+raw Sonnet 3,far_owf_05,owf,inspect,4,True,1.09591,92.1806
+raw Sonnet 3,far_owf_06,owf,inspect,12,False,1.00424,239.702
+raw Sonnet 3,far_owf_07,owf,failure,22,True,1.05193,1278.62
+raw Sonnet 3,far_owf_08,owf,failure,76,False,1.12179,215.325
+raw Sonnet 3,far_owf_09,owf,failure,6,True,1.06935,628.455
+raw Sonnet 3,far_owf_10,owf,campaign,76,True,1.01382,2384.67
+raw Sonnet 3,far_owf_11,owf,campaign,16,True,1.01399,283.179
+raw Sonnet 3,far_owf_12,owf,campaign,4,True,1,92.3887
+raw Sonnet 3,far_owf_13,owf,speed,76,True,1.20733,401.174
+raw Sonnet 3,far_owf_14,owf,speed,20,False,1.04058,1942.07
+raw Sonnet 3,far_owf_15,owf,speed,44,True,1.18939,180.158
+raw Sonnet 3,far_owf_16,owf,speed,18,False,1.06786,1356.96
+raw Sonnet 3,far_owf_17,owf,detection,44,True,1.07882,411.028
+raw Sonnet 3,far_owf_18,owf,detection,12,False,1.22108,231.964
+raw Sonnet 3,far_owf_19,owf,detection,52,True,1.02171,744.815
+raw Sonnet 3,far_owf_20,owf,far,152,True,1.10533,21548.5
+raw Sonnet 3,far_owf_21,owf,far,184,True,1.7767,256.706
+raw Sonnet 3,far_owf_22,owf,far,156,True,1.04278,3819.12
+raw Sonnet 3,far_owf_23,owf,far,178,True,1.06662,98290.3
+raw Sonnet 3,far_owf_24,owf,far,188,True,0.993745,5595.88

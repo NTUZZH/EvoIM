@@ -1,0 +1,14 @@
+{
+ "relabeled": {
+  "examples": 1894,
+  "first_parent": 0.215,
+  "either_parent": 0.246,
+  "tokens_per_answer": 550.7
+ },
+ "stored_answers": {
+  "examples": 2970,
+  "first_parent": 0.466,
+  "either_parent": 0.673,
+  "tokens_per_answer": 542.4
+ }
+}

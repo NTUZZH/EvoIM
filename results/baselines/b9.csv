@@ -1,0 +1,13 @@
+setting,accounting,lower,upper,upper_kind,upper_se,gap_percent,estimate
+owf_1,official,23.917,23.917,exact,0,0,24.0979
+owf_2,official,47.8341,47.8341,exact,0,0,48.1958
+owf_5,official,119.585,119.585,exact,0,0,120.489
+owf_25,official,597.926,597.926,exact,0,0,602.447
+owf_50,official,1195.85,1195.85,exact,0,0,1204.89
+owf_1_cc,official,,49.2913,simulated,0.0954257,,49.495
+owf_1,per_level,,48.9779,simulated,0.0933093,,48.7359
+owf_2,per_level,,97.9558,simulated,0.186619,,97.4718
+owf_5,per_level,,244.889,simulated,0.466546,,243.68
+owf_25,per_level,,1224.45,simulated,2.33273,,1218.4
+owf_50,per_level,,2448.89,simulated,4.66547,,2436.8
+owf_1_cc,per_level,,56.731,simulated,0.0883996,,56.6776

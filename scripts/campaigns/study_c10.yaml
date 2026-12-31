@@ -1,0 +1,16 @@
+# Search study, setting struct_c_10 of both engines. Its simulator needs about 45 CPU seconds per structure, so
+# these searches have a campaign of their own with two at a time. Same options as study_gemma.yaml and study_haiku.yaml.
+runs: runs/study/gemma
+engine: configs/engines/gemma.yaml
+limits: {requests: 6, workers: 2}
+per_run: {requests: 3, workers: 1}
+memory_gb: {available: 6.0, project: 1.5, per_run: 0.35}
+jobs:
+  - {settings: [struct_c_10], seeds: [1], profile: small, calls: 400}
+  - {settings: [struct_c_10], seeds: [1], profile: small, calls: 400, engines: [configs/engines/haiku.yaml], runs: runs/study/haiku}
+  - {settings: [struct_c_10], seeds: [2], profile: small, calls: 400}
+  - {settings: [struct_c_10], seeds: [2], profile: small, calls: 400, engines: [configs/engines/haiku.yaml], runs: runs/study/haiku}
+  - {settings: [struct_c_10], seeds: [3], profile: small, calls: 400}
+  - {settings: [struct_c_10], seeds: [3], profile: small, calls: 400, engines: [configs/engines/haiku.yaml], runs: runs/study/haiku}
+  - {settings: [struct_c_10], seeds: [4], profile: small, calls: 400}
+  - {settings: [struct_c_10], seeds: [5], profile: small, calls: 400}

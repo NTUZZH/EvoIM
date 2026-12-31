@@ -1,0 +1,9 @@
+setting,transitions,with_works,dropped_at_random,forced,max_relative_reward,median_relative_reward,share_above_1e-6,share_above_1e-3,mean_signed_relative,max_relative_episode,max_belief,max_relative_budget
+ToyExample-v2,400,145,177,82,1.45385e-06,1.08507e-07,0.035,0,1.55812e-07,2.85518e-07,9.0283e-08,7.69231e-08
+ToyExample-v2-unconstrained,400,231,0,42,1.45385e-06,1.08507e-07,0.035,0,1.24359e-07,2.00009e-07,8.9376e-08,3.69231e-06
+Cologne-v1-critical-budget,200,148,126,206,0.000131703,5.19076e-07,0.365,0,-6.28279e-07,8.1471e-07,9.43077e-08,1.36038e-07
+Cologne-v1,200,151,113,192,0.000131703,6.28956e-07,0.395,0,-6.33544e-07,7.38737e-07,9.43077e-08,1.19903e-07
+Cologne-v1-moderate-budget,200,155,92,173,0.000131703,6.4167e-07,0.415,0,-6.06907e-07,8.87491e-07,9.43077e-08,1.46952e-07
+Cologne-v1-unconstrained,200,181,0,105,9.28968e-05,6.3124e-07,0.42,0,-3.31739e-07,9.37467e-07,9.43077e-08,1.54582e-06
+CologneBonnDusseldorf-v1,200,182,132,599,0.000331719,9.26091e-07,0.48,0,-9.27576e-07,1.04733e-06,1.07143e-07,1.20054e-07
+CologneBonnDusseldorf-v1-unconstrained,200,195,0,325,4.4367e-05,8.41603e-07,0.44,0,-4.04103e-07,1.04926e-06,1.07143e-07,1.41533e-06

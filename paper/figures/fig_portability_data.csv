@@ -1,0 +1,18 @@
+panel,rule,group,mean,low,high,seed1,seed2,seed3
+a,Portable,50 unseen systems,1.07607,1.05996,1.09361,1.07041,1.07035,1.08744
+a,Raw Sonnet,50 unseen systems,1.08626,1.06045,1.12117,1.09273,1.08591,1.08012
+a,Cost Haiku,50 unseen systems,1.09424,1.07033,1.12329,1.10965,1.07754,1.09553
+a,No prices Haiku,50 unseen systems,1.31226,1.22496,1.42492,1.29126,1.38819,1.25732
+a,R-cb+cap,50 unseen systems,1.15716,,,,,
+b,Portable mean,Inside the ranges (50),1.07607,1.05996,1.09361,,,
+b,GP mean,Inside the ranges (50),1.11013,1.08591,1.13566,,,
+b,R-cb+cap,Inside the ranges (50),1.15716,1.12522,1.19191,,,
+b,R-money,Inside the ranges (50),1.20999,1.12659,1.33889,,,
+b,Portable mean,One factor outside (40),1.14108,1.09563,1.18995,,,
+b,GP mean,One factor outside (40),1.17339,1.11799,1.23742,,,
+b,R-cb+cap,One factor outside (40),1.24037,1.16262,1.32553,,,
+b,R-money,One factor outside (40),1.31892,1.19385,1.47932,,,
+b,Portable mean,All factors outside (10),1.19803,1.04698,1.40902,,,
+b,GP mean,All factors outside (10),1.14766,1.05081,1.25219,,,
+b,R-cb+cap,All factors outside (10),1.10687,1.03162,1.18827,,,
+b,R-money,All factors outside (10),1.5893,1.22699,1.98112,,,

@@ -1,0 +1,52 @@
+{
+ "system": "pop_test_struct_uc_00",
+ "n": 7,
+ "best_fixed": 27.545683102175488,
+ "cost": {
+  "searched": 26.686562110458134,
+  "portable 1": 36.76804222010995,
+  "portable tuned 1": 31.259595827297954,
+  "portable 2": 33.23982174218343,
+  "portable tuned 2": 29.77993548323889,
+  "portable 3": 33.11018389612144,
+  "portable tuned 3": 29.63452625666269,
+  "R-cb tuned": 29.843991468629522
+ },
+ "se": {
+  "searched": 0.24481486851997294,
+  "portable 1": 0.21746379130951637,
+  "portable tuned 1": 0.3225759918382489,
+  "portable 2": 0.2675955376376115,
+  "portable tuned 2": 0.29969152489736833,
+  "portable 3": 0.31114825850608896,
+  "portable tuned 3": 0.30854916920543296,
+  "R-cb tuned": 0.2905055859958837
+ },
+ "gap": {
+  "searched": 0.0,
+  "portable 1": 0.3777736550674322,
+  "portable tuned 1": 0.1713609155765966,
+  "portable 2": 0.24556402599183627,
+  "portable tuned 2": 0.11591501970081418,
+  "portable 3": 0.24070623106398442,
+  "portable tuned 3": 0.11046623892589316,
+  "R-cb tuned": 0.11831532833275797
+ },
+ "gap_se": {
+  "searched": 0.0,
+  "portable 1": 0.011974548983434122,
+  "portable tuned 1": 0.013289343589668804,
+  "portable 2": 0.012971892529172888,
+  "portable tuned 2": 0.012614597295920777,
+  "portable 3": 0.014636373816293211,
+  "portable tuned 3": 0.012792499980549092,
+  "R-cb tuned": 0.0125137576268828
+ },
+ "calls": 400,
+ "cpu_hours": 0.28033694473416676,
+ "complexity": 28,
+ "lines": 21,
+ "constants": 11,
+ "search_objective": 0.9606544849053148,
+ "text": "PARAMS = {\n    # name: (value, low, high, scale)\n    \"num1\":              (3,      1,     10,   \"int\"),\n    \"num2\":              (4.62,   0.1,   5.0,  \"log\"),\n    \"repair_threshold\":  (3.15,   0.1,   5.0,  \"log\"),\n    \"inspect_threshold\": (0.415,  0.1,   5.0,  \"log\"),\n    \"risk_weight\":       (4.37,   0.1,   5.0,  \"log\"),\n    \"tau_ins\":           (0.115,  0.001, 10.0, \"log\"),\n    \"share\":             (0.385,  0.1,   1.0,  \"log\"),\n    \"min_pf_repair\":     (0.0284, 0.001, 0.5,  \"log\"),\n    \"h_idx_1\":           (3,      1,     30,   \"int\"),\n    \"h_idx_2\":           (30,     1,     30,   \"int\"),\n    \"h_idx_3\":           (27,     1,     30,   \"int\"),\n}\n\ndef policy(assets, system, t, memory, c):\n    # Dynamic horizon selection\n    h_idx = np.where(system[\"steps_left\"] > c[\"h_idx_3\"], c[\"num1\"],\n            np.where(system[\"steps_left\"] > c[\"h_idx_2\"], 2,\n            np.where(system[\"steps_left\"] > c[\"h_idx_1\"], 1, 0)))\n\n    # Select corresponding gain and inspection value arrays\n    gain = np.where(h_idx == 0, assets[\"repair_gain_3\"],\n            np.where(h_idx == 1, assets[\"repair_gain_6\"],\n            np.where(h_idx == 2, assets[\"repair_gain_12\"], assets[\"repair_gain_all\"])))\n\n    val = np.where(h_idx == 0, assets[\"inspection_value_3\"],\n            np.where(h_idx == 1, assets[\"inspection_value_6\"],\n            np.where(h_idx == 2, assets[\"inspection_value_12\"], assets[\"inspection_value_all\"])))\n\n    # Benefit calculations\n    net_repair = gain - c[\"repair_threshold\"] * assets[\"cost_repair\"]\n    net_inspect = val - c[\"inspect_threshold\"] * assets[\"cost_inspect\"]\n\n    # Inspection eligibility: Importance weighted by pf vs a dynamic threshold\n    importance_score = assets[\"cost_failure\"] * assets[\"importance\"] * assets[\"pf\"]\n    threshold_ins = c[\"tau_ins\"] * assets[\"cost_inspect\"]\n    eligible_ins = (net_inspect > 0) & (importance_score > threshold_ins)\n\n    # Ranking for inspection\n    count = np.maximum(1, np.round(c[\"share\"] * system[\"n\"]).astype(int))\n    inspect_mask = top(importance_score, count, eligible_ins)\n\n    # Repair logic: trigger if net benefit is positive or risk is accelerating significantly\n    # We ensure pf is above a minimum to avoid wasting repairs on \"new\" components\n    repair_trigger = (net_repair > 0) | (assets[\"risk_next\"] > assets[\"risk_wait_all\"] * c[\"risk_weight\"])\n    repair_trigger = np.where(repair_trigger & (assets[\"pf\"] < c[\"min_pf_repair\"]), False, repair_trigger)\n\n    # Force repair if risk next is extreme (catastrophic failure prevention)\n    force_repair = assets[\"risk_next\"] > assets[\"risk_wait_all\"] * c[\"num2\"]\n    repair_trigger = np.where(force_repair & (assets[\"pf\"] >= c[\"min_pf_repair\"]), True, repair_trigger)\n\n    # Action hierarchy: Repair > Inspect > No Action\n    action = np.where(repair_trigger, 2, np.where(inspect_mask, 1, 0))\n\n    return action, assets[\"pf\"]\n"
+}

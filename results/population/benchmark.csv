@@ -1,0 +1,35 @@
+arm,seed,variant,struct_uc_10,struct_uc_50,owf_1_per_level,owf_5_per_level
+"no prices, Haiku",1,best,59.73,232.34,60.43,298.56
+"no prices, Haiku",2,best,58.82,221.4,56.38,283.72
+"no prices, Haiku",3,best,58.72,234.29,51.31,258.13
+"cost units, Haiku",1,best,56.62,243.79,52.7,263.3
+"cost units, Haiku",2,best,57.59,224.92,51.68,257.87
+"cost units, Haiku",3,best,56.39,222.54,54.04,270.48
+"cost units, Gemma 4 12B",1,best,57.8,244.85,52.36,261.57
+"cost units, Gemma 4 12B",2,best,56.45,239.61,52.09,260.71
+"cost units, Gemma 4 12B",3,best,55.98,235.17,52.81,263.91
+"cost units, EvoIM-12B",1,best,58.12,251.47,54.04,269.77
+"cost units, EvoIM-12B",2,best,58.11,251.47,54.32,271.58
+"cost units, EvoIM-12B",3,best,57.8,253.55,57.29,286.22
+"cost units, Sonnet",1,best,60.5,233.56,115.7,261.04
+"cost units, Sonnet",1,short,55.8,234.5,52.37,262.09
+"cost units, Sonnet",1,pruned,61.15,253.71,58.25,261.04
+"cost units, Sonnet",2,best,57.77,249.37,52.86,263.49
+"cost units, Sonnet",2,short,57.06,236.67,51.28,256.85
+"cost units, Sonnet",2,pruned,57.44,225.22,51.22,256.59
+"cost units, Sonnet",3,best,56.73,204.76,62.18,286.44
+"cost units, Sonnet",3,short,56.73,204.76,62.18,286.44
+"cost units, Sonnet",3,pruned,56.91,204.99,57.29,286.44
+genetic programming,1,best,58.1,251.51,54,269.66
+"genetic programming, full grammar",1,best,56.49,232.55,54.71,275.16
+"genetic programming, full grammar",1,pruned,56.38,232.5,54.55,272.3
+"genetic programming, full grammar",2,best,59.45,249.76,55.31,275.79
+"genetic programming, full grammar",2,pruned,58.07,249.33,55.28,275.87
+"genetic programming, full grammar",3,best,57.94,248.81,54.32,271.32
+"genetic programming, full grammar",3,pruned,58,249.29,55.28,275.87
+"raw fields, Sonnet",1,best,60.17,249.69,51.57,257.3
+"raw fields, Sonnet",1,short,58.7,232.18,53.16,264.91
+"raw fields, Sonnet",2,best,55.62,225.45,53.16,265.56
+"raw fields, Sonnet",2,short,57.21,245.57,52.46,262.02
+"raw fields, Sonnet",3,best,54.55,228.7,53.58,267.78
+"raw fields, Sonnet",3,short,54.53,222.1,53.18,265.39

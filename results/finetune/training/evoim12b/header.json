@@ -1,0 +1,56 @@
+{
+ "config": {
+  "name": "evoim12b",
+  "objective": "sft",
+  "engines": [
+   "gemma-4-12b"
+  ],
+  "pool": "all",
+  "rank": 16,
+  "alpha": 16,
+  "learning_rate": 0.0002,
+  "epochs": 2,
+  "batch_size": 16,
+  "beta": 0.1,
+  "sft_weight": 0.5,
+  "sft_per_batch": 8,
+  "max_cost_pairs": 0,
+  "max_validity_pairs": 0,
+  "warmup_share": 0.03,
+  "clip": 1.0,
+  "seed": 1,
+  "load": "bf16",
+  "memory_gib": 34.0,
+  "save_every": 50,
+  "validate_every": 1000000
+ },
+ "data": {
+  "sft_relabeled_train.jsonl": {
+   "rows": 2435,
+   "bytes": 31320040,
+   "sha256": "fbc4d304efe27b0d9a0433a0053785ca9b8b4b3bb9e4f354e027f1a492e24055"
+  },
+  "sft_relabeled_val.jsonl": {
+   "rows": 109,
+   "bytes": 1403711,
+   "sha256": "573c0b6c360324ba1eee7999210bf808a8951629c4ab8146f8ae88d31ee12938"
+  }
+ },
+ "examples": {
+  "sft": 2435,
+  "pairs": 0
+ },
+ "adapter_weights": 65568768,
+ "model": "gemma-4-12b-it",
+ "python": "3.11.15",
+ "versions": {
+  "torch": "2.11.0+cu128",
+  "transformers": "5.14.1",
+  "peft": "0.22.0",
+  "accelerate": "1.16.0",
+  "bitsandbytes": "0.51.0",
+  "tokenizers": "0.22.2",
+  "safetensors": "0.8.0"
+ },
+ "adapters_per_epoch": 2
+}

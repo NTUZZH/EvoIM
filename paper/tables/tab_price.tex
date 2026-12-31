@@ -1,0 +1,23 @@
+\begin{table}[tbp]
+\centering
+\caption{Cost above that of the rule found for the system (\%) and computing effort for a new system. Bold marks the lowest cost in each column}
+\label{tab:price}
+\begin{tabular}{@{}l@{\hspace{6pt}}rrrrr@{\hspace{10pt}}r@{\hspace{9pt}}r@{}}
+\toprule
+ & \multicolumn{2}{c}{$k$-out-of-$n$} & \multicolumn{2}{c}{Wind farm} & All & Model & CPU \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Option & Small & Large & Small & Large & eight & calls & time (s) \\
+\midrule
+Portable rule, unchanged & 18.9 & 12.2 & 4.1 & 12.1 & 11.8 & 0 & 0 \\
+Portable rule, constants tuned & 6.8 & 3.2 & 0.8 & 1.3 & 3.0 & 0 & 7--8 \\
+Cost-benefit rule, constants tuned & 6.1 & 6.7 & 3.3 & 2.3 & 4.6 & 0 & 8 \\
+Best of five hand-written rules, tuned & 1.0 & 0.5 & 1.9 & 0.7 & 1.1 & 0 & 33 \\
+Rule found for the system & \textbf{0.0} & \textbf{0.0} & \textbf{0.0} & \textbf{0.0} & \textbf{0.0} & 400 & 2,262 \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\noindent\begin{minipage}{\textwidth}
+\textit{\textbf{Note:} Each group comprises two systems. Values of the portable rule are means over three seeds. The best of the five hand-written rules is chosen on separate episodes and reported on the test episodes. The CPU time for tuning the portable rule is an estimate.}
+\end{minipage}
+\end{table}

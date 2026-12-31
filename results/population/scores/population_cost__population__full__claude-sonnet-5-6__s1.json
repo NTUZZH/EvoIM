@@ -1,0 +1,2814 @@
+{
+ "run": "population_cost__population__full__claude-sonnet-5-6__s1",
+ "best": {
+  "id": "c0088",
+  "text": "PARAMS = {\n    # name: (value, low, high, scale)\n    \"w_fut\":  (0.0679, 0.001, 3.0,   \"log\"),\n    \"k_det\":  (0.829,  0.01,  30.0,  \"log\"),\n    \"k_ins\":  (3.19,   0.005, 100.0, \"log\"),\n    \"a_ins\":  (1.12,   0.2,   1.3,   \"linear\"),\n    \"e_tol\":  (-0.507, -1.5,  1.5,   \"linear\"),\n    \"k_camp\": (1.94,   0.001, 100.0, \"log\"),\n    \"a_wind\": (2.14,   0.2,   10.0,  \"log\"),\n    \"urg\":    (4.07,   0.0,   10.0,  \"linear\"),\n    \"b_wind\": (1.45,   0.1,   20.0,  \"log\"),\n    \"camp_w\": (2.11,   0.03,  10.0,  \"log\"),\n    \"w_exp\":  (0.3,    0.001, 10.0,  \"log\"),\n    \"w_det\":  (0.5,    0.0,   5.0,   \"linear\"),\n}\n\ndef policy(assets, system, t, memory, c):\n    cr = assets[\"cost_repair\"]\n    ci = assets[\"cost_inspect\"]\n    active = system[\"steps_left\"] > 1\n    # present failure exposure carried by the component, in money\n    present = assets[\"cost_failure\"] * assets[\"importance\"] * assets[\"pf\"]\n    if system[\"units\"] == 1:\n        # k-out-of-n: repair on a detection with high exposure, inspect on high exposure\n        exposure = present + c[\"w_fut\"] * np.maximum(assets[\"risk_wait_6\"], 0)\n        repair = active & (assets[\"last_outcome\"] == 1) & (exposure > c[\"k_det\"] * cr)\n        threshold = c[\"k_ins\"] * cr * np.exp(c[\"a_ins\"] * np.log(ci / cr) + c[\"e_tol\"] * np.log(system[\"tolerated\"]))\n        inspect = active & ~repair & (exposure > threshold)\n        # a campaign is opened by a repair or by enough worthwhile inspections together\n        worth = np.any(repair, axis=1, keepdims=True) | (system_sum(np.where(inspect, exposure, 0)) > c[\"k_camp\"] * system[\"campaign_price\"])\n        action = worth * (REPAIR * repair + INSPECT * inspect)\n    else:\n        # wind farm: act on the net benefit in money; a fresh detection and present exposure add to it\n        found = np.where(assets[\"last_outcome\"] == 1, present, 0)\n        net_r = assets[\"repair_gain_3\"] + c[\"urg\"] * assets[\"risk_next\"] + c[\"w_det\"] * found - c[\"a_wind\"] * cr\n        net_i = np.maximum(assets[\"inspection_value_6\"] + c[\"w_exp\"] * present - c[\"b_wind\"] * ci, 0)\n        repair = active & (net_r > 0)\n        inspect = active & ~repair & (net_i > 0)\n        # level-0 repairs need no campaign; the rest must pay for it together\n        free = repair & (assets[\"level\"] == 0)\n        total = system_sum(np.where(repair & ~free, net_r, 0) + np.where(inspect, net_i, 0))\n        worth = total > c[\"camp_w\"] * system[\"campaign_price\"]\n        action = np.where(worth | free, REPAIR * repair + INSPECT * inspect, NO_ACTION)\n    return action, assets[\"pf\"]\n",
+  "objective": 1.039744522464323,
+  "complexity": 26,
+  "lines": 25,
+  "constants": 12,
+  "fields": [
+   "campaign_price",
+   "cost_failure",
+   "cost_inspect",
+   "cost_repair",
+   "importance",
+   "inspection_value_6",
+   "last_outcome",
+   "level",
+   "pf",
+   "repair_gain_3",
+   "risk_next",
+   "risk_wait_6",
+   "steps_left",
+   "tolerated",
+   "units"
+  ],
+  "dead": [],
+  "test": {
+   "pop_test_struct_uc_00": {
+    "cost": 36.76804222010995,
+    "se": 0.21746379130951637,
+    "parts": {
+     "inspection": 7.737269111396292,
+     "repair": 11.653759051472539,
+     "risk": 17.37701405724112
+    }
+   },
+   "pop_test_struct_uc_01": {
+    "cost": 79.03918944115925,
+    "se": 0.39983109261786154,
+    "parts": {
+     "inspection": 8.602663464973649,
+     "repair": 21.264447660425642,
+     "risk": 25.169487447150747,
+     "campaign": 24.00259086860922
+    }
+   },
+   "pop_test_struct_uc_02": {
+    "cost": 2.7286891436340484,
+    "se": 0.08217608999594715,
+    "parts": {
+     "inspection": 0.6678975324502675,
+     "repair": 1.0381644984692984,
+     "risk": 1.0226271127144824
+    }
+   },
+   "pop_test_struct_uc_03": {
+    "cost": 24.795139045551284,
+    "se": 0.2595826019581502,
+    "parts": {
+     "inspection": 0.4958724388962189,
+     "repair": 10.078458784220595,
+     "risk": 8.093827048593127,
+     "campaign": 6.1269807738413435
+    }
+   },
+   "pop_test_struct_uc_04": {
+    "cost": 35.84135122697604,
+    "se": 0.21715739588759359,
+    "parts": {
+     "inspection": 10.601344541468599,
+     "repair": 10.389991154288532,
+     "risk": 14.850015531218904
+    }
+   },
+   "pop_test_struct_uc_05": {
+    "cost": 10.901300811153792,
+    "se": 0.1507770589770777,
+    "parts": {
+     "inspection": 0.37664641270148136,
+     "repair": 2.553647255874504,
+     "risk": 4.636221093947481,
+     "campaign": 3.3347860486303245
+    }
+   },
+   "pop_test_struct_uc_06": {
+    "cost": 6.301249528991728,
+    "se": 0.16237755810751767,
+    "parts": {
+     "inspection": 2.0858621522901495,
+     "repair": 2.286240703345804,
+     "risk": 1.9291466733557745
+    }
+   },
+   "pop_test_struct_uc_07": {
+    "cost": 3.153241224974524,
+    "se": 9.932620078480713e-18,
+    "parts": {
+     "inspection": 0.0,
+     "repair": 0.0,
+     "risk": 3.153241224974524,
+     "campaign": 0.0
+    }
+   },
+   "pop_test_struct_uc_08": {
+    "cost": 84.10080767962424,
+    "se": 0.6220773688096141,
+    "parts": {
+     "inspection": 23.410166809935735,
+     "repair": 45.01318406261918,
+     "risk": 15.677456807069312
+    }
+   },
+   "pop_test_struct_uc_09": {
+    "cost": 88.92949069432507,
+    "se": 0.47350693984591574,
+    "parts": {
+     "inspection": 27.695176578568407,
+     "repair": 27.060154200480092,
+     "risk": 21.892164142199306,
+     "campaign": 12.281995773077266
+    }
+   },
+   "pop_test_struct_uc_10": {
+    "cost": 80.26122334280285,
+    "se": 0.5317034226101397,
+    "parts": {
+     "inspection": 30.292696309985885,
+     "repair": 33.587421463672044,
+     "risk": 16.38110556914492
+    }
+   },
+   "pop_test_struct_uc_11": {
+    "cost": 284.5046395591148,
+    "se": 1.0517816428235978,
+    "parts": {
+     "inspection": 68.99969333369009,
+     "repair": 123.528795377725,
+     "risk": 63.36764105017319,
+     "campaign": 28.608509797526523
+    }
+   },
+   "pop_test_struct_uc_12": {
+    "cost": 174.9397407990864,
+    "se": 0.5495560173795044,
+    "parts": {
+     "inspection": 54.630420973402394,
+     "repair": 61.83920142340842,
+     "risk": 58.47011840227559
+    }
+   },
+   "pop_test_struct_uc_13": {
+    "cost": 73.6431898308682,
+    "se": 0.48781858212539075,
+    "parts": {
+     "inspection": 10.542283511734404,
+     "repair": 27.718495088684218,
+     "risk": 18.908809078757297,
+     "campaign": 16.47360215169227
+    }
+   },
+   "pop_test_struct_uc_14": {
+    "cost": 78.62108094726105,
+    "se": 0.6404839783757996,
+    "parts": {
+     "inspection": 27.96452421886436,
+     "repair": 42.09105309208082,
+     "risk": 8.565503636315883
+    }
+   },
+   "pop_test_struct_uc_15": {
+    "cost": 93.93235880981979,
+    "se": 0.4699046580631454,
+    "parts": {
+     "inspection": 18.346591068646084,
+     "repair": 31.24347825404616,
+     "risk": 31.757980962894198,
+     "campaign": 12.584308524233366
+    }
+   },
+   "pop_test_struct_uc_16": {
+    "cost": 123.11740725562846,
+    "se": 0.3665534375075561,
+    "parts": {
+     "inspection": 28.355225869053164,
+     "repair": 46.6280016589204,
+     "risk": 48.1341797276549
+    }
+   },
+   "pop_test_struct_uc_17": {
+    "cost": 166.57001461054426,
+    "se": 0.6039948088084978,
+    "parts": {
+     "inspection": 56.852457473956235,
+     "repair": 42.34944351533044,
+     "risk": 52.731905014571474,
+     "campaign": 14.636208606686075
+    }
+   },
+   "pop_test_struct_uc_18": {
+    "cost": 236.03771080046667,
+    "se": 0.974849892719331,
+    "parts": {
+     "inspection": 98.66421904021365,
+     "repair": 108.70231585332634,
+     "risk": 28.6711759069267
+    }
+   },
+   "pop_test_struct_uc_19": {
+    "cost": 181.1898802801856,
+    "se": 0.7217954101783247,
+    "parts": {
+     "inspection": 65.34039740397297,
+     "repair": 51.70691600922136,
+     "risk": 21.715741442416313,
+     "campaign": 42.426825424574986
+    }
+   },
+   "pop_test_struct_uc_20": {
+    "cost": 681.3584069599467,
+    "se": 0.7428809015663111,
+    "parts": {
+     "inspection": 204.53115782441122,
+     "repair": 223.5702753727649,
+     "risk": 253.2569737627706
+    }
+   },
+   "pop_test_struct_uc_21": {
+    "cost": 392.2549271372091,
+    "se": 1.1166101590722393,
+    "parts": {
+     "inspection": 109.10895153906918,
+     "repair": 137.06963427175185,
+     "risk": 34.37539707974038,
+     "campaign": 111.70094424664767
+    }
+   },
+   "pop_test_struct_uc_22": {
+    "cost": 305.9517370681883,
+    "se": 0.9030509711619857,
+    "parts": {
+     "inspection": 158.55759309365175,
+     "repair": 97.62575689127223,
+     "risk": 49.76838708326429
+    }
+   },
+   "pop_test_struct_uc_23": {
+    "cost": 37.49304234057236,
+    "se": 0.4018277955305401,
+    "parts": {
+     "inspection": 10.636824327234741,
+     "repair": 12.605010544760258,
+     "risk": 7.457364908046299,
+     "campaign": 6.793842560531062
+    }
+   },
+   "pop_test_struct_uc_24": {
+    "cost": 671.7872959771498,
+    "se": 1.4163243176825353,
+    "parts": {
+     "inspection": 307.568171964512,
+     "repair": 298.9133570611898,
+     "risk": 65.30576695144815
+    }
+   },
+   "pop_test_owf_00": {
+    "cost": 132.22958777067754,
+    "se": 0.3929100963372764,
+    "parts": {
+     "inspection": 18.506747853902837,
+     "repair": 44.456690966980254,
+     "risk": 69.26614894979444
+    }
+   },
+   "pop_test_owf_01": {
+    "cost": 138.20026672086672,
+    "se": 0.4763010621356244,
+    "parts": {
+     "inspection": 4.269236308241266,
+     "repair": 48.782740455969396,
+     "risk": 71.61441579933175,
+     "campaign": 13.533874157324322
+    }
+   },
+   "pop_test_owf_02": {
+    "cost": 197.8600371604241,
+    "se": 0.5882527344414479,
+    "parts": {
+     "inspection": 24.840400522940538,
+     "repair": 68.95103563976694,
+     "risk": 104.06860099771663
+    }
+   },
+   "pop_test_owf_03": {
+    "cost": 206.301109634792,
+    "se": 0.45057755469226124,
+    "parts": {
+     "inspection": 5.2654242916453775,
+     "repair": 65.02139511870564,
+     "risk": 120.99771323251511,
+     "campaign": 15.01657699192589
+    }
+   },
+   "pop_test_owf_04": {
+    "cost": 162.61581857936667,
+    "se": 0.358009721999433,
+    "parts": {
+     "inspection": 31.959604333311596,
+     "repair": 51.01071434923859,
+     "risk": 79.64549989681646
+    }
+   },
+   "pop_test_owf_05": {
+    "cost": 119.21474752814794,
+    "se": 0.35278418117390414,
+    "parts": {
+     "inspection": 3.0521587866279725,
+     "repair": 40.51119885063975,
+     "risk": 64.78587006771365,
+     "campaign": 10.865519823166563
+    }
+   },
+   "pop_test_owf_06": {
+    "cost": 257.25761593020553,
+    "se": 0.28111356743476523,
+    "parts": {
+     "inspection": 47.9529869048478,
+     "repair": 71.83522914228017,
+     "risk": 137.46939988307756
+    }
+   },
+   "pop_test_owf_07": {
+    "cost": 92.61821462931059,
+    "se": 6.356876850227656e-16,
+    "parts": {
+     "inspection": 0.0,
+     "repair": 23.232570525070056,
+     "risk": 69.38564410424053,
+     "campaign": 0.0
+    }
+   },
+   "pop_test_owf_08": {
+    "cost": 180.27630772443223,
+    "se": 0.37444034784246083,
+    "parts": {
+     "inspection": 44.61759083319149,
+     "repair": 49.241715367260916,
+     "risk": 86.41700152397982
+    }
+   },
+   "pop_test_owf_09": {
+    "cost": 712.1968483182405,
+    "se": 1.4339469478467883,
+    "parts": {
+     "inspection": 51.886211138403816,
+     "repair": 196.23534964989068,
+     "risk": 379.1223535219273,
+     "campaign": 84.95293400801873
+    }
+   },
+   "pop_test_owf_10": {
+    "cost": 776.0112328599971,
+    "se": 0.37642839365366026,
+    "parts": {
+     "inspection": 81.74675178809431,
+     "repair": 261.24243816897325,
+     "risk": 433.02204290292934
+    }
+   },
+   "pop_test_owf_11": {
+    "cost": 634.6355362356799,
+    "se": 0.7049754285068475,
+    "parts": {
+     "inspection": 52.528933714049664,
+     "repair": 224.82461852820921,
+     "risk": 334.315347320203,
+     "campaign": 22.966636673218026
+    }
+   },
+   "pop_test_owf_12": {
+    "cost": 1594.5522583078714,
+    "se": 0.6348063093385735,
+    "parts": {
+     "inspection": 179.2728646295921,
+     "repair": 490.5620821446881,
+     "risk": 924.7173115335913
+    }
+   },
+   "pop_test_owf_13": {
+    "cost": 872.2936577491547,
+    "se": 1.3099353538757545,
+    "parts": {
+     "inspection": 37.302748042569974,
+     "repair": 376.7248958761403,
+     "risk": 442.30543492208346,
+     "campaign": 15.960578908361084
+    }
+   },
+   "pop_test_owf_14": {
+    "cost": 1549.145773642242,
+    "se": 2.252336662336435,
+    "parts": {
+     "inspection": 143.13396927601076,
+     "repair": 466.6932794655034,
+     "risk": 939.3185249007279
+    }
+   },
+   "pop_test_owf_15": {
+    "cost": 643.0329866206315,
+    "se": 0.907812731344369,
+    "parts": {
+     "inspection": 50.46382278249033,
+     "repair": 203.03373824321224,
+     "risk": 348.6208094330111,
+     "campaign": 40.91461616191783
+    }
+   },
+   "pop_test_owf_16": {
+    "cost": 198.3925094910771,
+    "se": 0.3769347154728629,
+    "parts": {
+     "inspection": 22.140873085630336,
+     "repair": 33.16321965253366,
+     "risk": 143.0884167529131
+    }
+   },
+   "pop_test_owf_17": {
+    "cost": 2302.2502659639426,
+    "se": 2.716519668137556,
+    "parts": {
+     "inspection": 74.93230085198265,
+     "repair": 821.4606215900861,
+     "risk": 1352.7508993240472,
+     "campaign": 53.10644419782706
+    }
+   },
+   "pop_test_owf_18": {
+    "cost": 736.7842591338996,
+    "se": 0.6676953891323985,
+    "parts": {
+     "inspection": 114.49532258329621,
+     "repair": 160.9216468160888,
+     "risk": 461.3672897345145
+    }
+   },
+   "pop_test_owf_19": {
+    "cost": 2312.529086963032,
+    "se": 2.1067357135451696,
+    "parts": {
+     "inspection": 96.35779914787224,
+     "repair": 801.8541486579885,
+     "risk": 1388.5254304483963,
+     "campaign": 25.791708708774546
+    }
+   },
+   "pop_test_owf_20": {
+    "cost": 1591.0173344409507,
+    "se": 1.3032705192282983,
+    "parts": {
+     "inspection": 226.5348248056505,
+     "repair": 593.108835861918,
+     "risk": 771.373673773382
+    }
+   },
+   "pop_test_owf_21": {
+    "cost": 545.0159784596975,
+    "se": 0.9773596166926345,
+    "parts": {
+     "inspection": 43.72555496185452,
+     "repair": 144.39513376320798,
+     "risk": 319.62369309579407,
+     "campaign": 37.271596638841025
+    }
+   },
+   "pop_test_owf_22": {
+    "cost": 490.97190015523074,
+    "se": 0.6108080530057011,
+    "parts": {
+     "inspection": 45.974252240555096,
+     "repair": 77.78176461473765,
+     "risk": 367.21588329993796
+    }
+   },
+   "pop_test_owf_23": {
+    "cost": 1754.2469947374016,
+    "se": 1.5517128444115946,
+    "parts": {
+     "inspection": 190.32698812880872,
+     "repair": 581.5646511598326,
+     "risk": 938.7228023561619,
+     "campaign": 43.632553092598194
+    }
+   },
+   "pop_test_owf_24": {
+    "cost": 603.0428434961599,
+    "se": 0.35156172668695496,
+    "parts": {
+     "inspection": 84.82140868850183,
+     "repair": 96.98435184553115,
+     "risk": 421.2370829621268
+    }
+   }
+  },
+  "train": {
+   "pop_train_struct_uc_00": {
+    "cost": 0.5645754907816434,
+    "se": 0.0,
+    "parts": {
+     "inspection": 0.0,
+     "repair": 0.0,
+     "risk": 0.5645754907816434
+    }
+   },
+   "pop_train_struct_uc_01": {
+    "cost": 19.12890877320764,
+    "se": 0.25421598933311595,
+    "parts": {
+     "inspection": 2.545909035299978,
+     "repair": 6.522715365365984,
+     "risk": 6.260664935364779,
+     "campaign": 3.7996194371768977
+    }
+   },
+   "pop_train_struct_uc_02": {
+    "cost": 82.78882270490772,
+    "se": 0.622576346857214,
+    "parts": {
+     "inspection": 30.493566756106706,
+     "repair": 41.72634144925389,
+     "risk": 10.56891449954711
+    }
+   },
+   "pop_train_struct_uc_03": {
+    "cost": 153.36681353488584,
+    "se": 0.6241238931829324,
+    "parts": {
+     "inspection": 11.151873615706895,
+     "repair": 48.5157705414138,
+     "risk": 40.949756545875864,
+     "campaign": 52.74941283188929
+    }
+   },
+   "pop_train_struct_uc_04": {
+    "cost": 840.276165313928,
+    "se": 1.0769953337260127,
+    "parts": {
+     "inspection": 428.24261138526975,
+     "repair": 275.49407275582735,
+     "risk": 136.539481172831
+    }
+   },
+   "pop_train_struct_uc_05": {
+    "cost": 78.1272339863629,
+    "se": 0.5350684542486568,
+    "parts": {
+     "inspection": 14.340055706193288,
+     "repair": 31.947808660656825,
+     "risk": 13.608989298918294,
+     "campaign": 18.230380320594485
+    }
+   },
+   "pop_train_owf_00": {
+    "cost": 168.55489559284072,
+    "se": 0.1429224464556641,
+    "parts": {
+     "inspection": 17.970194612875012,
+     "repair": 47.29859894209035,
+     "risk": 103.28610203787534
+    }
+   },
+   "pop_train_owf_01": {
+    "cost": 70.01369015499424,
+    "se": 0.0,
+    "parts": {
+     "inspection": 0.0,
+     "repair": 12.604988194492183,
+     "risk": 57.40870196050207,
+     "campaign": 0.0
+    }
+   },
+   "pop_train_owf_02": {
+    "cost": 408.4552803353367,
+    "se": 0.7314990282293561,
+    "parts": {
+     "inspection": 63.87324702900645,
+     "repair": 130.73724389211355,
+     "risk": 213.8447894142166
+    }
+   },
+   "pop_train_owf_03": {
+    "cost": 1128.6565617148513,
+    "se": 1.166220973349471,
+    "parts": {
+     "inspection": 75.54217456646866,
+     "repair": 424.2472321088831,
+     "risk": 598.3156042461666,
+     "campaign": 30.55155079333297
+    }
+   },
+   "pop_train_owf_04": {
+    "cost": 3391.3366442543797,
+    "se": 2.224602160059011,
+    "parts": {
+     "inspection": 636.8230940391336,
+     "repair": 930.1709672557201,
+     "risk": 1824.3425829595258
+    }
+   },
+   "pop_train_owf_05": {
+    "cost": 669.0328592853799,
+    "se": 1.0813861258585475,
+    "parts": {
+     "inspection": 33.779017106618674,
+     "repair": 195.68878765971243,
+     "risk": 403.1650932470121,
+     "campaign": 36.39996127203667
+    }
+   }
+  },
+  "benchmark": {
+   "struct_uc_10": {
+    "cost": 60.496416208215756,
+    "se": 0.1473018470946206
+   },
+   "struct_uc_50": {
+    "cost": 233.55701701069177,
+    "se": 0.4011374778070468
+   },
+   "owf_1_per_level": {
+    "cost": 115.70124465376912,
+    "se": 2.842313062246582e-16
+   },
+   "owf_5_per_level": {
+    "cost": 261.04448286145265,
+    "se": 0.22866453261259218
+   }
+  },
+  "search_objective": 1.039744522464323,
+  "structures": 99
+ },
+ "short": {
+  "id": "c0093",
+  "text": "PARAMS = {\n    # name: (value, low, high, scale)\n    \"a_kn\":   (364.0, 0.5,   400.0, \"log\"),\n    \"a_farm\": (1.16,  0.3,   100.0, \"log\"),\n    \"k_det\":  (3.48,  0.05,  30.0,  \"log\"),\n    \"farm\":   (0.829, 0.1,   3.0,   \"log\"),\n    \"k_ins\":  (22.6,  0.005, 100.0, \"log\"),\n    \"a_ins\":  (1.1,   0.2,   1.3,   \"linear\"),\n    \"k_camp\": (28.2,  0.001, 100.0, \"log\"),\n}\n\ndef policy(assets, system, t, memory, c):\n    cr = assets[\"cost_repair\"]\n    active = system[\"steps_left\"] > 1\n    # thresholds rise when few steps remain to earn back an action\n    tail = 1 + 1 / system[\"steps_left\"]\n    exposure = assets[\"cost_failure\"] * assets[\"importance\"] * assets[\"pf\"] + np.maximum(assets[\"risk_wait_6\"], 0)\n\n    # family-specific repair test without a detection\n    gain = assets[\"repair_gain_all\"]\n    margin = c[\"a_kn\"]\n    scale = 1\n    if system[\"units\"] > 1:\n        gain = assets[\"repair_gain_3\"] + assets[\"risk_next\"]\n        margin = c[\"a_farm\"]\n        scale = c[\"farm\"]\n\n    detected = (assets[\"last_outcome\"] == 1) & (exposure > scale * c[\"k_det\"] * cr * tail)\n    repair = active & (detected | (gain > margin * cr))\n\n    # inspection score grows with the time since the component was last looked at or renewed\n    since = np.minimum(assets[\"steps_since_inspection\"], assets[\"steps_since_repair\"])\n    score = exposure * np.sqrt(1 + since)\n    threshold = c[\"k_ins\"] * cr * np.exp(c[\"a_ins\"] * np.log(assets[\"cost_inspect\"] / cr)) * tail\n    inspect = active & ~repair & (score > threshold)\n\n    # inspections need a campaign that is paid anyway or that their joint score justifies\n    paying = repair & ((assets[\"level\"] + (system[\"units\"] == 1)) > 0)\n    worth = np.any(paying, axis=1, keepdims=True) | (system_sum(score * inspect) > c[\"k_camp\"] * system[\"campaign_price\"])\n\n    action = REPAIR * repair + INSPECT * (inspect & worth)\n    return action, assets[\"pf\"]\n",
+  "objective": 1.0500686830136952,
+  "complexity": 14,
+  "lines": 23,
+  "constants": 7,
+  "fields": [
+   "campaign_price",
+   "cost_failure",
+   "cost_inspect",
+   "cost_repair",
+   "importance",
+   "last_outcome",
+   "level",
+   "pf",
+   "repair_gain_3",
+   "repair_gain_all",
+   "risk_next",
+   "risk_wait_6",
+   "steps_left",
+   "steps_since_inspection",
+   "steps_since_repair",
+   "units"
+  ],
+  "dead": [],
+  "test": {
+   "pop_test_struct_uc_00": {
+    "cost": 30.245346344611658,
+    "se": 0.29346661929251183,
+    "parts": {
+     "inspection": 11.244004263528742,
+     "repair": 10.775166094078767,
+     "risk": 8.226175987004149
+    }
+   },
+   "pop_test_struct_uc_01": {
+    "cost": 77.05734863981084,
+    "se": 0.4021313096812345,
+    "parts": {
+     "inspection": 8.142619799158723,
+     "repair": 22.236878086865975,
+     "risk": 24.858641212703237,
+     "campaign": 21.8192095410829
+    }
+   },
+   "pop_test_struct_uc_02": {
+    "cost": 2.2411721711132295,
+    "se": 0.06263152637024251,
+    "parts": {
+     "inspection": 0.692799266092517,
+     "repair": 0.38130199531688863,
+     "risk": 1.1670709097038239
+    }
+   },
+   "pop_test_struct_uc_03": {
+    "cost": 22.916022356487026,
+    "se": 0.2639219121736363,
+    "parts": {
+     "inspection": 0.5926135537144142,
+     "repair": 7.602836597998157,
+     "risk": 7.655360165065543,
+     "campaign": 7.06521203970891
+    }
+   },
+   "pop_test_struct_uc_04": {
+    "cost": 33.35955505852831,
+    "se": 0.2285018235546247,
+    "parts": {
+     "inspection": 11.0612676481442,
+     "repair": 10.691342787950074,
+     "risk": 11.606944622434025
+    }
+   },
+   "pop_test_struct_uc_05": {
+    "cost": 10.688374174474637,
+    "se": 0.1439724602509873,
+    "parts": {
+     "inspection": 0.34887782015399244,
+     "repair": 2.2932200551490705,
+     "risk": 4.97420950111741,
+     "campaign": 3.0720667980541627
+    }
+   },
+   "pop_test_struct_uc_06": {
+    "cost": 6.417740400537554,
+    "se": 0.17126323456996642,
+    "parts": {
+     "inspection": 2.1748331704317643,
+     "repair": 2.7644203252572606,
+     "risk": 1.4784869048485285
+    }
+   },
+   "pop_test_struct_uc_07": {
+    "cost": 3.153241224974524,
+    "se": 9.932620078480713e-18,
+    "parts": {
+     "inspection": 0.0,
+     "repair": 0.0,
+     "risk": 3.153241224974524,
+     "campaign": 0.0
+    }
+   },
+   "pop_test_struct_uc_08": {
+    "cost": 91.73767874280819,
+    "se": 0.7375052208928962,
+    "parts": {
+     "inspection": 28.365077679845854,
+     "repair": 58.5374832406009,
+     "risk": 4.835117822361435
+    }
+   },
+   "pop_test_struct_uc_09": {
+    "cost": 84.98013968892558,
+    "se": 0.4782879214025318,
+    "parts": {
+     "inspection": 26.73986256544903,
+     "repair": 29.695222364578527,
+     "risk": 16.906112036584474,
+     "campaign": 11.63894272231354
+    }
+   },
+   "pop_test_struct_uc_10": {
+    "cost": 73.54263071660395,
+    "se": 0.569814127149874,
+    "parts": {
+     "inspection": 34.14189484796137,
+     "repair": 30.071238222404098,
+     "risk": 9.329497646238485
+    }
+   },
+   "pop_test_struct_uc_11": {
+    "cost": 311.8155302020251,
+    "se": 1.3929298393732634,
+    "parts": {
+     "inspection": 92.07636231692835,
+     "repair": 172.97255659633154,
+     "risk": 16.50913423293605,
+     "campaign": 30.257477055829217
+    }
+   },
+   "pop_test_struct_uc_12": {
+    "cost": 161.28290505553636,
+    "se": 0.5926573178895767,
+    "parts": {
+     "inspection": 67.48013782276033,
+     "repair": 66.52399157850188,
+     "risk": 27.27877565427418
+    }
+   },
+   "pop_test_struct_uc_13": {
+    "cost": 72.9021057783135,
+    "se": 0.5180867486505255,
+    "parts": {
+     "inspection": 10.92980135400163,
+     "repair": 36.10812967813095,
+     "risk": 10.398406193695047,
+     "campaign": 15.465768552485871
+    }
+   },
+   "pop_test_struct_uc_14": {
+    "cost": 93.14474579081664,
+    "se": 0.7721784619940429,
+    "parts": {
+     "inspection": 29.422446189237576,
+     "repair": 60.7149120370959,
+     "risk": 3.0073875644831642
+    }
+   },
+   "pop_test_struct_uc_15": {
+    "cost": 89.42080369160126,
+    "se": 0.48205590821341654,
+    "parts": {
+     "inspection": 23.597682407120793,
+     "repair": 29.291289102452495,
+     "risk": 22.73941673062436,
+     "campaign": 13.792415451403619
+    }
+   },
+   "pop_test_struct_uc_16": {
+    "cost": 110.61737805831439,
+    "se": 0.4645721848592738,
+    "parts": {
+     "inspection": 37.83079724643352,
+     "repair": 41.9393819501393,
+     "risk": 30.84719886174155
+    }
+   },
+   "pop_test_struct_uc_17": {
+    "cost": 160.73578307530272,
+    "se": 0.5699797066903545,
+    "parts": {
+     "inspection": 53.97651651114387,
+     "repair": 38.29330303879915,
+     "risk": 53.99219348153282,
+     "campaign": 14.47377004382691
+    }
+   },
+   "pop_test_struct_uc_18": {
+    "cost": 274.6681837489527,
+    "se": 1.1984771083173855,
+    "parts": {
+     "inspection": 103.61841841536763,
+     "repair": 161.24678684615003,
+     "risk": 9.802978487435002
+    }
+   },
+   "pop_test_struct_uc_19": {
+    "cost": 169.48147587353188,
+    "se": 0.7137225341963906,
+    "parts": {
+     "inspection": 53.448492219129314,
+     "repair": 64.09824395062195,
+     "risk": 14.97756274832703,
+     "campaign": 36.957176955453576
+    }
+   },
+   "pop_test_struct_uc_20": {
+    "cost": 634.2300550466394,
+    "se": 0.9284725862698983,
+    "parts": {
+     "inspection": 229.5766210118887,
+     "repair": 255.31823563723816,
+     "risk": 149.3351983975126
+    }
+   },
+   "pop_test_struct_uc_21": {
+    "cost": 439.2289542756889,
+    "se": 1.353411012048364,
+    "parts": {
+     "inspection": 101.71999229977597,
+     "repair": 221.70538606922358,
+     "risk": 20.146233169240677,
+     "campaign": 95.65734273744869
+    }
+   },
+   "pop_test_struct_uc_22": {
+    "cost": 297.9013193396239,
+    "se": 0.9109242565962452,
+    "parts": {
+     "inspection": 140.41593273610178,
+     "repair": 127.31694874550836,
+     "risk": 30.168437858013757
+    }
+   },
+   "pop_test_struct_uc_23": {
+    "cost": 35.28453290430979,
+    "se": 0.3573450558207246,
+    "parts": {
+     "inspection": 9.82059148152606,
+     "repair": 11.492327350979718,
+     "risk": 7.328543331949005,
+     "campaign": 6.643070739855013
+    }
+   },
+   "pop_test_struct_uc_24": {
+    "cost": 771.7761315632376,
+    "se": 1.725070928814359,
+    "parts": {
+     "inspection": 296.27509717980246,
+     "repair": 441.9214863584031,
+     "risk": 33.57954802503194
+    }
+   },
+   "pop_test_owf_00": {
+    "cost": 133.43432105082346,
+    "se": 0.4080723129169984,
+    "parts": {
+     "inspection": 18.636602989782403,
+     "repair": 34.05482801541912,
+     "risk": 80.74289004562195
+    }
+   },
+   "pop_test_owf_01": {
+    "cost": 133.52927591319346,
+    "se": 0.5016813701576132,
+    "parts": {
+     "inspection": 5.100521199859862,
+     "repair": 41.53984719487258,
+     "risk": 74.2569486138505,
+     "campaign": 12.631958904610519
+    }
+   },
+   "pop_test_owf_02": {
+    "cost": 204.2212991535682,
+    "se": 0.5769320044345793,
+    "parts": {
+     "inspection": 23.540250326121143,
+     "repair": 74.92209680506049,
+     "risk": 105.75895202238655
+    }
+   },
+   "pop_test_owf_03": {
+    "cost": 206.81934914890525,
+    "se": 0.5195253309850602,
+    "parts": {
+     "inspection": 7.7714438505440775,
+     "repair": 64.2612533854927,
+     "risk": 116.7308587409943,
+     "campaign": 18.055793171874186
+    }
+   },
+   "pop_test_owf_04": {
+    "cost": 166.18161153122907,
+    "se": 0.31810598077654084,
+    "parts": {
+     "inspection": 22.834652199345275,
+     "repair": 39.2106887548598,
+     "risk": 104.13627057702399
+    }
+   },
+   "pop_test_owf_05": {
+    "cost": 122.57654292649663,
+    "se": 0.2972727219449073,
+    "parts": {
+     "inspection": 2.011632714996029,
+     "repair": 44.16995356101879,
+     "risk": 69.40777355133794,
+     "campaign": 6.987183099143856
+    }
+   },
+   "pop_test_owf_06": {
+    "cost": 262.0215978370115,
+    "se": 0.3008901969434416,
+    "parts": {
+     "inspection": 35.88077128769879,
+     "repair": 39.25663959449062,
+     "risk": 186.88418695482204
+    }
+   },
+   "pop_test_owf_07": {
+    "cost": 83.08469565152286,
+    "se": 0.1848070321326147,
+    "parts": {
+     "inspection": 2.0174962706765935,
+     "repair": 20.787435235094417,
+     "risk": 53.72048056937535,
+     "campaign": 6.559283576376513
+    }
+   },
+   "pop_test_owf_08": {
+    "cost": 189.79563188198162,
+    "se": 0.2992703559803418,
+    "parts": {
+     "inspection": 25.008083167742058,
+     "repair": 34.951780589224754,
+     "risk": 129.8357681250148
+    }
+   },
+   "pop_test_owf_09": {
+    "cost": 732.8810125503965,
+    "se": 1.506675929397253,
+    "parts": {
+     "inspection": 36.84935963053688,
+     "repair": 251.38546003135448,
+     "risk": 385.6559898358944,
+     "campaign": 58.99020305261074
+    }
+   },
+   "pop_test_owf_10": {
+    "cost": 832.7863114104728,
+    "se": 0.17620820605813367,
+    "parts": {
+     "inspection": 29.26478087499999,
+     "repair": 191.5739341663306,
+     "risk": 611.9475963691422
+    }
+   },
+   "pop_test_owf_11": {
+    "cost": 666.5531250333078,
+    "se": 0.6859603800508542,
+    "parts": {
+     "inspection": 64.7308697876722,
+     "repair": 164.77830058431067,
+     "risk": 391.57524796026223,
+     "campaign": 45.46870670106274
+    }
+   },
+   "pop_test_owf_12": {
+    "cost": 1567.3426246257234,
+    "se": 0.18499541671680192,
+    "parts": {
+     "inspection": 91.24514138196882,
+     "repair": 561.423921045436,
+     "risk": 914.6735621983181
+    }
+   },
+   "pop_test_owf_13": {
+    "cost": 779.2881788901564,
+    "se": 1.3667694066184193,
+    "parts": {
+     "inspection": 52.77965901967018,
+     "repair": 230.48161939488793,
+     "risk": 475.87562783097604,
+     "campaign": 20.15127264462212
+    }
+   },
+   "pop_test_owf_14": {
+    "cost": 1588.2312155459795,
+    "se": 1.9147647987046617,
+    "parts": {
+     "inspection": 108.06552378637879,
+     "repair": 566.5246110546768,
+     "risk": 913.641080704924
+    }
+   },
+   "pop_test_owf_15": {
+    "cost": 651.932057048858,
+    "se": 1.0418612128988807,
+    "parts": {
+     "inspection": 66.12588522711506,
+     "repair": 184.03949476455932,
+     "risk": 362.931076495706,
+     "campaign": 38.83560056147763
+    }
+   },
+   "pop_test_owf_16": {
+    "cost": 211.2201469685161,
+    "se": 0.4397200916301982,
+    "parts": {
+     "inspection": 30.501505768692198,
+     "repair": 42.88703114470438,
+     "risk": 137.83161005511948
+    }
+   },
+   "pop_test_owf_17": {
+    "cost": 2319.8224757219896,
+    "se": 2.7427057281954577,
+    "parts": {
+     "inspection": 99.504796582951,
+     "repair": 922.6024764097118,
+     "risk": 1244.5594278504075,
+     "campaign": 53.15577487891911
+    }
+   },
+   "pop_test_owf_18": {
+    "cost": 751.4627333814227,
+    "se": 0.3748554722653919,
+    "parts": {
+     "inspection": 56.97321979824209,
+     "repair": 86.78219247203005,
+     "risk": 607.7073211111506
+    }
+   },
+   "pop_test_owf_19": {
+    "cost": 2334.2104518106526,
+    "se": 2.4570579049438668,
+    "parts": {
+     "inspection": 154.80652514625686,
+     "repair": 812.1264473054332,
+     "risk": 1341.4729023174255,
+     "campaign": 25.80457704153646
+    }
+   },
+   "pop_test_owf_20": {
+    "cost": 1629.2661963714054,
+    "se": 1.3025349732561737,
+    "parts": {
+     "inspection": 223.43339640253234,
+     "repair": 545.3805222995048,
+     "risk": 860.4522776693682
+    }
+   },
+   "pop_test_owf_21": {
+    "cost": 505.44140674354287,
+    "se": 0.8673146600451078,
+    "parts": {
+     "inspection": 55.108291782357746,
+     "repair": 129.76309876993088,
+     "risk": 290.1485987920561,
+     "campaign": 30.42141739919817
+    }
+   },
+   "pop_test_owf_22": {
+    "cost": 493.16780959694864,
+    "se": 0.6302785734292069,
+    "parts": {
+     "inspection": 43.96549403682118,
+     "repair": 76.20186947933503,
+     "risk": 373.00044608079236
+    }
+   },
+   "pop_test_owf_23": {
+    "cost": 1781.383481903362,
+    "se": 1.572628123150407,
+    "parts": {
+     "inspection": 217.77065377921596,
+     "repair": 515.2836616835351,
+     "risk": 1004.1453906264871,
+     "campaign": 44.18377581412395
+    }
+   },
+   "pop_test_owf_24": {
+    "cost": 606.5641084851816,
+    "se": 0.2216769634858884,
+    "parts": {
+     "inspection": 48.68928789886495,
+     "repair": 59.48511365027215,
+     "risk": 498.3897069360445
+    }
+   }
+  },
+  "train": {
+   "pop_train_struct_uc_00": {
+    "cost": 0.5645754907816434,
+    "se": 0.0,
+    "parts": {
+     "inspection": 0.0,
+     "repair": 0.0,
+     "risk": 0.5645754907816434
+    }
+   },
+   "pop_train_struct_uc_01": {
+    "cost": 17.382647670795105,
+    "se": 0.24740972459537006,
+    "parts": {
+     "inspection": 2.90810389942839,
+     "repair": 5.871392253810191,
+     "risk": 4.518904520394781,
+     "campaign": 4.084246997161743
+    }
+   },
+   "pop_train_struct_uc_02": {
+    "cost": 89.53635860406403,
+    "se": 0.6922386075055095,
+    "parts": {
+     "inspection": 33.049853561786136,
+     "repair": 52.58014213260611,
+     "risk": 3.9063629096717887
+    }
+   },
+   "pop_train_struct_uc_03": {
+    "cost": 154.9526939632354,
+    "se": 0.6579510076548365,
+    "parts": {
+     "inspection": 10.22072551588822,
+     "repair": 60.340023865405385,
+     "risk": 37.0485794693292,
+     "campaign": 47.34336511261259
+    }
+   },
+   "pop_train_struct_uc_04": {
+    "cost": 816.7967800207914,
+    "se": 0.9422677239461557,
+    "parts": {
+     "inspection": 376.82616823355374,
+     "repair": 337.883193141794,
+     "risk": 102.08741864544372
+    }
+   },
+   "pop_train_struct_uc_05": {
+    "cost": 81.60339736658719,
+    "se": 0.5782223019614271,
+    "parts": {
+     "inspection": 14.595230724028719,
+     "repair": 41.91135435458776,
+     "risk": 7.771611184015244,
+     "campaign": 17.32520110395548
+    }
+   },
+   "pop_train_owf_00": {
+    "cost": 176.23155121166127,
+    "se": 0.06720693489318716,
+    "parts": {
+     "inspection": 18.976083370990416,
+     "repair": 48.45400546012925,
+     "risk": 108.80146238054164
+    }
+   },
+   "pop_train_owf_01": {
+    "cost": 68.83456294160604,
+    "se": 3.178438425113828e-16,
+    "parts": {
+     "inspection": 0.0,
+     "repair": 13.268408625781241,
+     "risk": 55.56615431582483,
+     "campaign": 0.0
+    }
+   },
+   "pop_train_owf_02": {
+    "cost": 394.304606042441,
+    "se": 0.5075811170757621,
+    "parts": {
+     "inspection": 44.277473370679196,
+     "repair": 108.5202375382807,
+     "risk": 241.50689513348112
+    }
+   },
+   "pop_train_owf_03": {
+    "cost": 1209.161992985274,
+    "se": 1.33670806848421,
+    "parts": {
+     "inspection": 86.55643784825584,
+     "repair": 410.2157052607153,
+     "risk": 675.3274219998018,
+     "campaign": 37.06242787650111
+    }
+   },
+   "pop_train_owf_04": {
+    "cost": 3393.2926666073727,
+    "se": 1.664156851775377,
+    "parts": {
+     "inspection": 358.3349859963098,
+     "repair": 868.6368389884902,
+     "risk": 2166.3208416225725
+    }
+   },
+   "pop_train_owf_05": {
+    "cost": 666.3559201070316,
+    "se": 1.3075816996283276,
+    "parts": {
+     "inspection": 68.79309027141292,
+     "repair": 262.2826466058376,
+     "risk": 295.06212210443607,
+     "campaign": 40.218061125345045
+    }
+   }
+  },
+  "benchmark": {
+   "struct_uc_10": {
+    "cost": 55.795562242034194,
+    "se": 0.17986933242173692
+   },
+   "struct_uc_50": {
+    "cost": 234.49665704948828,
+    "se": 0.48241750956272283
+   },
+   "owf_1_per_level": {
+    "cost": 52.37298385678329,
+    "se": 0.07824773644051757
+   },
+   "owf_5_per_level": {
+    "cost": 262.08531744033826,
+    "se": 0.16980560002296002
+   }
+  },
+  "search_objective": 1.0500686830136952
+ },
+ "pruned": {
+  "id": "c0088 pruned",
+  "text": "PARAMS = {\n    # name: (value, low, high, scale)\n    \"w_fut\":  (0.0679, 0.001, 3.0,   \"log\"),\n    \"k_ins\":  (3.19,   0.005, 100.0, \"log\"),\n    \"a_ins\":  (1.12,   0.2,   1.3,   \"linear\"),\n    \"k_camp\": (1.94,   0.001, 100.0, \"log\"),\n    \"a_wind\": (2.14,   0.2,   10.0,  \"log\"),\n    \"urg\":    (4.07,   0.0,   10.0,  \"linear\"),\n    \"b_wind\": (1.45,   0.1,   20.0,  \"log\"),\n    \"camp_w\": (2.11,   0.03,  10.0,  \"log\"),\n    \"w_exp\":  (0.3,    0.001, 10.0,  \"log\"),\n}\n\ndef policy(assets, system, t, memory, c):\n    cr = assets['cost_repair']\n    ci = assets['cost_inspect']\n    active = system['steps_left'] > 1\n    present = assets['cost_failure'] * assets['importance'] * assets['pf']\n    if system['units'] == 1:\n        exposure = present + c['w_fut'] * assets['risk_wait_6']\n        repair = active & (exposure > cr)\n        threshold = c['k_ins'] * cr * np.exp(c['a_ins'] * np.log(ci / cr))\n        inspect = active & ~repair & (exposure > threshold)\n        worth = np.any(repair, axis=1, keepdims=True) | (system_sum(np.where(inspect, exposure, 0)) > c['k_camp'] * system['campaign_price'])\n        action = worth * (REPAIR * repair + inspect)\n    else:\n        net_r = assets['repair_gain_3'] + c['urg'] * assets['risk_next'] - c['a_wind'] * cr\n        net_i = np.maximum(assets['inspection_value_6'] + c['w_exp'] * present - c['b_wind'] * ci, 0)\n        repair = net_r > 0\n        inspect = active & ~repair & (net_i > 0)\n        free = repair\n        total = system_sum(net_i)\n        worth = total > c['camp_w'] * system['campaign_price']\n        action = np.where(worth | free, REPAIR * repair + inspect, NO_ACTION)\n    return (action, assets['pf'])\n",
+  "objective": 1.0415163437589408,
+  "complexity": 19,
+  "lines": 22,
+  "constants": 9,
+  "fields": [
+   "campaign_price",
+   "cost_failure",
+   "cost_inspect",
+   "cost_repair",
+   "importance",
+   "inspection_value_6",
+   "pf",
+   "repair_gain_3",
+   "risk_next",
+   "risk_wait_6",
+   "steps_left",
+   "units"
+  ],
+  "dead": [],
+  "test": {
+   "pop_test_struct_uc_00": {
+    "cost": 36.83772655979889,
+    "se": 0.2202054891098274,
+    "parts": {
+     "inspection": 8.050232597939234,
+     "repair": 11.195403883114755,
+     "risk": 17.5920900787449
+    }
+   },
+   "pop_test_struct_uc_01": {
+    "cost": 79.53977430970573,
+    "se": 0.40677358143005266,
+    "parts": {
+     "inspection": 8.714569326985025,
+     "repair": 20.80575075479636,
+     "risk": 25.696580078241837,
+     "campaign": 24.32287414968251
+    }
+   },
+   "pop_test_struct_uc_02": {
+    "cost": 2.7157991606692096,
+    "se": 0.08165465440319915,
+    "parts": {
+     "inspection": 0.669432042742588,
+     "repair": 1.0163041196854996,
+     "risk": 1.030062998241122
+    }
+   },
+   "pop_test_struct_uc_03": {
+    "cost": 24.790556681782792,
+    "se": 0.25948372033561823,
+    "parts": {
+     "inspection": 0.49641948208388365,
+     "repair": 10.051669512908882,
+     "risk": 8.109042630001369,
+     "campaign": 6.1334250567886555
+    }
+   },
+   "pop_test_struct_uc_04": {
+    "cost": 36.95985083831457,
+    "se": 0.22780309532202317,
+    "parts": {
+     "inspection": 10.627998791418934,
+     "repair": 11.291025059351881,
+     "risk": 15.040826987543756
+    }
+   },
+   "pop_test_struct_uc_05": {
+    "cost": 10.901300811153792,
+    "se": 0.1507770589770777,
+    "parts": {
+     "inspection": 0.37664641270148136,
+     "repair": 2.553647255874504,
+     "risk": 4.636221093947481,
+     "campaign": 3.3347860486303245
+    }
+   },
+   "pop_test_struct_uc_06": {
+    "cost": 6.426555544438192,
+    "se": 0.15656641647600666,
+    "parts": {
+     "inspection": 1.8621457252093991,
+     "repair": 2.253865948439389,
+     "risk": 2.3105438707894037
+    }
+   },
+   "pop_test_struct_uc_07": {
+    "cost": 3.153241224974524,
+    "se": 9.932620078480713e-18,
+    "parts": {
+     "inspection": 0.0,
+     "repair": 0.0,
+     "risk": 3.153241224974524,
+     "campaign": 0.0
+    }
+   },
+   "pop_test_struct_uc_08": {
+    "cost": 83.61295519754945,
+    "se": 0.6148016974157965,
+    "parts": {
+     "inspection": 24.051658592759217,
+     "repair": 42.62605277953326,
+     "risk": 16.93524382525698
+    }
+   },
+   "pop_test_struct_uc_09": {
+    "cost": 89.92146325223001,
+    "se": 0.4977449792625763,
+    "parts": {
+     "inspection": 24.53112543799899,
+     "repair": 26.567596859231866,
+     "risk": 27.321979066914224,
+     "campaign": 11.500761888084925
+    }
+   },
+   "pop_test_struct_uc_10": {
+    "cost": 84.8488498220947,
+    "se": 0.510666843369936,
+    "parts": {
+     "inspection": 28.201234468722134,
+     "repair": 33.54952603960518,
+     "risk": 23.098089313767392
+    }
+   },
+   "pop_test_struct_uc_11": {
+    "cost": 280.76143585212105,
+    "se": 1.046575488755284,
+    "parts": {
+     "inspection": 70.85253305105321,
+     "repair": 114.01327470465124,
+     "risk": 66.81930940547096,
+     "campaign": 29.076318690945612
+    }
+   },
+   "pop_test_struct_uc_12": {
+    "cost": 177.88543379622004,
+    "se": 0.5184567649495094,
+    "parts": {
+     "inspection": 53.42328527891885,
+     "repair": 60.32194299979055,
+     "risk": 64.14020551751065
+    }
+   },
+   "pop_test_struct_uc_13": {
+    "cost": 74.70895075861841,
+    "se": 0.493007590291135,
+    "parts": {
+     "inspection": 10.626493695332272,
+     "repair": 26.88501788172854,
+     "risk": 20.66873268546383,
+     "campaign": 16.528706496093765
+    }
+   },
+   "pop_test_struct_uc_14": {
+    "cost": 78.28214517936952,
+    "se": 0.6227478355800234,
+    "parts": {
+     "inspection": 25.342021773817883,
+     "repair": 41.27987192204541,
+     "risk": 11.660251483506231
+    }
+   },
+   "pop_test_struct_uc_15": {
+    "cost": 94.2619151107021,
+    "se": 0.47389545379911624,
+    "parts": {
+     "inspection": 18.890363794914077,
+     "repair": 29.092158610611854,
+     "risk": 33.27807963300825,
+     "campaign": 13.001313072167926
+    }
+   },
+   "pop_test_struct_uc_16": {
+    "cost": 123.25440886080773,
+    "se": 0.37456822368452514,
+    "parts": {
+     "inspection": 30.36407459285307,
+     "repair": 41.566391050711815,
+     "risk": 51.32394321724285
+    }
+   },
+   "pop_test_struct_uc_17": {
+    "cost": 170.9321287216712,
+    "se": 0.5959833990726441,
+    "parts": {
+     "inspection": 49.63232526243435,
+     "repair": 39.241324175011336,
+     "risk": 68.73822388329428,
+     "campaign": 13.320255400931241
+    }
+   },
+   "pop_test_struct_uc_18": {
+    "cost": 234.2409197103637,
+    "se": 0.9256980428561074,
+    "parts": {
+     "inspection": 87.73863812352937,
+     "repair": 106.79230046788246,
+     "risk": 39.70998111895188
+    }
+   },
+   "pop_test_struct_uc_19": {
+    "cost": 170.8990722808044,
+    "se": 0.6915180006967884,
+    "parts": {
+     "inspection": 49.64212729280822,
+     "repair": 54.61583488634025,
+     "risk": 28.831149820131724,
+     "campaign": 37.80996028152422
+    }
+   },
+   "pop_test_struct_uc_20": {
+    "cost": 685.4852065433712,
+    "se": 0.797164951771191,
+    "parts": {
+     "inspection": 208.5468942950824,
+     "repair": 217.76209020797313,
+     "risk": 259.1762220403157
+    }
+   },
+   "pop_test_struct_uc_21": {
+    "cost": 389.3333295248683,
+    "se": 1.071344513992298,
+    "parts": {
+     "inspection": 101.91977270703242,
+     "repair": 131.4340226739506,
+     "risk": 42.782565490744574,
+     "campaign": 113.19696865314064
+    }
+   },
+   "pop_test_struct_uc_22": {
+    "cost": 307.23810532094996,
+    "se": 0.8056694698892567,
+    "parts": {
+     "inspection": 122.13811233432568,
+     "repair": 112.7864504784492,
+     "risk": 72.3135425081751
+    }
+   },
+   "pop_test_struct_uc_23": {
+    "cost": 36.67885389781104,
+    "se": 0.39006500478662026,
+    "parts": {
+     "inspection": 8.58584306911549,
+     "repair": 12.216933103997148,
+     "risk": 9.425178787595328,
+     "campaign": 6.450898937103071
+    }
+   },
+   "pop_test_struct_uc_24": {
+    "cost": 675.2461922978629,
+    "se": 1.4592041159704667,
+    "parts": {
+     "inspection": 281.59826971218416,
+     "repair": 295.67663448853733,
+     "risk": 97.97128809714145
+    }
+   },
+   "pop_test_owf_00": {
+    "cost": 133.09204559520845,
+    "se": 0.42476688281585806,
+    "parts": {
+     "inspection": 20.201281174997675,
+     "repair": 39.09295495168558,
+     "risk": 73.7978094685252
+    }
+   },
+   "pop_test_owf_01": {
+    "cost": 138.3856031891675,
+    "se": 0.4823040066852279,
+    "parts": {
+     "inspection": 4.551358286054537,
+     "repair": 46.241204170716884,
+     "risk": 73.47967952148346,
+     "campaign": 14.113361210912625
+    }
+   },
+   "pop_test_owf_02": {
+    "cost": 197.7966078730825,
+    "se": 0.5884561414383841,
+    "parts": {
+     "inspection": 24.970627220741804,
+     "repair": 68.4970715918317,
+     "risk": 104.32890906050902
+    }
+   },
+   "pop_test_owf_03": {
+    "cost": 206.18503758770078,
+    "se": 0.4434849103845303,
+    "parts": {
+     "inspection": 5.36861679300265,
+     "repair": 64.60383355646019,
+     "risk": 120.55237973918142,
+     "campaign": 15.660207499056513
+    }
+   },
+   "pop_test_owf_04": {
+    "cost": 163.8590846940308,
+    "se": 0.366179503031291,
+    "parts": {
+     "inspection": 31.877259318647237,
+     "repair": 50.48323879346012,
+     "risk": 81.49858658192346
+    }
+   },
+   "pop_test_owf_05": {
+    "cost": 118.69577732338625,
+    "se": 0.35177918449376505,
+    "parts": {
+     "inspection": 3.0812143438149966,
+     "repair": 40.008118265455586,
+     "risk": 64.55700457529353,
+     "campaign": 11.049440138822138
+    }
+   },
+   "pop_test_owf_06": {
+    "cost": 257.25761593020553,
+    "se": 0.28111356743476523,
+    "parts": {
+     "inspection": 47.9529869048478,
+     "repair": 71.83522914228017,
+     "risk": 137.46939988307756
+    }
+   },
+   "pop_test_owf_07": {
+    "cost": 92.61821462931059,
+    "se": 6.356876850227656e-16,
+    "parts": {
+     "inspection": 0.0,
+     "repair": 23.232570525070056,
+     "risk": 69.38564410424053,
+     "campaign": 0.0
+    }
+   },
+   "pop_test_owf_08": {
+    "cost": 180.27304197082336,
+    "se": 0.37435094688649856,
+    "parts": {
+     "inspection": 44.61883340343534,
+     "repair": 49.23440633851141,
+     "risk": 86.41980222887662
+    }
+   },
+   "pop_test_owf_09": {
+    "cost": 712.1225388800453,
+    "se": 1.4339271672413705,
+    "parts": {
+     "inspection": 51.90268666825819,
+     "repair": 197.7488200237627,
+     "risk": 376.7615701748739,
+     "campaign": 85.70946201315046
+    }
+   },
+   "pop_test_owf_10": {
+    "cost": 776.0112328599971,
+    "se": 0.37642839365366026,
+    "parts": {
+     "inspection": 81.74675178809431,
+     "repair": 261.24243816897325,
+     "risk": 433.02204290292934
+    }
+   },
+   "pop_test_owf_11": {
+    "cost": 634.7480816863413,
+    "se": 0.6666086530747478,
+    "parts": {
+     "inspection": 49.74418797448785,
+     "repair": 221.84651923026604,
+     "risk": 338.6292128179702,
+     "campaign": 24.528161663617254
+    }
+   },
+   "pop_test_owf_12": {
+    "cost": 1594.5522583078714,
+    "se": 0.6348063093385735,
+    "parts": {
+     "inspection": 179.2728646295921,
+     "repair": 490.5620821446881,
+     "risk": 924.7173115335913
+    }
+   },
+   "pop_test_owf_13": {
+    "cost": 874.5725961271643,
+    "se": 1.3451490450031196,
+    "parts": {
+     "inspection": 37.46870996301869,
+     "repair": 377.5220608461035,
+     "risk": 443.2351716097293,
+     "campaign": 16.346653708312893
+    }
+   },
+   "pop_test_owf_14": {
+    "cost": 1549.1052552999363,
+    "se": 2.2513370146413094,
+    "parts": {
+     "inspection": 143.13527849069803,
+     "repair": 466.6631111618092,
+     "risk": 939.306865647429
+    }
+   },
+   "pop_test_owf_15": {
+    "cost": 650.7412205159225,
+    "se": 0.9940069113429609,
+    "parts": {
+     "inspection": 57.61603490518103,
+     "repair": 176.00219688364606,
+     "risk": 374.39256031987594,
+     "campaign": 42.73042840721936
+    }
+   },
+   "pop_test_owf_16": {
+    "cost": 197.432087124538,
+    "se": 0.3831492692241712,
+    "parts": {
+     "inspection": 22.942704679041665,
+     "repair": 30.325064137341542,
+     "risk": 144.16431830815483
+    }
+   },
+   "pop_test_owf_17": {
+    "cost": 2307.746709354532,
+    "se": 2.78185081064819,
+    "parts": {
+     "inspection": 75.05329605611021,
+     "repair": 823.6996268215483,
+     "risk": 1354.9941105724172,
+     "campaign": 53.99967590445608
+    }
+   },
+   "pop_test_owf_18": {
+    "cost": 743.0387660951011,
+    "se": 0.7138319781129931,
+    "parts": {
+     "inspection": 151.03124588686006,
+     "repair": 103.36116914254788,
+     "risk": 488.64635106569307
+    }
+   },
+   "pop_test_owf_19": {
+    "cost": 2333.9898031682287,
+    "se": 2.204342420966436,
+    "parts": {
+     "inspection": 101.90739434743536,
+     "repair": 738.1996424670233,
+     "risk": 1467.8175763275938,
+     "campaign": 26.06519002617606
+    }
+   },
+   "pop_test_owf_20": {
+    "cost": 1600.6048531389715,
+    "se": 1.3828412482919128,
+    "parts": {
+     "inspection": 237.38543240082433,
+     "repair": 540.387540824369,
+     "risk": 822.831879913778
+    }
+   },
+   "pop_test_owf_21": {
+    "cost": 526.0207825457524,
+    "se": 0.8615411318885768,
+    "parts": {
+     "inspection": 47.405126424439715,
+     "repair": 113.36755427068262,
+     "risk": 323.9656162833598,
+     "campaign": 41.28248556727026
+    }
+   },
+   "pop_test_owf_22": {
+    "cost": 490.97190015523074,
+    "se": 0.6108080530057011,
+    "parts": {
+     "inspection": 45.974252240555096,
+     "repair": 77.78176461473765,
+     "risk": 367.21588329993796
+    }
+   },
+   "pop_test_owf_23": {
+    "cost": 1776.2281477594124,
+    "se": 1.7003030205999778,
+    "parts": {
+     "inspection": 222.94196479099173,
+     "repair": 469.72606468749416,
+     "risk": 1038.6562394325974,
+     "campaign": 44.903878848328866
+    }
+   },
+   "pop_test_owf_24": {
+    "cost": 603.0428434961599,
+    "se": 0.35156172668695496,
+    "parts": {
+     "inspection": 84.82140868850183,
+     "repair": 96.98435184553115,
+     "risk": 421.2370829621268
+    }
+   }
+  },
+  "train": {
+   "pop_train_struct_uc_00": {
+    "cost": 0.5645754907816434,
+    "se": 0.0,
+    "parts": {
+     "inspection": 0.0,
+     "repair": 0.0,
+     "risk": 0.5645754907816434
+    }
+   },
+   "pop_train_struct_uc_01": {
+    "cost": 18.884477115961186,
+    "se": 0.2536413907079958,
+    "parts": {
+     "inspection": 2.651368328231084,
+     "repair": 5.294176160090121,
+     "risk": 6.960355724435685,
+     "campaign": 3.978576903204297
+    }
+   },
+   "pop_train_struct_uc_02": {
+    "cost": 81.72326511121071,
+    "se": 0.61190217510668,
+    "parts": {
+     "inspection": 26.745600323015587,
+     "repair": 41.01234258622055,
+     "risk": 13.96532220197458
+    }
+   },
+   "pop_train_struct_uc_03": {
+    "cost": 154.79985301718412,
+    "se": 0.6212554316450041,
+    "parts": {
+     "inspection": 11.330272075595635,
+     "repair": 47.07944187111154,
+     "risk": 42.72011365267548,
+     "campaign": 53.67002541780149
+    }
+   },
+   "pop_train_struct_uc_04": {
+    "cost": 859.0530244824597,
+    "se": 0.835584070170523,
+    "parts": {
+     "inspection": 345.20770372636474,
+     "repair": 265.79216955988227,
+     "risk": 248.05315119621272
+    }
+   },
+   "pop_train_struct_uc_05": {
+    "cost": 78.40096865007318,
+    "se": 0.5280289456690389,
+    "parts": {
+     "inspection": 13.309580486161307,
+     "repair": 30.089679571333452,
+     "risk": 16.47382668789364,
+     "campaign": 18.527881904684772
+    }
+   },
+   "pop_train_owf_00": {
+    "cost": 168.55489559284072,
+    "se": 0.1429224464556641,
+    "parts": {
+     "inspection": 17.970194612875012,
+     "repair": 47.29859894209035,
+     "risk": 103.28610203787534
+    }
+   },
+   "pop_train_owf_01": {
+    "cost": 70.01369015499424,
+    "se": 0.0,
+    "parts": {
+     "inspection": 0.0,
+     "repair": 12.604988194492183,
+     "risk": 57.40870196050207,
+     "campaign": 0.0
+    }
+   },
+   "pop_train_owf_02": {
+    "cost": 408.4552803353367,
+    "se": 0.7314990282293561,
+    "parts": {
+     "inspection": 63.87324702900645,
+     "repair": 130.73724389211355,
+     "risk": 213.8447894142166
+    }
+   },
+   "pop_train_owf_03": {
+    "cost": 1134.9165248599904,
+    "se": 1.1766855957714206,
+    "parts": {
+     "inspection": 74.87459764099899,
+     "repair": 422.99975829170654,
+     "risk": 606.5069813747073,
+     "campaign": 30.535187552577682
+    }
+   },
+   "pop_train_owf_04": {
+    "cost": 3390.167312254013,
+    "se": 2.2236481192323563,
+    "parts": {
+     "inspection": 637.0667549017141,
+     "repair": 928.630487107408,
+     "risk": 1824.470070244891
+    }
+   },
+   "pop_train_owf_05": {
+    "cost": 669.1683593957578,
+    "se": 1.0905723533178155,
+    "parts": {
+     "inspection": 33.85293959073587,
+     "repair": 196.43357859104157,
+     "risk": 402.2130586910729,
+     "campaign": 36.66878252290748
+    }
+   }
+  },
+  "benchmark": {
+   "struct_uc_10": {
+    "cost": 61.147127000024334,
+    "se": 0.14744404423504628
+   },
+   "struct_uc_50": {
+    "cost": 253.7066527936386,
+    "se": 0.3567506444481313
+   },
+   "owf_1_per_level": {
+    "cost": 58.24752522200693,
+    "se": 0.10281616521672024
+   },
+   "owf_5_per_level": {
+    "cost": 261.04448286145265,
+    "se": 0.22866453261259218
+   }
+  }
+ },
+ "own": {
+  "pop_test_struct_uc_00": {
+   "cost": 31.259595827297954,
+   "se": 0.3225759918382489,
+   "constants": {
+    "w_fut": 0.0168,
+    "k_det": 0.874,
+    "k_ins": 0.266,
+    "a_ins": 0.818,
+    "e_tol": 1.12,
+    "k_camp": 0.00293,
+    "a_wind": 1.82,
+    "urg": 8.9,
+    "b_wind": 0.541,
+    "camp_w": 1.11,
+    "w_exp": 8.59,
+    "w_det": 4.64
+   }
+  },
+  "pop_test_struct_uc_01": {
+   "cost": 75.23101158770238,
+   "se": 0.4171470823804201,
+   "constants": {
+    "w_fut": 0.665,
+    "k_det": 0.476,
+    "k_ins": 0.0346,
+    "a_ins": 0.653,
+    "e_tol": -0.696,
+    "k_camp": 7.0,
+    "a_wind": 0.591,
+    "urg": 2.5,
+    "b_wind": 18.9,
+    "camp_w": 2.42,
+    "w_exp": 0.00765,
+    "w_det": 2.26
+   }
+  },
+  "pop_test_struct_uc_02": {
+   "cost": 2.198891128866916,
+   "se": 0.0659438624230576,
+   "constants": {
+    "w_fut": 0.376,
+    "k_det": 3.23,
+    "k_ins": 0.0996,
+    "a_ins": 0.201,
+    "e_tol": -1.5,
+    "k_camp": 0.0327,
+    "a_wind": 0.941,
+    "urg": 0.32,
+    "b_wind": 8.1,
+    "camp_w": 0.0618,
+    "w_exp": 0.00351,
+    "w_det": 0.232
+   }
+  },
+  "pop_test_struct_uc_03": {
+   "cost": 23.128504768026872,
+   "se": 0.303513806254858,
+   "constants": {
+    "w_fut": 0.00572,
+    "k_det": 0.598,
+    "k_ins": 0.0136,
+    "a_ins": 0.972,
+    "e_tol": -0.893,
+    "k_camp": 0.236,
+    "a_wind": 0.226,
+    "urg": 9.1,
+    "b_wind": 5.72,
+    "camp_w": 7.42,
+    "w_exp": 0.00548,
+    "w_det": 1.48
+   }
+  },
+  "pop_test_struct_uc_04": {
+   "cost": 33.22810013344367,
+   "se": 0.23543942576463442,
+   "constants": {
+    "w_fut": 1.28,
+    "k_det": 2.97,
+    "k_ins": 23.6,
+    "a_ins": 1.27,
+    "e_tol": 0.503,
+    "k_camp": 0.0115,
+    "a_wind": 6.96,
+    "urg": 2.12,
+    "b_wind": 0.259,
+    "camp_w": 0.593,
+    "w_exp": 0.00385,
+    "w_det": 2.13
+   }
+  },
+  "pop_test_struct_uc_05": {
+   "cost": 10.326182992104538,
+   "se": 0.16087497198484074,
+   "constants": {
+    "w_fut": 0.581,
+    "k_det": 1.47,
+    "k_ins": 0.271,
+    "a_ins": 0.596,
+    "e_tol": -1.09,
+    "k_camp": 3.02,
+    "a_wind": 8.39,
+    "urg": 8.58,
+    "b_wind": 2.2,
+    "camp_w": 0.648,
+    "w_exp": 0.287,
+    "w_det": 0.0757
+   }
+  },
+  "pop_test_struct_uc_06": {
+   "cost": 5.650364041466159,
+   "se": 0.15177557299974237,
+   "constants": {
+    "w_fut": 0.894,
+    "k_det": 17.4,
+    "k_ins": 2.32,
+    "a_ins": 1.04,
+    "e_tol": 1.5,
+    "k_camp": 0.0316,
+    "a_wind": 2.03,
+    "urg": 7.74,
+    "b_wind": 5.78,
+    "camp_w": 0.0308,
+    "w_exp": 0.104,
+    "w_det": 0.457
+   }
+  },
+  "pop_test_struct_uc_07": {
+   "cost": 3.153241224974524,
+   "se": 9.932620078480713e-18,
+   "constants": {
+    "w_fut": 0.0679,
+    "k_det": 0.829,
+    "k_ins": 3.19,
+    "a_ins": 1.12,
+    "e_tol": -0.507,
+    "k_camp": 1.94,
+    "a_wind": 2.14,
+    "urg": 4.07,
+    "b_wind": 1.45,
+    "camp_w": 2.11,
+    "w_exp": 0.3,
+    "w_det": 0.5
+   }
+  },
+  "pop_test_struct_uc_08": {
+   "cost": 78.13817497331752,
+   "se": 0.5741847460779699,
+   "constants": {
+    "w_fut": 0.0953,
+    "k_det": 1.74,
+    "k_ins": 2.55,
+    "a_ins": 1.11,
+    "e_tol": 1.4,
+    "k_camp": 1.93,
+    "a_wind": 0.548,
+    "urg": 9.21,
+    "b_wind": 0.884,
+    "camp_w": 0.0304,
+    "w_exp": 0.0212,
+    "w_det": 3.73
+   }
+  },
+  "pop_test_struct_uc_09": {
+   "cost": 83.89573735300422,
+   "se": 0.4791349117800128,
+   "constants": {
+    "w_fut": 1.01,
+    "k_det": 3.68,
+    "k_ins": 0.806,
+    "a_ins": 0.269,
+    "e_tol": -0.781,
+    "k_camp": 21.5,
+    "a_wind": 4.61,
+    "urg": 3.98,
+    "b_wind": 0.946,
+    "camp_w": 0.0926,
+    "w_exp": 10.0,
+    "w_det": 1.72
+   }
+  },
+  "pop_test_struct_uc_10": {
+   "cost": 71.8992270970133,
+   "se": 0.5260176557066586,
+   "constants": {
+    "w_fut": 1.01,
+    "k_det": 7.98,
+    "k_ins": 11.7,
+    "a_ins": 1.12,
+    "e_tol": -0.169,
+    "k_camp": 0.162,
+    "a_wind": 0.225,
+    "urg": 4.13,
+    "b_wind": 1.55,
+    "camp_w": 0.108,
+    "w_exp": 0.358,
+    "w_det": 0.651
+   }
+  },
+  "pop_test_struct_uc_11": {
+   "cost": 272.9782953788334,
+   "se": 1.0108023838750713,
+   "constants": {
+    "w_fut": 0.0712,
+    "k_det": 1.06,
+    "k_ins": 0.223,
+    "a_ins": 0.476,
+    "e_tol": 1.27,
+    "k_camp": 0.00857,
+    "a_wind": 0.53,
+    "urg": 8.01,
+    "b_wind": 0.808,
+    "camp_w": 0.141,
+    "w_exp": 5.3,
+    "w_det": 4.95
+   }
+  },
+  "pop_test_struct_uc_12": {
+   "cost": 163.140177195795,
+   "se": 0.5446185109959593,
+   "constants": {
+    "w_fut": 0.0318,
+    "k_det": 0.156,
+    "k_ins": 0.295,
+    "a_ins": 1.03,
+    "e_tol": 1.33,
+    "k_camp": 19.1,
+    "a_wind": 0.454,
+    "urg": 0.853,
+    "b_wind": 0.753,
+    "camp_w": 3.66,
+    "w_exp": 0.0707,
+    "w_det": 1.6
+   }
+  },
+  "pop_test_struct_uc_13": {
+   "cost": 73.6431898308682,
+   "se": 0.48781858212539075,
+   "constants": {
+    "w_fut": 0.0679,
+    "k_det": 0.829,
+    "k_ins": 3.19,
+    "a_ins": 1.12,
+    "e_tol": -0.507,
+    "k_camp": 1.94,
+    "a_wind": 2.14,
+    "urg": 4.07,
+    "b_wind": 1.45,
+    "camp_w": 2.11,
+    "w_exp": 0.3,
+    "w_det": 0.5
+   }
+  },
+  "pop_test_struct_uc_14": {
+   "cost": 77.46925079923149,
+   "se": 0.6197412894345551,
+   "constants": {
+    "w_fut": 0.454,
+    "k_det": 6.01,
+    "k_ins": 0.527,
+    "a_ins": 0.414,
+    "e_tol": 1.28,
+    "k_camp": 10.7,
+    "a_wind": 0.208,
+    "urg": 0.52,
+    "b_wind": 0.314,
+    "camp_w": 0.0302,
+    "w_exp": 0.156,
+    "w_det": 3.36
+   }
+  },
+  "pop_test_struct_uc_15": {
+   "cost": 91.44228878605898,
+   "se": 0.4942259827823378,
+   "constants": {
+    "w_fut": 1.71,
+    "k_det": 5.19,
+    "k_ins": 62.5,
+    "a_ins": 1.3,
+    "e_tol": -1.38,
+    "k_camp": 12.4,
+    "a_wind": 0.378,
+    "urg": 4.85,
+    "b_wind": 6.16,
+    "camp_w": 1.42,
+    "w_exp": 0.0648,
+    "w_det": 3.55
+   }
+  },
+  "pop_test_struct_uc_16": {
+   "cost": 111.29867986228436,
+   "se": 0.4611894861373177,
+   "constants": {
+    "w_fut": 1.29,
+    "k_det": 4.82,
+    "k_ins": 10.3,
+    "a_ins": 1.08,
+    "e_tol": -0.313,
+    "k_camp": 0.00168,
+    "a_wind": 0.342,
+    "urg": 5.11,
+    "b_wind": 0.954,
+    "camp_w": 0.616,
+    "w_exp": 0.00355,
+    "w_det": 1.12
+   }
+  },
+  "pop_test_struct_uc_17": {
+   "cost": 155.03622909487106,
+   "se": 0.5898636970359106,
+   "constants": {
+    "w_fut": 2.89,
+    "k_det": 6.05,
+    "k_ins": 24.5,
+    "a_ins": 1.1,
+    "e_tol": 0.509,
+    "k_camp": 82.7,
+    "a_wind": 0.708,
+    "urg": 3.6,
+    "b_wind": 1.46,
+    "camp_w": 7.26,
+    "w_exp": 0.0141,
+    "w_det": 4.42
+   }
+  },
+  "pop_test_struct_uc_18": {
+   "cost": 235.18499181654383,
+   "se": 0.9383115784487975,
+   "constants": {
+    "w_fut": 0.0637,
+    "k_det": 0.849,
+    "k_ins": 0.234,
+    "a_ins": 0.566,
+    "e_tol": 0.719,
+    "k_camp": 0.227,
+    "a_wind": 0.914,
+    "urg": 8.45,
+    "b_wind": 17.8,
+    "camp_w": 0.781,
+    "w_exp": 0.00467,
+    "w_det": 2.4
+   }
+  },
+  "pop_test_struct_uc_19": {
+   "cost": 167.54397582888592,
+   "se": 0.7691405873916419,
+   "constants": {
+    "w_fut": 0.352,
+    "k_det": 1.49,
+    "k_ins": 42.6,
+    "a_ins": 1.09,
+    "e_tol": -0.534,
+    "k_camp": 3.52,
+    "a_wind": 0.305,
+    "urg": 8.73,
+    "b_wind": 10.9,
+    "camp_w": 0.185,
+    "w_exp": 0.00125,
+    "w_det": 2.77
+   }
+  },
+  "pop_test_struct_uc_20": {
+   "cost": 629.262315455083,
+   "se": 0.9420287252327791,
+   "constants": {
+    "w_fut": 0.5,
+    "k_det": 0.131,
+    "k_ins": 8.21,
+    "a_ins": 1.07,
+    "e_tol": 0.0137,
+    "k_camp": 29.7,
+    "a_wind": 1.39,
+    "urg": 1.97,
+    "b_wind": 2.6,
+    "camp_w": 2.7,
+    "w_exp": 9.76,
+    "w_det": 0.44
+   }
+  },
+  "pop_test_struct_uc_21": {
+   "cost": 388.8898573571407,
+   "se": 1.1018949527781723,
+   "constants": {
+    "w_fut": 0.0749,
+    "k_det": 0.974,
+    "k_ins": 8.17,
+    "a_ins": 1.02,
+    "e_tol": -1.34,
+    "k_camp": 2.81,
+    "a_wind": 0.83,
+    "urg": 1.63,
+    "b_wind": 1.35,
+    "camp_w": 0.803,
+    "w_exp": 0.0292,
+    "w_det": 2.13
+   }
+  },
+  "pop_test_struct_uc_22": {
+   "cost": 294.26810114503,
+   "se": 0.7914685941899704,
+   "constants": {
+    "w_fut": 1.17,
+    "k_det": 6.62,
+    "k_ins": 0.483,
+    "a_ins": 0.291,
+    "e_tol": 1.38,
+    "k_camp": 0.00326,
+    "a_wind": 2.21,
+    "urg": 7.7,
+    "b_wind": 11.8,
+    "camp_w": 0.13,
+    "w_exp": 4.94,
+    "w_det": 4.98
+   }
+  },
+  "pop_test_struct_uc_23": {
+   "cost": 33.966879231097224,
+   "se": 0.3753260741610374,
+   "constants": {
+    "w_fut": 1.02,
+    "k_det": 3.53,
+    "k_ins": 97.3,
+    "a_ins": 0.966,
+    "e_tol": -1.5,
+    "k_camp": 12.5,
+    "a_wind": 2.89,
+    "urg": 7.74,
+    "b_wind": 1.09,
+    "camp_w": 1.05,
+    "w_exp": 0.122,
+    "w_det": 2.13
+   }
+  },
+  "pop_test_struct_uc_24": {
+   "cost": 666.1322901325477,
+   "se": 1.183948998614035,
+   "constants": {
+    "w_fut": 0.0227,
+    "k_det": 0.401,
+    "k_ins": 7.32,
+    "a_ins": 1.27,
+    "e_tol": -1.48,
+    "k_camp": 27.6,
+    "a_wind": 5.8,
+    "urg": 0.133,
+    "b_wind": 0.655,
+    "camp_w": 2.32,
+    "w_exp": 0.269,
+    "w_det": 0.0468
+   }
+  },
+  "pop_test_owf_00": {
+   "cost": 127.95326294550736,
+   "se": 0.38256214697469176,
+   "constants": {
+    "w_fut": 0.0235,
+    "k_det": 0.671,
+    "k_ins": 0.00694,
+    "a_ins": 0.556,
+    "e_tol": 0.434,
+    "k_camp": 14.7,
+    "a_wind": 1.25,
+    "urg": 1.16,
+    "b_wind": 0.892,
+    "camp_w": 1.56,
+    "w_exp": 0.001,
+    "w_det": 3.32
+   }
+  },
+  "pop_test_owf_01": {
+   "cost": 135.72736286057145,
+   "se": 0.530735351347109,
+   "constants": {
+    "w_fut": 0.00167,
+    "k_det": 0.51,
+    "k_ins": 0.0361,
+    "a_ins": 0.436,
+    "e_tol": -0.414,
+    "k_camp": 80.6,
+    "a_wind": 3.35,
+    "urg": 9.96,
+    "b_wind": 0.103,
+    "camp_w": 2.09,
+    "w_exp": 0.389,
+    "w_det": 0.0317
+   }
+  },
+  "pop_test_owf_02": {
+   "cost": 194.10619132061436,
+   "se": 0.6801973405357409,
+   "constants": {
+    "w_fut": 0.00159,
+    "k_det": 2.58,
+    "k_ins": 0.142,
+    "a_ins": 0.369,
+    "e_tol": 0.00134,
+    "k_camp": 0.226,
+    "a_wind": 5.74,
+    "urg": 8.47,
+    "b_wind": 3.74,
+    "camp_w": 6.52,
+    "w_exp": 9.87,
+    "w_det": 2.0
+   }
+  },
+  "pop_test_owf_03": {
+   "cost": 201.60518767120666,
+   "se": 0.33177568048976736,
+   "constants": {
+    "w_fut": 0.00286,
+    "k_det": 1.28,
+    "k_ins": 38.7,
+    "a_ins": 0.401,
+    "e_tol": -0.734,
+    "k_camp": 0.00104,
+    "a_wind": 1.7,
+    "urg": 3.83,
+    "b_wind": 2.43,
+    "camp_w": 2.56,
+    "w_exp": 0.0168,
+    "w_det": 1.3
+   }
+  },
+  "pop_test_owf_04": {
+   "cost": 158.50568947315267,
+   "se": 0.31722926056065254,
+   "constants": {
+    "w_fut": 0.66,
+    "k_det": 0.029,
+    "k_ins": 0.00886,
+    "a_ins": 0.528,
+    "e_tol": -1.4,
+    "k_camp": 96.9,
+    "a_wind": 1.43,
+    "urg": 2.08,
+    "b_wind": 1.54,
+    "camp_w": 0.138,
+    "w_exp": 0.019,
+    "w_det": 4.95
+   }
+  },
+  "pop_test_owf_05": {
+   "cost": 118.48504890922335,
+   "se": 0.34450291910883246,
+   "constants": {
+    "w_fut": 0.807,
+    "k_det": 29.0,
+    "k_ins": 0.297,
+    "a_ins": 1.1,
+    "e_tol": -1.39,
+    "k_camp": 2.18,
+    "a_wind": 1.95,
+    "urg": 4.55,
+    "b_wind": 0.111,
+    "camp_w": 2.41,
+    "w_exp": 0.102,
+    "w_det": 0.126
+   }
+  },
+  "pop_test_owf_06": {
+   "cost": 241.37974423750117,
+   "se": 0.0,
+   "constants": {
+    "w_fut": 0.0678,
+    "k_det": 0.0106,
+    "k_ins": 94.5,
+    "a_ins": 0.565,
+    "e_tol": -0.105,
+    "k_camp": 91.4,
+    "a_wind": 3.45,
+    "urg": 9.98,
+    "b_wind": 17.8,
+    "camp_w": 8.72,
+    "w_exp": 0.0149,
+    "w_det": 2.91
+   }
+  },
+  "pop_test_owf_07": {
+   "cost": 74.4062507146746,
+   "se": 3.178438425113828e-16,
+   "constants": {
+    "w_fut": 0.0182,
+    "k_det": 0.207,
+    "k_ins": 0.0497,
+    "a_ins": 0.201,
+    "e_tol": 0.712,
+    "k_camp": 0.0413,
+    "a_wind": 0.8,
+    "urg": 1.16,
+    "b_wind": 14.9,
+    "camp_w": 0.999,
+    "w_exp": 0.0116,
+    "w_det": 3.56
+   }
+  },
+  "pop_test_owf_08": {
+   "cost": 177.95871824947622,
+   "se": 0.27257199705052837,
+   "constants": {
+    "w_fut": 0.232,
+    "k_det": 0.0105,
+    "k_ins": 0.0519,
+    "a_ins": 0.544,
+    "e_tol": -1.42,
+    "k_camp": 78.6,
+    "a_wind": 2.93,
+    "urg": 4.7,
+    "b_wind": 1.98,
+    "camp_w": 0.0302,
+    "w_exp": 0.242,
+    "w_det": 2.57
+   }
+  },
+  "pop_test_owf_09": {
+   "cost": 682.9370118968042,
+   "se": 1.3958717879638591,
+   "constants": {
+    "w_fut": 0.00337,
+    "k_det": 0.0198,
+    "k_ins": 0.286,
+    "a_ins": 0.453,
+    "e_tol": -1.18,
+    "k_camp": 0.00101,
+    "a_wind": 3.29,
+    "urg": 5.5,
+    "b_wind": 0.149,
+    "camp_w": 1.99,
+    "w_exp": 1.02,
+    "w_det": 4.91
+   }
+  },
+  "pop_test_owf_10": {
+   "cost": 776.0112328599971,
+   "se": 0.37642839365366026,
+   "constants": {
+    "w_fut": 0.0679,
+    "k_det": 0.829,
+    "k_ins": 3.19,
+    "a_ins": 1.12,
+    "e_tol": -0.507,
+    "k_camp": 1.94,
+    "a_wind": 2.14,
+    "urg": 4.07,
+    "b_wind": 1.45,
+    "camp_w": 2.11,
+    "w_exp": 0.3,
+    "w_det": 0.5
+   }
+  },
+  "pop_test_owf_11": {
+   "cost": 629.0478326107182,
+   "se": 0.5330029451259894,
+   "constants": {
+    "w_fut": 0.0521,
+    "k_det": 0.389,
+    "k_ins": 100.0,
+    "a_ins": 0.869,
+    "e_tol": 0.977,
+    "k_camp": 12.0,
+    "a_wind": 4.56,
+    "urg": 9.15,
+    "b_wind": 2.12,
+    "camp_w": 1.85,
+    "w_exp": 0.0197,
+    "w_det": 3.32
+   }
+  },
+  "pop_test_owf_12": {
+   "cost": 1550.7992489026958,
+   "se": 1.017100296036425e-14,
+   "constants": {
+    "w_fut": 0.00636,
+    "k_det": 4.59,
+    "k_ins": 0.0233,
+    "a_ins": 0.934,
+    "e_tol": 0.884,
+    "k_camp": 0.0208,
+    "a_wind": 1.44,
+    "urg": 3.91,
+    "b_wind": 19.8,
+    "camp_w": 0.764,
+    "w_exp": 0.00509,
+    "w_det": 2.35
+   }
+  },
+  "pop_test_owf_13": {
+   "cost": 785.0920792031125,
+   "se": 1.2778359255684428,
+   "constants": {
+    "w_fut": 0.00165,
+    "k_det": 0.0224,
+    "k_ins": 32.5,
+    "a_ins": 0.685,
+    "e_tol": -1.21,
+    "k_camp": 0.00632,
+    "a_wind": 1.34,
+    "urg": 0.959,
+    "b_wind": 0.108,
+    "camp_w": 0.0636,
+    "w_exp": 9.9,
+    "w_det": 4.83
+   }
+  },
+  "pop_test_owf_14": {
+   "cost": 1455.6169383338442,
+   "se": 2.1211466671594947,
+   "constants": {
+    "w_fut": 0.166,
+    "k_det": 18.1,
+    "k_ins": 0.086,
+    "a_ins": 0.716,
+    "e_tol": 1.48,
+    "k_camp": 1.52,
+    "a_wind": 4.21,
+    "urg": 5.37,
+    "b_wind": 0.299,
+    "camp_w": 0.383,
+    "w_exp": 2.88,
+    "w_det": 3.64
+   }
+  },
+  "pop_test_owf_15": {
+   "cost": 634.7414282275822,
+   "se": 0.8833085555150902,
+   "constants": {
+    "w_fut": 0.032,
+    "k_det": 0.0178,
+    "k_ins": 8.82,
+    "a_ins": 0.513,
+    "e_tol": -0.293,
+    "k_camp": 46.5,
+    "a_wind": 2.3,
+    "urg": 7.66,
+    "b_wind": 0.78,
+    "camp_w": 2.96,
+    "w_exp": 0.00672,
+    "w_det": 1.58
+   }
+  },
+  "pop_test_owf_16": {
+   "cost": 192.58537755582987,
+   "se": 0.28621617657798437,
+   "constants": {
+    "w_fut": 0.275,
+    "k_det": 0.0329,
+    "k_ins": 0.00506,
+    "a_ins": 0.21,
+    "e_tol": -0.0826,
+    "k_camp": 0.591,
+    "a_wind": 2.61,
+    "urg": 6.91,
+    "b_wind": 2.69,
+    "camp_w": 0.0909,
+    "w_exp": 0.0278,
+    "w_det": 4.45
+   }
+  },
+  "pop_test_owf_17": {
+   "cost": 2246.884339114137,
+   "se": 2.734524866097206,
+   "constants": {
+    "w_fut": 0.00132,
+    "k_det": 30.0,
+    "k_ins": 0.05,
+    "a_ins": 0.292,
+    "e_tol": -1.27,
+    "k_camp": 100.0,
+    "a_wind": 3.95,
+    "urg": 8.44,
+    "b_wind": 0.229,
+    "camp_w": 0.211,
+    "w_exp": 3.34,
+    "w_det": 4.31
+   }
+  },
+  "pop_test_owf_18": {
+   "cost": 732.2725810362873,
+   "se": 0.6468060479485525,
+   "constants": {
+    "w_fut": 0.0136,
+    "k_det": 0.884,
+    "k_ins": 0.221,
+    "a_ins": 0.35,
+    "e_tol": 0.321,
+    "k_camp": 0.00885,
+    "a_wind": 5.12,
+    "urg": 9.93,
+    "b_wind": 1.11,
+    "camp_w": 0.0308,
+    "w_exp": 0.00209,
+    "w_det": 4.0
+   }
+  },
+  "pop_test_owf_19": {
+   "cost": 2265.4600100380912,
+   "se": 2.1206730743256514,
+   "constants": {
+    "w_fut": 0.00551,
+    "k_det": 0.0903,
+    "k_ins": 30.5,
+    "a_ins": 0.535,
+    "e_tol": 1.04,
+    "k_camp": 48.1,
+    "a_wind": 1.1,
+    "urg": 0.737,
+    "b_wind": 0.131,
+    "camp_w": 3.64,
+    "w_exp": 0.00116,
+    "w_det": 0.397
+   }
+  },
+  "pop_test_owf_20": {
+   "cost": 1573.277813040413,
+   "se": 1.162508798538714,
+   "constants": {
+    "w_fut": 0.0701,
+    "k_det": 0.748,
+    "k_ins": 6.87,
+    "a_ins": 1.05,
+    "e_tol": 1.24,
+    "k_camp": 0.00288,
+    "a_wind": 1.49,
+    "urg": 2.7,
+    "b_wind": 1.72,
+    "camp_w": 0.052,
+    "w_exp": 0.0178,
+    "w_det": 1.74
+   }
+  },
+  "pop_test_owf_21": {
+   "cost": 482.29507236435245,
+   "se": 0.819480308339461,
+   "constants": {
+    "w_fut": 0.0084,
+    "k_det": 0.113,
+    "k_ins": 34.6,
+    "a_ins": 0.439,
+    "e_tol": -0.662,
+    "k_camp": 0.00786,
+    "a_wind": 2.94,
+    "urg": 6.03,
+    "b_wind": 0.172,
+    "camp_w": 2.15,
+    "w_exp": 0.0985,
+    "w_det": 1.28
+   }
+  },
+  "pop_test_owf_22": {
+   "cost": 486.0293174787214,
+   "se": 0.6650354952038077,
+   "constants": {
+    "w_fut": 0.0173,
+    "k_det": 0.0177,
+    "k_ins": 0.0232,
+    "a_ins": 0.245,
+    "e_tol": 1.12,
+    "k_camp": 60.3,
+    "a_wind": 4.6,
+    "urg": 5.51,
+    "b_wind": 0.347,
+    "camp_w": 0.393,
+    "w_exp": 0.00153,
+    "w_det": 3.3
+   }
+  },
+  "pop_test_owf_23": {
+   "cost": 1732.0310191320962,
+   "se": 1.6103891464312974,
+   "constants": {
+    "w_fut": 0.264,
+    "k_det": 7.49,
+    "k_ins": 20.5,
+    "a_ins": 1.18,
+    "e_tol": -0.137,
+    "k_camp": 0.0584,
+    "a_wind": 1.36,
+    "urg": 2.97,
+    "b_wind": 0.639,
+    "camp_w": 4.48,
+    "w_exp": 0.397,
+    "w_det": 0.235
+   }
+  },
+  "pop_test_owf_24": {
+   "cost": 591.4194776773018,
+   "se": 0.33447459449032096,
+   "constants": {
+    "w_fut": 2.7,
+    "k_det": 0.0178,
+    "k_ins": 3.46,
+    "a_ins": 0.359,
+    "e_tol": 0.986,
+    "k_camp": 0.0702,
+    "a_wind": 1.86,
+    "urg": 1.88,
+    "b_wind": 1.08,
+    "camp_w": 0.0716,
+    "w_exp": 0.405,
+    "w_det": 2.98
+   }
+  }
+ }
+}

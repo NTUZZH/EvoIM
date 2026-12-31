@@ -1,0 +1,28 @@
+\begin{table}[tbp]
+\centering
+\caption{Inputs of the portable rule in Fig.~\ref{fig:rule}(a)}
+\label{tab:inputs}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.45in}>{\raggedright\arraybackslash}p{1.35in}>{\raggedright\arraybackslash}p{3.33in}@{}}
+\toprule
+Name in the program & Symbol & Meaning \\
+\midrule
+repair\_gain & $G_i(6)$, Eq.~(\ref{eq:gain}) & Growth of the risk cost that a repair now prevents \\
+shared\_risk & $S_i$, Eq.~(\ref{eq:shared}) & Remaining risk of the unit when the repair lowers its failure probability, negative otherwise \\
+inspection\_value & $V_i(6)$, Eq.~(\ref{eq:value}) & Expected benefit of knowing the inspection outcome before the next repair decision \\
+waiting\_risk & $W_i(6)$, Eq.~(\ref{eq:wait}) & Growth of the risk cost without action \\\addlinespace[3pt]
+repair\_price & $c^{\mathrm{R}}_i$ & Price of repairing the component \\\addlinespace[4pt]
+inspection\_price & $c^{\mathrm{I}}_i$ & Price of inspecting the component \\\addlinespace[4pt]
+campaign\_price & $c^{\mathrm{C}}$ & Price of mobilizing a crew, 0 if there is none \\
+has\_campaign\_price & 1 if $c^{\mathrm{C}} > 0$, else 0 & Whether the system has a campaign price \\
+n & $n$ & Number of components \\
+tolerated & $n-k$ & Failures that a $k$-out-of-$n$ system tolerates, 0 for a wind farm \\
+single\_unit & 1 or 0 & 1 for a system that forms a single unit (every $k$-out-of-$n$ system and a wind farm with one turbine), 0 otherwise \\
+level & 1 or 0 & 1 for the second level of a turbine, 0 for all other components \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\noindent\begin{minipage}{\textwidth}
+\textit{\textbf{Note:} In the program, argsort(argsort($-$x)) is the rank of a component, 0 for the largest x; $\sim$ means ``not'' and \& means ``and.''}
+\end{minipage}
+\end{table}

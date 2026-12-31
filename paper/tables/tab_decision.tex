@@ -1,0 +1,20 @@
+\begin{table}[tbp]
+\centering
+\caption{Options for a new system}
+\label{tab:decision}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.45in}>{\raggedright\arraybackslash}p{2.45in}>{\raggedright\arraybackslash}p{1.0in}>{\raggedright\arraybackslash}p{1.1in}@{}}
+\toprule
+Option & Choose it when & Cost above the rule found for the system (\%) & Effort for the system \\
+\midrule
+Portable rule, unchanged & A rule is needed at once and no simulation of the system is run; at most one factor lies outside the training ranges & 11.8 & None \\\addlinespace
+Portable rule, constants tuned & The system can be simulated and one common structure is wanted for the portfolio & 3.0 & 7--8 CPU s \\\addlinespace
+Hand-written rules, tuned & The system can be simulated and different forms are acceptable across the portfolio & 1.1 & 33 CPU s \\\addlinespace
+Rule found for the system & The system is costly enough to justify a search of its own & 0 & 400 model calls, 38 CPU min \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\noindent\begin{minipage}{\textwidth}
+\textit{\textbf{Note:} Costs are means over the eight systems of Table~\ref{tab:price}.}
+\end{minipage}
+\end{table}

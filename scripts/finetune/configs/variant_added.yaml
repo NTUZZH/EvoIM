@@ -1,0 +1,16 @@
+# Second variant: the stored answers of variant_stored.yaml and stored answers of DeepSeek V4.1 Flash.
+# The two files differ in "engines" and in the interval of saved states only.
+name: variant_added
+objective: sft
+engines: [gemma-4-12b, deepseek-flash]
+pool: strict
+rank: 16
+alpha: 16
+learning_rate: 1.0e-4
+epochs: 1
+batch_size: 16
+seed: 1
+load: bf16
+memory_gib: 34.0
+# A resumable state every 10 updates (default 50). The interval has no effect on the trained weights.
+save_every: 10

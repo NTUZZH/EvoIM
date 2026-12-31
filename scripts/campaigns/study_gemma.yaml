@@ -1,0 +1,18 @@
+# Search study: main method without learned-policy statistics, 400 calls, 3 requests in flight per search.
+# Local engine, 5 search seeds.
+runs: runs/study/gemma
+engine: configs/engines/gemma.yaml
+limits: {requests: 6, workers: 2}
+per_run: {requests: 3, workers: 1}
+memory_gb: {available: 6.0, project: 1.2, per_run: 0.35}
+jobs:
+  - {settings: [owf_1, owf_5_cc, owf_1_per_level, struct_uc_10], seeds: [1], profile: small, calls: 400}
+  - {settings: [struct_uc_50], seeds: [1], profile: large, calls: 400}
+  - {settings: [owf_1, owf_5_cc, owf_1_per_level, struct_uc_10], seeds: [2], profile: small, calls: 400}
+  - {settings: [struct_uc_50], seeds: [2], profile: large, calls: 400}
+  - {settings: [owf_1, owf_5_cc, owf_1_per_level, struct_uc_10], seeds: [3], profile: small, calls: 400}
+  - {settings: [struct_uc_50], seeds: [3], profile: large, calls: 400}
+  - {settings: [owf_1, owf_5_cc, owf_1_per_level, struct_uc_10], seeds: [4], profile: small, calls: 400}
+  - {settings: [struct_uc_50], seeds: [4], profile: large, calls: 400}
+  - {settings: [owf_1, owf_5_cc, owf_1_per_level, struct_uc_10], seeds: [5], profile: small, calls: 400}
+  - {settings: [struct_uc_50], seeds: [5], profile: large, calls: 400}

@@ -1,0 +1,901 @@
+rule,variant,shape_corrected,system,own_system,rule_type,type,size_class,n,normalized,status
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_00,True,k-out-of-n,k-out-of-n,small,7,0.968811,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_01,False,k-out-of-n,k-out-of-n,small,7,1.60545,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_02,False,k-out-of-n,k-out-of-n,small,3,1.07978,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_03,False,k-out-of-n,k-out-of-n,small,5,1.40039,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_04,False,k-out-of-n,k-out-of-n,small,6,1.08885,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_05,False,k-out-of-n,k-out-of-n,small,3,1.5403,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_06,False,k-out-of-n,k-out-of-n,small,5,1.14132,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_07,False,k-out-of-n,k-out-of-n,small,7,1,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_08,False,k-out-of-n,k-out-of-n,small,10,2.1139,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_09,False,k-out-of-n,k-out-of-n,medium,38,1.12213,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_10,False,k-out-of-n,k-out-of-n,medium,40,1.07839,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_11,False,k-out-of-n,k-out-of-n,medium,38,1.81572,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_12,False,k-out-of-n,k-out-of-n,medium,20,1.05059,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_13,False,k-out-of-n,k-out-of-n,medium,13,1.80069,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_14,False,k-out-of-n,k-out-of-n,medium,20,1.29575,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_15,False,k-out-of-n,k-out-of-n,medium,18,1.17344,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_16,False,k-out-of-n,k-out-of-n,medium,20,1.17294,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_17,False,k-out-of-n,k-out-of-n,large,86,1.19484,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_18,False,k-out-of-n,k-out-of-n,large,41,1.27171,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_19,False,k-out-of-n,k-out-of-n,large,88,1.14841,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_20,False,k-out-of-n,k-out-of-n,large,43,2.54972,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_21,False,k-out-of-n,k-out-of-n,large,49,3.38164,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_22,False,k-out-of-n,k-out-of-n,large,74,1.12477,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_23,False,k-out-of-n,k-out-of-n,large,90,1.37224,ok
+pop_test_struct_uc_00,A,False,pop_test_struct_uc_24,False,k-out-of-n,k-out-of-n,large,71,8.76441,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_00,False,k-out-of-n,wind farm,small,6,1.48129,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_01,False,k-out-of-n,wind farm,small,4,1.3707,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_02,False,k-out-of-n,wind farm,small,8,1.2827,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_03,False,k-out-of-n,wind farm,small,6,1.40301,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_04,False,k-out-of-n,wind farm,small,6,2.01331,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_05,False,k-out-of-n,wind farm,small,4,1.37727,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_06,False,k-out-of-n,wind farm,small,8,1.63558,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_07,False,k-out-of-n,wind farm,small,4,2.37628,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_08,False,k-out-of-n,wind farm,small,4,1.95313,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_09,False,k-out-of-n,wind farm,medium,14,1.46708,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_10,False,k-out-of-n,wind farm,medium,22,1.41856,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_11,False,k-out-of-n,wind farm,medium,12,2.24892,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_12,False,k-out-of-n,wind farm,medium,30,1.85462,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_13,False,k-out-of-n,wind farm,medium,14,2.2923,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_14,False,k-out-of-n,wind farm,medium,26,1.87704,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_15,False,k-out-of-n,wind farm,medium,22,1.50285,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_16,False,k-out-of-n,wind farm,medium,18,1.15155,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_17,False,k-out-of-n,wind farm,large,52,2.27999,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_18,False,k-out-of-n,wind farm,large,78,1.09252,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_19,False,k-out-of-n,wind farm,large,70,1.56495,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_20,False,k-out-of-n,wind farm,large,72,2.38385,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_21,False,k-out-of-n,wind farm,large,48,1.1489,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_22,False,k-out-of-n,wind farm,large,64,1.04539,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_23,False,k-out-of-n,wind farm,large,86,1.45278,ok
+pop_test_struct_uc_00,A,False,pop_test_owf_24,False,k-out-of-n,wind farm,large,76,1.15597,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_00,True,k-out-of-n,k-out-of-n,small,7,1.13702,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_01,False,k-out-of-n,k-out-of-n,small,7,1.37976,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_02,False,k-out-of-n,k-out-of-n,small,3,1.07978,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_03,False,k-out-of-n,k-out-of-n,small,5,1.17425,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_04,False,k-out-of-n,k-out-of-n,small,6,1.03526,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_05,False,k-out-of-n,k-out-of-n,small,3,1.04682,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_06,False,k-out-of-n,k-out-of-n,small,5,1.10456,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_07,False,k-out-of-n,k-out-of-n,small,7,1,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_08,False,k-out-of-n,k-out-of-n,small,10,1.42637,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_09,False,k-out-of-n,k-out-of-n,medium,38,1.07774,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_10,False,k-out-of-n,k-out-of-n,medium,40,1.14774,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_11,False,k-out-of-n,k-out-of-n,medium,38,1.36309,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_12,False,k-out-of-n,k-out-of-n,medium,20,1.09041,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_13,False,k-out-of-n,k-out-of-n,medium,13,1.18375,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_14,False,k-out-of-n,k-out-of-n,medium,20,1.47234,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_15,False,k-out-of-n,k-out-of-n,medium,18,1.05439,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_16,False,k-out-of-n,k-out-of-n,medium,20,1.03776,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_17,False,k-out-of-n,k-out-of-n,large,86,1.06686,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_18,False,k-out-of-n,k-out-of-n,large,41,1.36033,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_19,False,k-out-of-n,k-out-of-n,large,88,1.10135,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_20,False,k-out-of-n,k-out-of-n,large,43,1.04639,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_21,False,k-out-of-n,k-out-of-n,large,49,1.19576,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_22,False,k-out-of-n,k-out-of-n,large,74,1.12451,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_23,False,k-out-of-n,k-out-of-n,large,90,1.28925,ok
+pop_test_struct_uc_00,B,False,pop_test_struct_uc_24,False,k-out-of-n,k-out-of-n,large,71,3.61999,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_00,False,k-out-of-n,wind farm,small,6,1.07288,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_01,False,k-out-of-n,wind farm,small,4,1.01981,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_02,False,k-out-of-n,wind farm,small,8,1.03189,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_03,False,k-out-of-n,wind farm,small,6,1.12969,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_04,False,k-out-of-n,wind farm,small,6,1.25914,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_05,False,k-out-of-n,wind farm,small,4,1.13741,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_06,False,k-out-of-n,wind farm,small,8,1.10768,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_07,False,k-out-of-n,wind farm,small,4,1.86774,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_08,False,k-out-of-n,wind farm,small,4,1.11766,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_09,False,k-out-of-n,wind farm,medium,14,1.11344,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_10,False,k-out-of-n,wind farm,medium,22,1.11857,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_11,False,k-out-of-n,wind farm,medium,12,1.10922,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_12,False,k-out-of-n,wind farm,medium,30,1.04688,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_13,False,k-out-of-n,wind farm,medium,14,1.1665,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_14,False,k-out-of-n,wind farm,medium,26,1.33215,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_15,False,k-out-of-n,wind farm,medium,22,1.18835,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_16,False,k-out-of-n,wind farm,medium,18,1.04851,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_17,False,k-out-of-n,wind farm,large,52,1.29647,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_18,False,k-out-of-n,wind farm,large,78,1.00968,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_19,False,k-out-of-n,wind farm,large,70,1.35356,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_20,False,k-out-of-n,wind farm,large,72,1.31727,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_21,False,k-out-of-n,wind farm,large,48,1.01707,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_22,False,k-out-of-n,wind farm,large,64,1.0129,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_23,False,k-out-of-n,wind farm,large,86,1.04428,ok
+pop_test_struct_uc_00,B,False,pop_test_owf_24,False,k-out-of-n,wind farm,large,76,1.10235,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_00,False,k-out-of-n,k-out-of-n,small,7,1.22388,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_01,True,k-out-of-n,k-out-of-n,small,7,1.01149,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_02,False,k-out-of-n,k-out-of-n,small,3,1.07978,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_03,False,k-out-of-n,k-out-of-n,small,5,1.09687,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_04,False,k-out-of-n,k-out-of-n,small,6,1.03962,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_05,False,k-out-of-n,k-out-of-n,small,3,1.09686,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_06,False,k-out-of-n,k-out-of-n,small,5,1.25695,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_07,False,k-out-of-n,k-out-of-n,small,7,1,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_08,False,k-out-of-n,k-out-of-n,small,10,1.41977,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_09,False,k-out-of-n,k-out-of-n,medium,38,1.13472,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_10,False,k-out-of-n,k-out-of-n,medium,40,1.25981,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_11,False,k-out-of-n,k-out-of-n,medium,38,1.49084,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_12,False,k-out-of-n,k-out-of-n,medium,20,1.09117,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_13,False,k-out-of-n,k-out-of-n,medium,13,1.17377,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_14,False,k-out-of-n,k-out-of-n,medium,20,1.45827,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_15,False,k-out-of-n,k-out-of-n,medium,18,1.06425,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_16,False,k-out-of-n,k-out-of-n,medium,20,1.07668,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_17,False,k-out-of-n,k-out-of-n,large,86,1.15617,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_18,False,k-out-of-n,k-out-of-n,large,41,1.4749,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_19,False,k-out-of-n,k-out-of-n,large,88,1.0876,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_20,False,k-out-of-n,k-out-of-n,large,43,1.03039,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_21,False,k-out-of-n,k-out-of-n,large,49,1.19964,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_22,False,k-out-of-n,k-out-of-n,large,74,1.11099,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_23,False,k-out-of-n,k-out-of-n,large,90,1.69965,ok
+pop_test_struct_uc_01,A,False,pop_test_struct_uc_24,False,k-out-of-n,k-out-of-n,large,71,1.24847,ok
+pop_test_struct_uc_01,A,False,pop_test_owf_00,False,k-out-of-n,wind farm,small,6,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_01,False,k-out-of-n,wind farm,small,4,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_02,False,k-out-of-n,wind farm,small,8,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_03,False,k-out-of-n,wind farm,small,6,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_04,False,k-out-of-n,wind farm,small,6,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_05,False,k-out-of-n,wind farm,small,4,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_06,False,k-out-of-n,wind farm,small,8,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_07,False,k-out-of-n,wind farm,small,4,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_08,False,k-out-of-n,wind farm,small,4,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_09,False,k-out-of-n,wind farm,medium,14,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_10,False,k-out-of-n,wind farm,medium,22,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_11,False,k-out-of-n,wind farm,medium,12,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_12,False,k-out-of-n,wind farm,medium,30,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_13,False,k-out-of-n,wind farm,medium,14,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_14,False,k-out-of-n,wind farm,medium,26,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_15,False,k-out-of-n,wind farm,medium,22,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_16,False,k-out-of-n,wind farm,medium,18,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_17,False,k-out-of-n,wind farm,large,52,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_18,False,k-out-of-n,wind farm,large,78,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_19,False,k-out-of-n,wind farm,large,70,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_20,False,k-out-of-n,wind farm,large,72,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_21,False,k-out-of-n,wind farm,large,48,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_22,False,k-out-of-n,wind farm,large,64,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_23,False,k-out-of-n,wind farm,large,86,,fails
+pop_test_struct_uc_01,A,False,pop_test_owf_24,False,k-out-of-n,wind farm,large,76,,fails
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_00,False,k-out-of-n,k-out-of-n,small,7,1.22388,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_01,True,k-out-of-n,k-out-of-n,small,7,1.01149,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_02,False,k-out-of-n,k-out-of-n,small,3,1.07978,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_03,False,k-out-of-n,k-out-of-n,small,5,1.09687,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_04,False,k-out-of-n,k-out-of-n,small,6,1.03962,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_05,False,k-out-of-n,k-out-of-n,small,3,1.09686,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_06,False,k-out-of-n,k-out-of-n,small,5,1.25695,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_07,False,k-out-of-n,k-out-of-n,small,7,1,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_08,False,k-out-of-n,k-out-of-n,small,10,1.41977,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_09,False,k-out-of-n,k-out-of-n,medium,38,1.13472,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_10,False,k-out-of-n,k-out-of-n,medium,40,1.25981,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_11,False,k-out-of-n,k-out-of-n,medium,38,1.49084,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_12,False,k-out-of-n,k-out-of-n,medium,20,1.09117,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_13,False,k-out-of-n,k-out-of-n,medium,13,1.17377,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_14,False,k-out-of-n,k-out-of-n,medium,20,1.45827,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_15,False,k-out-of-n,k-out-of-n,medium,18,1.06425,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_16,False,k-out-of-n,k-out-of-n,medium,20,1.07668,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_17,False,k-out-of-n,k-out-of-n,large,86,1.15617,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_18,False,k-out-of-n,k-out-of-n,large,41,1.4749,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_19,False,k-out-of-n,k-out-of-n,large,88,1.0876,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_20,False,k-out-of-n,k-out-of-n,large,43,1.03039,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_21,False,k-out-of-n,k-out-of-n,large,49,1.19964,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_22,False,k-out-of-n,k-out-of-n,large,74,1.11099,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_23,False,k-out-of-n,k-out-of-n,large,90,1.69965,ok
+pop_test_struct_uc_01,A,True,pop_test_struct_uc_24,False,k-out-of-n,k-out-of-n,large,71,1.24847,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_00,False,k-out-of-n,wind farm,small,6,1.05578,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_01,False,k-out-of-n,wind farm,small,4,1.0522,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_02,False,k-out-of-n,wind farm,small,8,1.04277,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_03,False,k-out-of-n,wind farm,small,6,1.08671,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_04,False,k-out-of-n,wind farm,small,6,1.26849,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_05,False,k-out-of-n,wind farm,small,4,1.10799,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_06,False,k-out-of-n,wind farm,small,8,1.08039,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_07,False,k-out-of-n,wind farm,small,4,1.15493,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_08,False,k-out-of-n,wind farm,small,4,1.37682,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_09,False,k-out-of-n,wind farm,medium,14,1.12296,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_10,False,k-out-of-n,wind farm,medium,22,1.13148,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_11,False,k-out-of-n,wind farm,medium,12,1.25743,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_12,False,k-out-of-n,wind farm,medium,30,1.54153,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_13,False,k-out-of-n,wind farm,medium,14,1.28872,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_14,False,k-out-of-n,wind farm,medium,26,1.09039,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_15,False,k-out-of-n,wind farm,medium,22,1.06054,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_16,False,k-out-of-n,wind farm,medium,18,1.00955,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_17,False,k-out-of-n,wind farm,large,52,1.16921,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_18,False,k-out-of-n,wind farm,large,78,1.45928,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_19,False,k-out-of-n,wind farm,large,70,1.12431,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_20,False,k-out-of-n,wind farm,large,72,1.05066,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_21,False,k-out-of-n,wind farm,large,48,1.05594,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_22,False,k-out-of-n,wind farm,large,64,1.05441,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_23,False,k-out-of-n,wind farm,large,86,1.10532,ok
+pop_test_struct_uc_01,A,True,pop_test_owf_24,False,k-out-of-n,wind farm,large,76,1.18637,ok
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_00,False,k-out-of-n,k-out-of-n,small,7,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_01,True,k-out-of-n,k-out-of-n,small,7,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_02,False,k-out-of-n,k-out-of-n,small,3,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_03,False,k-out-of-n,k-out-of-n,small,5,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_04,False,k-out-of-n,k-out-of-n,small,6,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_05,False,k-out-of-n,k-out-of-n,small,3,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_06,False,k-out-of-n,k-out-of-n,small,5,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_07,False,k-out-of-n,k-out-of-n,small,7,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_08,False,k-out-of-n,k-out-of-n,small,10,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_09,False,k-out-of-n,k-out-of-n,medium,38,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_10,False,k-out-of-n,k-out-of-n,medium,40,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_11,False,k-out-of-n,k-out-of-n,medium,38,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_12,False,k-out-of-n,k-out-of-n,medium,20,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_13,False,k-out-of-n,k-out-of-n,medium,13,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_14,False,k-out-of-n,k-out-of-n,medium,20,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_15,False,k-out-of-n,k-out-of-n,medium,18,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_16,False,k-out-of-n,k-out-of-n,medium,20,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_17,False,k-out-of-n,k-out-of-n,large,86,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_18,False,k-out-of-n,k-out-of-n,large,41,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_19,False,k-out-of-n,k-out-of-n,large,88,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_20,False,k-out-of-n,k-out-of-n,large,43,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_21,False,k-out-of-n,k-out-of-n,large,49,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_22,False,k-out-of-n,k-out-of-n,large,74,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_23,False,k-out-of-n,k-out-of-n,large,90,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_struct_uc_24,False,k-out-of-n,k-out-of-n,large,71,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_00,False,k-out-of-n,wind farm,small,6,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_01,False,k-out-of-n,wind farm,small,4,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_02,False,k-out-of-n,wind farm,small,8,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_03,False,k-out-of-n,wind farm,small,6,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_04,False,k-out-of-n,wind farm,small,6,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_05,False,k-out-of-n,wind farm,small,4,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_06,False,k-out-of-n,wind farm,small,8,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_07,False,k-out-of-n,wind farm,small,4,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_08,False,k-out-of-n,wind farm,small,4,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_09,False,k-out-of-n,wind farm,medium,14,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_10,False,k-out-of-n,wind farm,medium,22,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_11,False,k-out-of-n,wind farm,medium,12,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_12,False,k-out-of-n,wind farm,medium,30,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_13,False,k-out-of-n,wind farm,medium,14,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_14,False,k-out-of-n,wind farm,medium,26,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_15,False,k-out-of-n,wind farm,medium,22,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_16,False,k-out-of-n,wind farm,medium,18,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_17,False,k-out-of-n,wind farm,large,52,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_18,False,k-out-of-n,wind farm,large,78,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_19,False,k-out-of-n,wind farm,large,70,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_20,False,k-out-of-n,wind farm,large,72,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_21,False,k-out-of-n,wind farm,large,48,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_22,False,k-out-of-n,wind farm,large,64,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_23,False,k-out-of-n,wind farm,large,86,,not tuned
+pop_test_struct_uc_01,B,False,pop_test_owf_24,False,k-out-of-n,wind farm,large,76,,not tuned
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_00,False,k-out-of-n,k-out-of-n,small,7,1.14071,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_01,True,k-out-of-n,k-out-of-n,small,7,1.12562,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_02,False,k-out-of-n,k-out-of-n,small,3,1.07978,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_03,False,k-out-of-n,k-out-of-n,small,5,1.08261,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_04,False,k-out-of-n,k-out-of-n,small,6,1.03317,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_05,False,k-out-of-n,k-out-of-n,small,3,1.05582,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_06,False,k-out-of-n,k-out-of-n,small,5,1.17816,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_07,False,k-out-of-n,k-out-of-n,small,7,1,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_08,False,k-out-of-n,k-out-of-n,small,10,1.40748,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_09,False,k-out-of-n,k-out-of-n,medium,38,1.07217,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_10,False,k-out-of-n,k-out-of-n,medium,40,1.16979,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_11,False,k-out-of-n,k-out-of-n,medium,38,1.35818,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_12,False,k-out-of-n,k-out-of-n,medium,20,1.22862,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_13,False,k-out-of-n,k-out-of-n,medium,13,1.18455,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_14,False,k-out-of-n,k-out-of-n,medium,20,1.46253,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_15,False,k-out-of-n,k-out-of-n,medium,18,1.01533,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_16,False,k-out-of-n,k-out-of-n,medium,20,1.04641,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_17,False,k-out-of-n,k-out-of-n,large,86,1.15703,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_18,False,k-out-of-n,k-out-of-n,large,41,1.42747,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_19,False,k-out-of-n,k-out-of-n,large,88,1.09668,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_20,False,k-out-of-n,k-out-of-n,large,43,1.16382,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_21,False,k-out-of-n,k-out-of-n,large,49,1.26779,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_22,False,k-out-of-n,k-out-of-n,large,74,1.18483,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_23,False,k-out-of-n,k-out-of-n,large,90,1.48697,ok
+pop_test_struct_uc_01,B,True,pop_test_struct_uc_24,False,k-out-of-n,k-out-of-n,large,71,1.37523,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_00,False,k-out-of-n,wind farm,small,6,1.09076,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_01,False,k-out-of-n,wind farm,small,4,1.08514,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_02,False,k-out-of-n,wind farm,small,8,1.02519,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_03,False,k-out-of-n,wind farm,small,6,1.16602,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_04,False,k-out-of-n,wind farm,small,6,1.15544,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_05,False,k-out-of-n,wind farm,small,4,1.10738,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_06,False,k-out-of-n,wind farm,small,8,1.08523,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_07,False,k-out-of-n,wind farm,small,4,1.15493,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_08,False,k-out-of-n,wind farm,small,4,1.0618,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_09,False,k-out-of-n,wind farm,medium,14,1.08556,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_10,False,k-out-of-n,wind farm,medium,22,1.09877,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_11,False,k-out-of-n,wind farm,medium,12,1.08058,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_12,False,k-out-of-n,wind farm,medium,30,1.37941,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_13,False,k-out-of-n,wind farm,medium,14,1.30699,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_14,False,k-out-of-n,wind farm,medium,26,1.09147,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_15,False,k-out-of-n,wind farm,medium,22,1.12059,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_16,False,k-out-of-n,wind farm,medium,18,1.1949,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_17,False,k-out-of-n,wind farm,large,52,1.10259,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_18,False,k-out-of-n,wind farm,large,78,1.01486,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_19,False,k-out-of-n,wind farm,large,70,1.13806,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_20,False,k-out-of-n,wind farm,large,72,1.21056,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_21,False,k-out-of-n,wind farm,large,48,1.00759,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_22,False,k-out-of-n,wind farm,large,64,1.01624,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_23,False,k-out-of-n,wind farm,large,86,1.05305,ok
+pop_test_struct_uc_01,B,True,pop_test_owf_24,False,k-out-of-n,wind farm,large,76,1.10446,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_00,False,k-out-of-n,k-out-of-n,small,7,1.02849,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_01,False,k-out-of-n,k-out-of-n,small,7,1.41705,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_02,False,k-out-of-n,k-out-of-n,small,3,1.07978,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_03,False,k-out-of-n,k-out-of-n,small,5,1.21889,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_04,False,k-out-of-n,k-out-of-n,small,6,0.972242,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_05,False,k-out-of-n,k-out-of-n,small,3,1.45986,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_06,False,k-out-of-n,k-out-of-n,small,5,1.71005,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_07,False,k-out-of-n,k-out-of-n,small,7,1,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_08,False,k-out-of-n,k-out-of-n,small,10,1.81532,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_09,False,k-out-of-n,k-out-of-n,medium,38,0.973949,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_10,False,k-out-of-n,k-out-of-n,medium,40,1.36192,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_11,False,k-out-of-n,k-out-of-n,medium,38,2.02799,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_12,False,k-out-of-n,k-out-of-n,medium,20,1.24253,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_13,False,k-out-of-n,k-out-of-n,medium,13,1.66506,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_14,False,k-out-of-n,k-out-of-n,medium,20,1.26024,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_15,False,k-out-of-n,k-out-of-n,medium,18,1.11483,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_16,False,k-out-of-n,k-out-of-n,medium,20,1.21779,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_17,True,k-out-of-n,k-out-of-n,large,86,0.956703,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_18,False,k-out-of-n,k-out-of-n,large,41,1.21112,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_19,False,k-out-of-n,k-out-of-n,large,88,1.3397,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_20,False,k-out-of-n,k-out-of-n,large,43,2.20058,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_21,False,k-out-of-n,k-out-of-n,large,49,1.33034,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_22,False,k-out-of-n,k-out-of-n,large,74,1.00778,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_23,False,k-out-of-n,k-out-of-n,large,90,1.59995,ok
+pop_test_struct_uc_17,A,False,pop_test_struct_uc_24,False,k-out-of-n,k-out-of-n,large,71,1.49347,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_00,False,k-out-of-n,wind farm,small,6,1.55129,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_01,False,k-out-of-n,wind farm,small,4,1.22779,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_02,False,k-out-of-n,wind farm,small,8,1.31051,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_03,False,k-out-of-n,wind farm,small,6,1.18039,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_04,False,k-out-of-n,wind farm,small,6,1.52255,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_05,False,k-out-of-n,wind farm,small,4,1.26127,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_06,False,k-out-of-n,wind farm,small,8,1.596,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_07,False,k-out-of-n,wind farm,small,4,1.7266,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_08,False,k-out-of-n,wind farm,small,4,1.83358,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_09,False,k-out-of-n,wind farm,medium,14,1.54797,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_10,False,k-out-of-n,wind farm,medium,22,1.67329,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_11,False,k-out-of-n,wind farm,medium,12,1.45567,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_12,False,k-out-of-n,wind farm,medium,30,1.81047,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_13,False,k-out-of-n,wind farm,medium,14,1.82924,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_14,False,k-out-of-n,wind farm,medium,26,1.94566,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_15,False,k-out-of-n,wind farm,medium,22,1.20272,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_16,False,k-out-of-n,wind farm,medium,18,1.03065,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_17,False,k-out-of-n,wind farm,large,52,1.74236,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_18,False,k-out-of-n,wind farm,large,78,1.4965,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_19,False,k-out-of-n,wind farm,large,70,1.23276,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_20,False,k-out-of-n,wind farm,large,72,1.66011,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_21,False,k-out-of-n,wind farm,large,48,1.12823,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_22,False,k-out-of-n,wind farm,large,64,1.07209,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_23,False,k-out-of-n,wind farm,large,86,1.27935,ok
+pop_test_struct_uc_17,A,False,pop_test_owf_24,False,k-out-of-n,wind farm,large,76,1.25715,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_00,False,k-out-of-n,k-out-of-n,small,7,0.999721,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_01,False,k-out-of-n,k-out-of-n,small,7,1.45037,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_02,False,k-out-of-n,k-out-of-n,small,3,1.22626,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_03,False,k-out-of-n,k-out-of-n,small,5,1.33267,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_04,False,k-out-of-n,k-out-of-n,small,6,0.964514,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_05,False,k-out-of-n,k-out-of-n,small,3,1.64446,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_06,False,k-out-of-n,k-out-of-n,small,5,1.84712,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_07,False,k-out-of-n,k-out-of-n,small,7,6.33097,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_08,False,k-out-of-n,k-out-of-n,small,10,1.77447,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_09,False,k-out-of-n,k-out-of-n,medium,38,1.03277,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_10,False,k-out-of-n,k-out-of-n,medium,40,1.41374,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_11,False,k-out-of-n,k-out-of-n,medium,38,1.56142,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_12,False,k-out-of-n,k-out-of-n,medium,20,1.32471,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_13,False,k-out-of-n,k-out-of-n,medium,13,1.38218,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_14,False,k-out-of-n,k-out-of-n,medium,20,1.02755,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_15,False,k-out-of-n,k-out-of-n,medium,18,1.08043,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_16,False,k-out-of-n,k-out-of-n,medium,20,1.07727,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_17,True,k-out-of-n,k-out-of-n,large,86,1.03435,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_18,False,k-out-of-n,k-out-of-n,large,41,1.02143,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_19,False,k-out-of-n,k-out-of-n,large,88,1.50644,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_20,False,k-out-of-n,k-out-of-n,large,43,1.83844,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_21,False,k-out-of-n,k-out-of-n,large,49,1.11822,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_22,False,k-out-of-n,k-out-of-n,large,74,1.05795,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_23,False,k-out-of-n,k-out-of-n,large,90,2.002,ok
+pop_test_struct_uc_17,B,False,pop_test_struct_uc_24,False,k-out-of-n,k-out-of-n,large,71,1.31715,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_00,False,k-out-of-n,wind farm,small,6,1.21119,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_01,False,k-out-of-n,wind farm,small,4,1.21544,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_02,False,k-out-of-n,wind farm,small,8,1.23869,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_03,False,k-out-of-n,wind farm,small,6,1.21542,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_04,False,k-out-of-n,wind farm,small,6,1.46852,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_05,False,k-out-of-n,wind farm,small,4,1.27221,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_06,False,k-out-of-n,wind farm,small,8,1.35574,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_07,False,k-out-of-n,wind farm,small,4,1.90198,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_08,False,k-out-of-n,wind farm,small,4,1.49177,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_09,False,k-out-of-n,wind farm,medium,14,1.49273,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_10,False,k-out-of-n,wind farm,medium,22,1.31896,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_11,False,k-out-of-n,wind farm,medium,12,1.45598,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_12,False,k-out-of-n,wind farm,medium,30,1.57583,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_13,False,k-out-of-n,wind farm,medium,14,1.78402,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_14,False,k-out-of-n,wind farm,medium,26,1.7276,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_15,False,k-out-of-n,wind farm,medium,22,1.20488,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_16,False,k-out-of-n,wind farm,medium,18,1.0446,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_17,False,k-out-of-n,wind farm,large,52,1.72223,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_18,False,k-out-of-n,wind farm,large,78,1.03573,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_19,False,k-out-of-n,wind farm,large,70,1.23206,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_20,False,k-out-of-n,wind farm,large,72,1.62283,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_21,False,k-out-of-n,wind farm,large,48,1.13365,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_22,False,k-out-of-n,wind farm,large,64,1.04767,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_23,False,k-out-of-n,wind farm,large,86,1.23904,ok
+pop_test_struct_uc_17,B,False,pop_test_owf_24,False,k-out-of-n,wind farm,large,76,1.08205,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_00,False,k-out-of-n,k-out-of-n,small,7,1.40393,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_01,False,k-out-of-n,k-out-of-n,small,7,2.35266,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_02,False,k-out-of-n,k-out-of-n,small,3,2.05359,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_03,False,k-out-of-n,k-out-of-n,small,5,2.55232,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_04,False,k-out-of-n,k-out-of-n,small,6,1.80469,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_05,False,k-out-of-n,k-out-of-n,small,3,4.86682,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_06,False,k-out-of-n,k-out-of-n,small,5,1.28186,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_07,False,k-out-of-n,k-out-of-n,small,7,17.0213,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_08,False,k-out-of-n,k-out-of-n,small,10,1.07983,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_09,False,k-out-of-n,k-out-of-n,medium,38,1.34288,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_10,False,k-out-of-n,k-out-of-n,medium,40,1.75924,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_11,False,k-out-of-n,k-out-of-n,medium,38,1.03075,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_12,False,k-out-of-n,k-out-of-n,medium,20,1.37631,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_13,False,k-out-of-n,k-out-of-n,medium,13,2.02732,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_14,False,k-out-of-n,k-out-of-n,medium,20,1.03203,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_15,False,k-out-of-n,k-out-of-n,medium,18,1.5679,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_16,False,k-out-of-n,k-out-of-n,medium,20,1.58768,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_17,False,k-out-of-n,k-out-of-n,large,86,1.72084,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_18,True,k-out-of-n,k-out-of-n,large,41,1.03682,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_19,False,k-out-of-n,k-out-of-n,large,88,1.10096,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_20,False,k-out-of-n,k-out-of-n,large,43,1.97317,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_21,False,k-out-of-n,k-out-of-n,large,49,1.09121,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_22,False,k-out-of-n,k-out-of-n,large,74,1.11477,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_23,False,k-out-of-n,k-out-of-n,large,90,1.32286,ok
+pop_test_struct_uc_18,A,False,pop_test_struct_uc_24,False,k-out-of-n,k-out-of-n,large,71,1.01273,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_00,False,k-out-of-n,wind farm,small,6,1.491,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_01,False,k-out-of-n,wind farm,small,4,1.57817,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_02,False,k-out-of-n,wind farm,small,8,1.5395,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_03,False,k-out-of-n,wind farm,small,6,1.5878,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_04,False,k-out-of-n,wind farm,small,6,1.62233,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_05,False,k-out-of-n,wind farm,small,4,1.77163,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_06,False,k-out-of-n,wind farm,small,8,1.58037,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_07,False,k-out-of-n,wind farm,small,4,2.61369,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_08,False,k-out-of-n,wind farm,small,4,1.68417,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_09,False,k-out-of-n,wind farm,medium,14,1.75065,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_10,False,k-out-of-n,wind farm,medium,22,1.8029,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_11,False,k-out-of-n,wind farm,medium,12,1.67299,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_12,False,k-out-of-n,wind farm,medium,30,1.72325,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_13,False,k-out-of-n,wind farm,medium,14,1.90765,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_14,False,k-out-of-n,wind farm,medium,26,1.84134,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_15,False,k-out-of-n,wind farm,medium,22,1.48059,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_16,False,k-out-of-n,wind farm,medium,18,1.57756,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_17,False,k-out-of-n,wind farm,large,52,1.95344,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_18,False,k-out-of-n,wind farm,large,78,2.88134,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_19,False,k-out-of-n,wind farm,large,70,1.55204,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_20,False,k-out-of-n,wind farm,large,72,1.65543,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_21,False,k-out-of-n,wind farm,large,48,1.56763,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_22,False,k-out-of-n,wind farm,large,64,1.9324,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_23,False,k-out-of-n,wind farm,large,86,1.53348,ok
+pop_test_struct_uc_18,A,False,pop_test_owf_24,False,k-out-of-n,wind farm,large,76,3.00311,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_00,False,k-out-of-n,k-out-of-n,small,7,1.18535,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_01,False,k-out-of-n,k-out-of-n,small,7,1.28142,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_02,False,k-out-of-n,k-out-of-n,small,3,1.33821,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_03,False,k-out-of-n,k-out-of-n,small,5,1.2833,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_04,False,k-out-of-n,k-out-of-n,small,6,1.01007,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_05,False,k-out-of-n,k-out-of-n,small,3,1.45786,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_06,False,k-out-of-n,k-out-of-n,small,5,1.16753,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_07,False,k-out-of-n,k-out-of-n,small,7,4.06543,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_08,False,k-out-of-n,k-out-of-n,small,10,1.33712,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_09,False,k-out-of-n,k-out-of-n,medium,38,1.07686,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_10,False,k-out-of-n,k-out-of-n,medium,40,1.18217,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_11,False,k-out-of-n,k-out-of-n,medium,38,1.31703,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_12,False,k-out-of-n,k-out-of-n,medium,20,1.08017,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_13,False,k-out-of-n,k-out-of-n,medium,13,1.09496,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_14,False,k-out-of-n,k-out-of-n,medium,20,1.42055,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_15,False,k-out-of-n,k-out-of-n,medium,18,1.07371,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_16,False,k-out-of-n,k-out-of-n,medium,20,1.0395,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_17,False,k-out-of-n,k-out-of-n,large,86,1.06829,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_18,True,k-out-of-n,k-out-of-n,large,41,1.33875,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_19,False,k-out-of-n,k-out-of-n,large,88,1.03071,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_20,False,k-out-of-n,k-out-of-n,large,43,1.04521,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_21,False,k-out-of-n,k-out-of-n,large,49,1.10039,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_22,False,k-out-of-n,k-out-of-n,large,74,1.08736,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_23,False,k-out-of-n,k-out-of-n,large,90,1.16449,ok
+pop_test_struct_uc_18,B,False,pop_test_struct_uc_24,False,k-out-of-n,k-out-of-n,large,71,1.12644,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_00,False,k-out-of-n,wind farm,small,6,1.05949,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_01,False,k-out-of-n,wind farm,small,4,1.02425,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_02,False,k-out-of-n,wind farm,small,8,1.0495,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_03,False,k-out-of-n,wind farm,small,6,1.09274,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_04,False,k-out-of-n,wind farm,small,6,1.04561,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_05,False,k-out-of-n,wind farm,small,4,1.09914,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_06,False,k-out-of-n,wind farm,small,8,1.13092,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_07,False,k-out-of-n,wind farm,small,4,1.86517,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_08,False,k-out-of-n,wind farm,small,4,1.10862,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_09,False,k-out-of-n,wind farm,medium,14,1.18306,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_10,False,k-out-of-n,wind farm,medium,22,1.1056,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_11,False,k-out-of-n,wind farm,medium,12,1.09489,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_12,False,k-out-of-n,wind farm,medium,30,1.19127,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_13,False,k-out-of-n,wind farm,medium,14,1.15692,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_14,False,k-out-of-n,wind farm,medium,26,1.29047,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_15,False,k-out-of-n,wind farm,medium,22,1.05815,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_16,False,k-out-of-n,wind farm,medium,18,1.20123,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_17,False,k-out-of-n,wind farm,large,52,1.21942,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_18,False,k-out-of-n,wind farm,large,78,1.32508,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_19,False,k-out-of-n,wind farm,large,70,1.07848,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_20,False,k-out-of-n,wind farm,large,72,1.04205,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_21,False,k-out-of-n,wind farm,large,48,1.12779,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_22,False,k-out-of-n,wind farm,large,64,1.32577,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_23,False,k-out-of-n,wind farm,large,86,1.05618,ok
+pop_test_struct_uc_18,B,False,pop_test_owf_24,False,k-out-of-n,wind farm,large,76,1.04106,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_00,False,wind farm,k-out-of-n,small,7,1.32111,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_01,False,wind farm,k-out-of-n,small,7,1.13654,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_02,False,wind farm,k-out-of-n,small,3,1.07978,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_03,False,wind farm,k-out-of-n,small,5,1.23748,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_04,False,wind farm,k-out-of-n,small,6,1.05195,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_05,False,wind farm,k-out-of-n,small,3,1.17352,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_06,False,wind farm,k-out-of-n,small,5,1.82706,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_07,False,wind farm,k-out-of-n,small,7,1,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_08,False,wind farm,k-out-of-n,small,10,1.3633,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_09,False,wind farm,k-out-of-n,medium,38,1.21504,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_10,False,wind farm,k-out-of-n,medium,40,1.33943,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_11,False,wind farm,k-out-of-n,medium,38,1.33541,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_12,False,wind farm,k-out-of-n,medium,20,1.19006,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_13,False,wind farm,k-out-of-n,medium,13,1.2712,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_14,False,wind farm,k-out-of-n,medium,20,1.58628,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_15,False,wind farm,k-out-of-n,medium,18,1.10507,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_16,False,wind farm,k-out-of-n,medium,20,1.07676,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_17,False,wind farm,k-out-of-n,large,86,1.22905,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_18,False,wind farm,k-out-of-n,large,41,1.43393,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_19,False,wind farm,k-out-of-n,large,88,1.14779,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_20,False,wind farm,k-out-of-n,large,43,1.04108,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_21,False,wind farm,k-out-of-n,large,49,2.84059,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_22,False,wind farm,k-out-of-n,large,74,1.15727,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_23,False,wind farm,k-out-of-n,large,90,2.75328,ok
+pop_test_owf_00,A,False,pop_test_struct_uc_24,False,wind farm,k-out-of-n,large,71,2.85616,ok
+pop_test_owf_00,A,False,pop_test_owf_00,True,wind farm,wind farm,small,6,0.976992,ok
+pop_test_owf_00,A,False,pop_test_owf_01,False,wind farm,wind farm,small,4,1.02644,ok
+pop_test_owf_00,A,False,pop_test_owf_02,False,wind farm,wind farm,small,8,0.965463,ok
+pop_test_owf_00,A,False,pop_test_owf_03,False,wind farm,wind farm,small,6,1.09745,ok
+pop_test_owf_00,A,False,pop_test_owf_04,False,wind farm,wind farm,small,6,1.49383,ok
+pop_test_owf_00,A,False,pop_test_owf_05,False,wind farm,wind farm,small,4,1.11542,ok
+pop_test_owf_00,A,False,pop_test_owf_06,False,wind farm,wind farm,small,8,2.1133,ok
+pop_test_owf_00,A,False,pop_test_owf_07,False,wind farm,wind farm,small,4,1.71355,ok
+pop_test_owf_00,A,False,pop_test_owf_08,False,wind farm,wind farm,small,4,1.29231,ok
+pop_test_owf_00,A,False,pop_test_owf_09,False,wind farm,wind farm,medium,14,1.04233,ok
+pop_test_owf_00,A,False,pop_test_owf_10,False,wind farm,wind farm,medium,22,1.46376,ok
+pop_test_owf_00,A,False,pop_test_owf_11,False,wind farm,wind farm,medium,12,1.33166,ok
+pop_test_owf_00,A,False,pop_test_owf_12,False,wind farm,wind farm,medium,30,1.07825,ok
+pop_test_owf_00,A,False,pop_test_owf_13,False,wind farm,wind farm,medium,14,1.28736,ok
+pop_test_owf_00,A,False,pop_test_owf_14,False,wind farm,wind farm,medium,26,1.14634,ok
+pop_test_owf_00,A,False,pop_test_owf_15,False,wind farm,wind farm,medium,22,1.852,ok
+pop_test_owf_00,A,False,pop_test_owf_16,False,wind farm,wind farm,medium,18,1.00689,ok
+pop_test_owf_00,A,False,pop_test_owf_17,False,wind farm,wind farm,large,52,1.6552,ok
+pop_test_owf_00,A,False,pop_test_owf_18,False,wind farm,wind farm,large,78,1.00968,ok
+pop_test_owf_00,A,False,pop_test_owf_19,False,wind farm,wind farm,large,70,1.88572,ok
+pop_test_owf_00,A,False,pop_test_owf_20,False,wind farm,wind farm,large,72,1.00468,ok
+pop_test_owf_00,A,False,pop_test_owf_21,False,wind farm,wind farm,large,48,1.04737,ok
+pop_test_owf_00,A,False,pop_test_owf_22,False,wind farm,wind farm,large,64,1.09228,ok
+pop_test_owf_00,A,False,pop_test_owf_23,False,wind farm,wind farm,large,86,0.994739,ok
+pop_test_owf_00,A,False,pop_test_owf_24,False,wind farm,wind farm,large,76,1.03548,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_00,False,wind farm,k-out-of-n,small,7,1.32559,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_01,False,wind farm,k-out-of-n,small,7,1.05848,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_02,False,wind farm,k-out-of-n,small,3,1.07978,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_03,False,wind farm,k-out-of-n,small,5,1.42023,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_04,False,wind farm,k-out-of-n,small,6,1.21932,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_05,False,wind farm,k-out-of-n,small,3,1.35238,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_06,False,wind farm,k-out-of-n,small,5,2.26179,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_07,False,wind farm,k-out-of-n,small,7,1,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_08,False,wind farm,k-out-of-n,small,10,1.35878,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_09,False,wind farm,k-out-of-n,medium,38,1.30997,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_10,False,wind farm,k-out-of-n,medium,40,1.51582,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_11,False,wind farm,k-out-of-n,medium,38,1.32904,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_12,False,wind farm,k-out-of-n,medium,20,1.12156,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_13,False,wind farm,k-out-of-n,medium,13,1.32152,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_14,False,wind farm,k-out-of-n,medium,20,1.58922,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_15,False,wind farm,k-out-of-n,medium,18,1.21333,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_16,False,wind farm,k-out-of-n,medium,20,1.16763,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_17,False,wind farm,k-out-of-n,large,86,2.00713,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_18,False,wind farm,k-out-of-n,large,41,1.40551,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_19,False,wind farm,k-out-of-n,large,88,1.16902,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_20,False,wind farm,k-out-of-n,large,43,1.08365,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_21,False,wind farm,k-out-of-n,large,49,1.08377,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_22,False,wind farm,k-out-of-n,large,74,1.17943,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_23,False,wind farm,k-out-of-n,large,90,1.82704,ok
+pop_test_owf_00,B,False,pop_test_struct_uc_24,False,wind farm,k-out-of-n,large,71,1.08814,ok
+pop_test_owf_00,B,False,pop_test_owf_00,True,wind farm,wind farm,small,6,1.1878,ok
+pop_test_owf_00,B,False,pop_test_owf_01,False,wind farm,wind farm,small,4,1.13932,ok
+pop_test_owf_00,B,False,pop_test_owf_02,False,wind farm,wind farm,small,8,1.22509,ok
+pop_test_owf_00,B,False,pop_test_owf_03,False,wind farm,wind farm,small,6,1.18866,ok
+pop_test_owf_00,B,False,pop_test_owf_04,False,wind farm,wind farm,small,6,1.20938,ok
+pop_test_owf_00,B,False,pop_test_owf_05,False,wind farm,wind farm,small,4,1.19996,ok
+pop_test_owf_00,B,False,pop_test_owf_06,False,wind farm,wind farm,small,8,1.12193,ok
+pop_test_owf_00,B,False,pop_test_owf_07,False,wind farm,wind farm,small,4,1.52054,ok
+pop_test_owf_00,B,False,pop_test_owf_08,False,wind farm,wind farm,small,4,1.11856,ok
+pop_test_owf_00,B,False,pop_test_owf_09,False,wind farm,wind farm,medium,14,1.10153,ok
+pop_test_owf_00,B,False,pop_test_owf_10,False,wind farm,wind farm,medium,22,1.15315,ok
+pop_test_owf_00,B,False,pop_test_owf_11,False,wind farm,wind farm,medium,12,1.12893,ok
+pop_test_owf_00,B,False,pop_test_owf_12,False,wind farm,wind farm,medium,30,1.09581,ok
+pop_test_owf_00,B,False,pop_test_owf_13,False,wind farm,wind farm,medium,14,1.10309,ok
+pop_test_owf_00,B,False,pop_test_owf_14,False,wind farm,wind farm,medium,26,1.11714,ok
+pop_test_owf_00,B,False,pop_test_owf_15,False,wind farm,wind farm,medium,22,1.16162,ok
+pop_test_owf_00,B,False,pop_test_owf_16,False,wind farm,wind farm,medium,18,1.10922,ok
+pop_test_owf_00,B,False,pop_test_owf_17,False,wind farm,wind farm,large,52,1.1156,ok
+pop_test_owf_00,B,False,pop_test_owf_18,False,wind farm,wind farm,large,78,1.23171,ok
+pop_test_owf_00,B,False,pop_test_owf_19,False,wind farm,wind farm,large,70,1.2357,ok
+pop_test_owf_00,B,False,pop_test_owf_20,False,wind farm,wind farm,large,72,1.18569,ok
+pop_test_owf_00,B,False,pop_test_owf_21,False,wind farm,wind farm,large,48,1.08583,ok
+pop_test_owf_00,B,False,pop_test_owf_22,False,wind farm,wind farm,large,64,1.27153,ok
+pop_test_owf_00,B,False,pop_test_owf_23,False,wind farm,wind farm,large,86,1.20477,ok
+pop_test_owf_00,B,False,pop_test_owf_24,False,wind farm,wind farm,large,76,1.18637,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_00,False,wind farm,k-out-of-n,small,7,1.21515,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_01,False,wind farm,k-out-of-n,small,7,1.47828,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_02,False,wind farm,k-out-of-n,small,3,1.25064,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_03,False,wind farm,k-out-of-n,small,5,1.41085,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_04,False,wind farm,k-out-of-n,small,6,1.16077,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_05,False,wind farm,k-out-of-n,small,3,1.66203,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_06,False,wind farm,k-out-of-n,small,5,1.3051,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_07,False,wind farm,k-out-of-n,small,7,6.13466,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_08,False,wind farm,k-out-of-n,small,10,1.3728,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_09,False,wind farm,k-out-of-n,medium,38,1.09975,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_10,False,wind farm,k-out-of-n,medium,40,1.19919,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_11,False,wind farm,k-out-of-n,medium,38,1.1866,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_12,False,wind farm,k-out-of-n,medium,20,1.145,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_13,False,wind farm,k-out-of-n,medium,13,1.30408,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_14,False,wind farm,k-out-of-n,medium,20,1.60598,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_15,False,wind farm,k-out-of-n,medium,18,1.15629,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_16,False,wind farm,k-out-of-n,medium,20,1.15627,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_17,False,wind farm,k-out-of-n,large,86,1.18492,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_18,False,wind farm,k-out-of-n,large,41,1.24253,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_19,False,wind farm,k-out-of-n,large,88,1.06987,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_20,False,wind farm,k-out-of-n,large,43,1.0978,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_21,False,wind farm,k-out-of-n,large,49,1.1742,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_22,False,wind farm,k-out-of-n,large,74,1.24042,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_23,False,wind farm,k-out-of-n,large,90,1.21053,ok
+pop_test_owf_01,A,False,pop_test_struct_uc_24,False,wind farm,k-out-of-n,large,71,1.13421,ok
+pop_test_owf_01,A,False,pop_test_owf_00,False,wind farm,wind farm,small,6,1.1264,ok
+pop_test_owf_01,A,False,pop_test_owf_01,True,wind farm,wind farm,small,4,0.985021,ok
+pop_test_owf_01,A,False,pop_test_owf_02,False,wind farm,wind farm,small,8,1.01857,ok
+pop_test_owf_01,A,False,pop_test_owf_03,False,wind farm,wind farm,small,6,1.08058,ok
+pop_test_owf_01,A,False,pop_test_owf_04,False,wind farm,wind farm,small,6,1.09938,ok
+pop_test_owf_01,A,False,pop_test_owf_05,False,wind farm,wind farm,small,4,1.19525,ok
+pop_test_owf_01,A,False,pop_test_owf_06,False,wind farm,wind farm,small,8,1.25554,ok
+pop_test_owf_01,A,False,pop_test_owf_07,False,wind farm,wind farm,small,4,2.02952,ok
+pop_test_owf_01,A,False,pop_test_owf_08,False,wind farm,wind farm,small,4,1.11408,ok
+pop_test_owf_01,A,False,pop_test_owf_09,False,wind farm,wind farm,medium,14,1.10843,ok
+pop_test_owf_01,A,False,pop_test_owf_10,False,wind farm,wind farm,medium,22,1.13988,ok
+pop_test_owf_01,A,False,pop_test_owf_11,False,wind farm,wind farm,medium,12,1.11088,ok
+pop_test_owf_01,A,False,pop_test_owf_12,False,wind farm,wind farm,medium,30,1.11264,ok
+pop_test_owf_01,A,False,pop_test_owf_13,False,wind farm,wind farm,medium,14,1.12023,ok
+pop_test_owf_01,A,False,pop_test_owf_14,False,wind farm,wind farm,medium,26,1.18809,ok
+pop_test_owf_01,A,False,pop_test_owf_15,False,wind farm,wind farm,medium,22,1.04383,ok
+pop_test_owf_01,A,False,pop_test_owf_16,False,wind farm,wind farm,medium,18,1.39563,ok
+pop_test_owf_01,A,False,pop_test_owf_17,False,wind farm,wind farm,large,52,1.11526,ok
+pop_test_owf_01,A,False,pop_test_owf_18,False,wind farm,wind farm,large,78,1.4336,ok
+pop_test_owf_01,A,False,pop_test_owf_19,False,wind farm,wind farm,large,70,1.06327,ok
+pop_test_owf_01,A,False,pop_test_owf_20,False,wind farm,wind farm,large,72,1.10555,ok
+pop_test_owf_01,A,False,pop_test_owf_21,False,wind farm,wind farm,large,48,1.08737,ok
+pop_test_owf_01,A,False,pop_test_owf_22,False,wind farm,wind farm,large,64,1.29469,ok
+pop_test_owf_01,A,False,pop_test_owf_23,False,wind farm,wind farm,large,86,1.08239,ok
+pop_test_owf_01,A,False,pop_test_owf_24,False,wind farm,wind farm,large,76,1.88355,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_00,False,wind farm,k-out-of-n,small,7,1.18415,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_01,False,wind farm,k-out-of-n,small,7,1.24747,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_02,False,wind farm,k-out-of-n,small,3,1.25739,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_03,False,wind farm,k-out-of-n,small,5,1.28518,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_04,False,wind farm,k-out-of-n,small,6,1.02533,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_05,False,wind farm,k-out-of-n,small,3,1.51251,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_06,False,wind farm,k-out-of-n,small,5,1.17351,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_07,False,wind farm,k-out-of-n,small,7,3.87853,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_08,False,wind farm,k-out-of-n,small,10,1.32603,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_09,False,wind farm,k-out-of-n,medium,38,1.06633,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_10,False,wind farm,k-out-of-n,medium,40,1.25737,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_11,False,wind farm,k-out-of-n,medium,38,1.28963,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_12,False,wind farm,k-out-of-n,medium,20,1.0859,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_13,False,wind farm,k-out-of-n,medium,13,1.1011,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_14,False,wind farm,k-out-of-n,medium,20,1.47243,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_15,False,wind farm,k-out-of-n,medium,18,1.0772,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_16,False,wind farm,k-out-of-n,medium,20,1.04211,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_17,False,wind farm,k-out-of-n,large,86,1.07179,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_18,False,wind farm,k-out-of-n,large,41,1.28932,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_19,False,wind farm,k-out-of-n,large,88,1.02601,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_20,False,wind farm,k-out-of-n,large,43,1.03259,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_21,False,wind farm,k-out-of-n,large,49,1.07358,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_22,False,wind farm,k-out-of-n,large,74,1.06819,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_23,False,wind farm,k-out-of-n,large,90,1.16465,ok
+pop_test_owf_01,B,False,pop_test_struct_uc_24,False,wind farm,k-out-of-n,large,71,1.0749,ok
+pop_test_owf_01,B,False,pop_test_owf_00,False,wind farm,wind farm,small,6,1.06533,ok
+pop_test_owf_01,B,False,pop_test_owf_01,True,wind farm,wind farm,small,4,1.03107,ok
+pop_test_owf_01,B,False,pop_test_owf_02,False,wind farm,wind farm,small,8,1.04034,ok
+pop_test_owf_01,B,False,pop_test_owf_03,False,wind farm,wind farm,small,6,1.09319,ok
+pop_test_owf_01,B,False,pop_test_owf_04,False,wind farm,wind farm,small,6,1.03998,ok
+pop_test_owf_01,B,False,pop_test_owf_05,False,wind farm,wind farm,small,4,1.06593,ok
+pop_test_owf_01,B,False,pop_test_owf_06,False,wind farm,wind farm,small,8,1.12549,ok
+pop_test_owf_01,B,False,pop_test_owf_07,False,wind farm,wind farm,small,4,1.91053,ok
+pop_test_owf_01,B,False,pop_test_owf_08,False,wind farm,wind farm,small,4,1.11688,ok
+pop_test_owf_01,B,False,pop_test_owf_09,False,wind farm,wind farm,medium,14,1.14958,ok
+pop_test_owf_01,B,False,pop_test_owf_10,False,wind farm,wind farm,medium,22,1.0737,ok
+pop_test_owf_01,B,False,pop_test_owf_11,False,wind farm,wind farm,medium,12,1.08441,ok
+pop_test_owf_01,B,False,pop_test_owf_12,False,wind farm,wind farm,medium,30,1.18058,ok
+pop_test_owf_01,B,False,pop_test_owf_13,False,wind farm,wind farm,medium,14,1.13029,ok
+pop_test_owf_01,B,False,pop_test_owf_14,False,wind farm,wind farm,medium,26,1.21181,ok
+pop_test_owf_01,B,False,pop_test_owf_15,False,wind farm,wind farm,medium,22,1.06159,ok
+pop_test_owf_01,B,False,pop_test_owf_16,False,wind farm,wind farm,medium,18,1.21053,ok
+pop_test_owf_01,B,False,pop_test_owf_17,False,wind farm,wind farm,large,52,1.19025,ok
+pop_test_owf_01,B,False,pop_test_owf_18,False,wind farm,wind farm,large,78,1.32166,ok
+pop_test_owf_01,B,False,pop_test_owf_19,False,wind farm,wind farm,large,70,1.07378,ok
+pop_test_owf_01,B,False,pop_test_owf_20,False,wind farm,wind farm,large,72,1.03245,ok
+pop_test_owf_01,B,False,pop_test_owf_21,False,wind farm,wind farm,large,48,1.13178,ok
+pop_test_owf_01,B,False,pop_test_owf_22,False,wind farm,wind farm,large,64,1.30057,ok
+pop_test_owf_01,B,False,pop_test_owf_23,False,wind farm,wind farm,large,86,1.05841,ok
+pop_test_owf_01,B,False,pop_test_owf_24,False,wind farm,wind farm,large,76,1.05759,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_00,False,wind farm,k-out-of-n,small,7,1.96753,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_01,False,wind farm,k-out-of-n,small,7,2.30818,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_02,False,wind farm,k-out-of-n,small,3,3.17314,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_03,False,wind farm,k-out-of-n,small,5,2.20871,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_04,False,wind farm,k-out-of-n,small,6,2.00858,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_05,False,wind farm,k-out-of-n,small,3,3.45743,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_06,False,wind farm,k-out-of-n,small,5,1.94654,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_07,False,wind farm,k-out-of-n,small,7,16.9207,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_08,False,wind farm,k-out-of-n,small,10,1.23094,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_09,False,wind farm,k-out-of-n,medium,38,1.8015,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_10,False,wind farm,k-out-of-n,medium,40,2.88193,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_11,False,wind farm,k-out-of-n,medium,38,1.18907,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_12,False,wind farm,k-out-of-n,medium,20,2.08756,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_13,False,wind farm,k-out-of-n,medium,13,1.14571,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_14,False,wind farm,k-out-of-n,medium,20,1.30647,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_15,False,wind farm,k-out-of-n,medium,18,1.69978,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_16,False,wind farm,k-out-of-n,medium,20,2.24087,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_17,False,wind farm,k-out-of-n,large,86,2.43005,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_18,False,wind farm,k-out-of-n,large,41,1.45382,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_19,False,wind farm,k-out-of-n,large,88,1.65809,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_20,False,wind farm,k-out-of-n,large,43,1.49833,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_21,False,wind farm,k-out-of-n,large,49,1.24177,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_22,False,wind farm,k-out-of-n,large,74,2.01703,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_23,False,wind farm,k-out-of-n,large,90,2.09269,ok
+pop_test_owf_17,A,False,pop_test_struct_uc_24,False,wind farm,k-out-of-n,large,71,1.41982,ok
+pop_test_owf_17,A,False,pop_test_owf_00,False,wind farm,wind farm,small,6,1.44695,ok
+pop_test_owf_17,A,False,pop_test_owf_01,False,wind farm,wind farm,small,4,1.04658,ok
+pop_test_owf_17,A,False,pop_test_owf_02,False,wind farm,wind farm,small,8,1.14251,ok
+pop_test_owf_17,A,False,pop_test_owf_03,False,wind farm,wind farm,small,6,1.19281,ok
+pop_test_owf_17,A,False,pop_test_owf_04,False,wind farm,wind farm,small,6,1.44804,ok
+pop_test_owf_17,A,False,pop_test_owf_05,False,wind farm,wind farm,small,4,1.38879,ok
+pop_test_owf_17,A,False,pop_test_owf_06,False,wind farm,wind farm,small,8,1.74767,ok
+pop_test_owf_17,A,False,pop_test_owf_07,False,wind farm,wind farm,small,4,2.77836,ok
+pop_test_owf_17,A,False,pop_test_owf_08,False,wind farm,wind farm,small,4,1.37335,ok
+pop_test_owf_17,A,False,pop_test_owf_09,False,wind farm,wind farm,medium,14,0.998413,ok
+pop_test_owf_17,A,False,pop_test_owf_10,False,wind farm,wind farm,medium,22,1.85573,ok
+pop_test_owf_17,A,False,pop_test_owf_11,False,wind farm,wind farm,medium,12,1.16015,ok
+pop_test_owf_17,A,False,pop_test_owf_12,False,wind farm,wind farm,medium,30,1.46551,ok
+pop_test_owf_17,A,False,pop_test_owf_13,False,wind farm,wind farm,medium,14,1.02303,ok
+pop_test_owf_17,A,False,pop_test_owf_14,False,wind farm,wind farm,medium,26,1.00572,ok
+pop_test_owf_17,A,False,pop_test_owf_15,False,wind farm,wind farm,medium,22,1.17275,ok
+pop_test_owf_17,A,False,pop_test_owf_16,False,wind farm,wind farm,medium,18,2.40751,ok
+pop_test_owf_17,A,False,pop_test_owf_17,True,wind farm,wind farm,large,52,0.986881,ok
+pop_test_owf_17,A,False,pop_test_owf_18,False,wind farm,wind farm,large,78,3.77575,ok
+pop_test_owf_17,A,False,pop_test_owf_19,False,wind farm,wind farm,large,70,1.10147,ok
+pop_test_owf_17,A,False,pop_test_owf_20,False,wind farm,wind farm,large,72,1.28794,ok
+pop_test_owf_17,A,False,pop_test_owf_21,False,wind farm,wind farm,large,48,1.57894,ok
+pop_test_owf_17,A,False,pop_test_owf_22,False,wind farm,wind farm,large,64,2.25051,ok
+pop_test_owf_17,A,False,pop_test_owf_23,False,wind farm,wind farm,large,86,1.35446,ok
+pop_test_owf_17,A,False,pop_test_owf_24,False,wind farm,wind farm,large,76,6.1947,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_00,False,wind farm,k-out-of-n,small,7,1.18637,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_01,False,wind farm,k-out-of-n,small,7,1.23626,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_02,False,wind farm,k-out-of-n,small,3,1.21501,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_03,False,wind farm,k-out-of-n,small,5,1.28863,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_04,False,wind farm,k-out-of-n,small,6,1.01522,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_05,False,wind farm,k-out-of-n,small,3,1.4505,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_06,False,wind farm,k-out-of-n,small,5,1.19644,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_07,False,wind farm,k-out-of-n,small,7,3.81149,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_08,False,wind farm,k-out-of-n,small,10,1.28555,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_09,False,wind farm,k-out-of-n,medium,38,1.05408,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_10,False,wind farm,k-out-of-n,medium,40,1.25886,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_11,False,wind farm,k-out-of-n,medium,38,1.28236,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_12,False,wind farm,k-out-of-n,medium,20,1.08937,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_13,False,wind farm,k-out-of-n,medium,13,1.07503,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_14,False,wind farm,k-out-of-n,medium,20,1.32133,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_15,False,wind farm,k-out-of-n,medium,18,1.05795,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_16,False,wind farm,k-out-of-n,medium,20,1.04304,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_17,False,wind farm,k-out-of-n,large,86,1.05366,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_18,False,wind farm,k-out-of-n,large,41,1.28527,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_19,False,wind farm,k-out-of-n,large,88,1.02319,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_20,False,wind farm,k-out-of-n,large,43,1.03484,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_21,False,wind farm,k-out-of-n,large,49,1.06798,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_22,False,wind farm,k-out-of-n,large,74,1.07183,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_23,False,wind farm,k-out-of-n,large,90,1.15096,ok
+pop_test_owf_17,B,False,pop_test_struct_uc_24,False,wind farm,k-out-of-n,large,71,1.07491,ok
+pop_test_owf_17,B,False,pop_test_owf_00,False,wind farm,wind farm,small,6,1.10392,ok
+pop_test_owf_17,B,False,pop_test_owf_01,False,wind farm,wind farm,small,4,1.08987,ok
+pop_test_owf_17,B,False,pop_test_owf_02,False,wind farm,wind farm,small,8,1.08483,ok
+pop_test_owf_17,B,False,pop_test_owf_03,False,wind farm,wind farm,small,6,1.13002,ok
+pop_test_owf_17,B,False,pop_test_owf_04,False,wind farm,wind farm,small,6,1.09887,ok
+pop_test_owf_17,B,False,pop_test_owf_05,False,wind farm,wind farm,small,4,1.11006,ok
+pop_test_owf_17,B,False,pop_test_owf_06,False,wind farm,wind farm,small,8,1.1758,ok
+pop_test_owf_17,B,False,pop_test_owf_07,False,wind farm,wind farm,small,4,1.84956,ok
+pop_test_owf_17,B,False,pop_test_owf_08,False,wind farm,wind farm,small,4,1.08322,ok
+pop_test_owf_17,B,False,pop_test_owf_09,False,wind farm,wind farm,medium,14,1.11687,ok
+pop_test_owf_17,B,False,pop_test_owf_10,False,wind farm,wind farm,medium,22,1.08156,ok
+pop_test_owf_17,B,False,pop_test_owf_11,False,wind farm,wind farm,medium,12,1.05504,ok
+pop_test_owf_17,B,False,pop_test_owf_12,False,wind farm,wind farm,medium,30,1.04229,ok
+pop_test_owf_17,B,False,pop_test_owf_13,False,wind farm,wind farm,medium,14,1.08158,ok
+pop_test_owf_17,B,False,pop_test_owf_14,False,wind farm,wind farm,medium,26,1.17125,ok
+pop_test_owf_17,B,False,pop_test_owf_15,False,wind farm,wind farm,medium,22,1.09742,ok
+pop_test_owf_17,B,False,pop_test_owf_16,False,wind farm,wind farm,medium,18,1.19259,ok
+pop_test_owf_17,B,False,pop_test_owf_17,True,wind farm,wind farm,large,52,1.15921,ok
+pop_test_owf_17,B,False,pop_test_owf_18,False,wind farm,wind farm,large,78,1.3173,ok
+pop_test_owf_17,B,False,pop_test_owf_19,False,wind farm,wind farm,large,70,1.1156,ok
+pop_test_owf_17,B,False,pop_test_owf_20,False,wind farm,wind farm,large,72,1.09041,ok
+pop_test_owf_17,B,False,pop_test_owf_21,False,wind farm,wind farm,large,48,1.15459,ok
+pop_test_owf_17,B,False,pop_test_owf_22,False,wind farm,wind farm,large,64,1.29767,ok
+pop_test_owf_17,B,False,pop_test_owf_23,False,wind farm,wind farm,large,86,1.08087,ok
+pop_test_owf_17,B,False,pop_test_owf_24,False,wind farm,wind farm,large,76,1.04583,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_00,False,wind farm,k-out-of-n,small,7,7.05235,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_01,False,wind farm,k-out-of-n,small,7,3.84421,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_02,False,wind farm,k-out-of-n,small,3,1.37718,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_03,False,wind farm,k-out-of-n,small,5,4.19007,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_04,False,wind farm,k-out-of-n,small,6,4.98628,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_05,False,wind farm,k-out-of-n,small,3,2.18063,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_06,False,wind farm,k-out-of-n,small,5,2.52576,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_07,False,wind farm,k-out-of-n,small,7,13.7161,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_08,False,wind farm,k-out-of-n,small,10,29.0742,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_09,False,wind farm,k-out-of-n,medium,38,6.80665,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_10,False,wind farm,k-out-of-n,medium,40,1.88864,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_11,False,wind farm,k-out-of-n,medium,38,5.05467,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_12,False,wind farm,k-out-of-n,medium,20,6.03339,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_13,False,wind farm,k-out-of-n,medium,13,15.0799,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_14,False,wind farm,k-out-of-n,medium,20,5.64903,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_15,False,wind farm,k-out-of-n,medium,18,5.8615,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_16,False,wind farm,k-out-of-n,medium,20,5.91629,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_17,False,wind farm,k-out-of-n,large,86,1.49887,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_18,False,wind farm,k-out-of-n,large,41,2.58443,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_19,False,wind farm,k-out-of-n,large,88,2.33079,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_20,False,wind farm,k-out-of-n,large,43,3.28265,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_21,False,wind farm,k-out-of-n,large,49,13.3653,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_22,False,wind farm,k-out-of-n,large,74,12.8479,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_23,False,wind farm,k-out-of-n,large,90,2.68748,ok
+pop_test_owf_18,A,False,pop_test_struct_uc_24,False,wind farm,k-out-of-n,large,71,7.12774,ok
+pop_test_owf_18,A,False,pop_test_owf_00,False,wind farm,wind farm,small,6,1.13791,ok
+pop_test_owf_18,A,False,pop_test_owf_01,False,wind farm,wind farm,small,4,1.13667,ok
+pop_test_owf_18,A,False,pop_test_owf_02,False,wind farm,wind farm,small,8,1.21756,ok
+pop_test_owf_18,A,False,pop_test_owf_03,False,wind farm,wind farm,small,6,1.14046,ok
+pop_test_owf_18,A,False,pop_test_owf_04,False,wind farm,wind farm,small,6,1.40343,ok
+pop_test_owf_18,A,False,pop_test_owf_05,False,wind farm,wind farm,small,4,1.24874,ok
+pop_test_owf_18,A,False,pop_test_owf_06,False,wind farm,wind farm,small,8,1.15424,ok
+pop_test_owf_18,A,False,pop_test_owf_07,False,wind farm,wind farm,small,4,1.56662,ok
+pop_test_owf_18,A,False,pop_test_owf_08,False,wind farm,wind farm,small,4,1.38295,ok
+pop_test_owf_18,A,False,pop_test_owf_09,False,wind farm,wind farm,medium,14,1.76259,ok
+pop_test_owf_18,A,False,pop_test_owf_10,False,wind farm,wind farm,medium,22,1.17086,ok
+pop_test_owf_18,A,False,pop_test_owf_11,False,wind farm,wind farm,medium,12,1.38395,ok
+pop_test_owf_18,A,False,pop_test_owf_12,False,wind farm,wind farm,medium,30,1.44739,ok
+pop_test_owf_18,A,False,pop_test_owf_13,False,wind farm,wind farm,medium,14,1.71526,ok
+pop_test_owf_18,A,False,pop_test_owf_14,False,wind farm,wind farm,medium,26,2.03268,ok
+pop_test_owf_18,A,False,pop_test_owf_15,False,wind farm,wind farm,medium,22,1.05903,ok
+pop_test_owf_18,A,False,pop_test_owf_16,False,wind farm,wind farm,medium,18,1.12234,ok
+pop_test_owf_18,A,False,pop_test_owf_17,False,wind farm,wind farm,large,52,1.77837,ok
+pop_test_owf_18,A,False,pop_test_owf_18,True,wind farm,wind farm,large,78,0.998316,ok
+pop_test_owf_18,A,False,pop_test_owf_19,False,wind farm,wind farm,large,70,1.12052,ok
+pop_test_owf_18,A,False,pop_test_owf_20,False,wind farm,wind farm,large,72,1.53612,ok
+pop_test_owf_18,A,False,pop_test_owf_21,False,wind farm,wind farm,large,48,1.08181,ok
+pop_test_owf_18,A,False,pop_test_owf_22,False,wind farm,wind farm,large,64,1.05369,ok
+pop_test_owf_18,A,False,pop_test_owf_23,False,wind farm,wind farm,large,86,1.26357,ok
+pop_test_owf_18,A,False,pop_test_owf_24,False,wind farm,wind farm,large,76,1.05233,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_00,False,wind farm,k-out-of-n,small,7,2.02348,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_01,False,wind farm,k-out-of-n,small,7,1.58229,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_02,False,wind farm,k-out-of-n,small,3,1.22819,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_03,False,wind farm,k-out-of-n,small,5,1.6821,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_04,False,wind farm,k-out-of-n,small,6,1.12228,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_05,False,wind farm,k-out-of-n,small,3,2.1405,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_06,False,wind farm,k-out-of-n,small,5,2.24576,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_07,False,wind farm,k-out-of-n,small,7,14.5876,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_08,False,wind farm,k-out-of-n,small,10,2.3781,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_09,False,wind farm,k-out-of-n,medium,38,1.45825,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_10,False,wind farm,k-out-of-n,medium,40,1.87758,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_11,False,wind farm,k-out-of-n,medium,38,3.01101,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_12,False,wind farm,k-out-of-n,medium,20,2.61838,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_13,False,wind farm,k-out-of-n,medium,13,2.18698,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_14,False,wind farm,k-out-of-n,medium,20,3.41914,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_15,False,wind farm,k-out-of-n,medium,18,1.12034,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_16,False,wind farm,k-out-of-n,medium,20,1.47413,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_17,False,wind farm,k-out-of-n,large,86,1.16512,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_18,False,wind farm,k-out-of-n,large,41,2.23157,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_19,False,wind farm,k-out-of-n,large,88,2.14573,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_20,False,wind farm,k-out-of-n,large,43,1.12301,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_21,False,wind farm,k-out-of-n,large,49,5.96753,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_22,False,wind farm,k-out-of-n,large,74,4.68541,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_23,False,wind farm,k-out-of-n,large,90,1.72947,ok
+pop_test_owf_18,B,False,pop_test_struct_uc_24,False,wind farm,k-out-of-n,large,71,2.58428,ok
+pop_test_owf_18,B,False,pop_test_owf_00,False,wind farm,wind farm,small,6,1.1762,ok
+pop_test_owf_18,B,False,pop_test_owf_01,False,wind farm,wind farm,small,4,1.11352,ok
+pop_test_owf_18,B,False,pop_test_owf_02,False,wind farm,wind farm,small,8,1.13156,ok
+pop_test_owf_18,B,False,pop_test_owf_03,False,wind farm,wind farm,small,6,1.27514,ok
+pop_test_owf_18,B,False,pop_test_owf_04,False,wind farm,wind farm,small,6,1.16663,ok
+pop_test_owf_18,B,False,pop_test_owf_05,False,wind farm,wind farm,small,4,1.19629,ok
+pop_test_owf_18,B,False,pop_test_owf_06,False,wind farm,wind farm,small,8,1.24656,ok
+pop_test_owf_18,B,False,pop_test_owf_07,False,wind farm,wind farm,small,4,1.86197,ok
+pop_test_owf_18,B,False,pop_test_owf_08,False,wind farm,wind farm,small,4,1.14091,ok
+pop_test_owf_18,B,False,pop_test_owf_09,False,wind farm,wind farm,medium,14,1.29316,ok
+pop_test_owf_18,B,False,pop_test_owf_10,False,wind farm,wind farm,medium,22,1.1234,ok
+pop_test_owf_18,B,False,pop_test_owf_11,False,wind farm,wind farm,medium,12,1.15185,ok
+pop_test_owf_18,B,False,pop_test_owf_12,False,wind farm,wind farm,medium,30,1.1217,ok
+pop_test_owf_18,B,False,pop_test_owf_13,False,wind farm,wind farm,medium,14,1.25047,ok
+pop_test_owf_18,B,False,pop_test_owf_14,False,wind farm,wind farm,medium,26,1.48302,ok
+pop_test_owf_18,B,False,pop_test_owf_15,False,wind farm,wind farm,medium,22,1.2344,ok
+pop_test_owf_18,B,False,pop_test_owf_16,False,wind farm,wind farm,medium,18,1.42251,ok
+pop_test_owf_18,B,False,pop_test_owf_17,False,wind farm,wind farm,large,52,1.41941,ok
+pop_test_owf_18,B,False,pop_test_owf_18,True,wind farm,wind farm,large,78,1.0432,ok
+pop_test_owf_18,B,False,pop_test_owf_19,False,wind farm,wind farm,large,70,1.41457,ok
+pop_test_owf_18,B,False,pop_test_owf_20,False,wind farm,wind farm,large,72,1.27786,ok
+pop_test_owf_18,B,False,pop_test_owf_21,False,wind farm,wind farm,large,48,1.22789,ok
+pop_test_owf_18,B,False,pop_test_owf_22,False,wind farm,wind farm,large,64,1.33723,ok
+pop_test_owf_18,B,False,pop_test_owf_23,False,wind farm,wind farm,large,86,1.17131,ok
+pop_test_owf_18,B,False,pop_test_owf_24,False,wind farm,wind farm,large,76,1.42502,ok

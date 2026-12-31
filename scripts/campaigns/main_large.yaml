@@ -1,0 +1,19 @@
+# Main campaign, part 2: large settings, 3 search seeds, 400 calls, no transferred structures, same method as the search study
+# (struct_uc_50 in study_gemma.yaml). Not repeated here: struct_uc_50.
+runs: runs/main/gemma
+engine: configs/engines/gemma.yaml
+limits: {requests: 12, workers: 4}
+per_run: {requests: 3, workers: 1}
+memory_gb: {available: 6.0, project: 8.0, per_run: 1.0}
+jobs:
+  - settings: [owf_25, owf_25_cc, owf_25_per_level, owf_50, owf_50_cc, owf_50_per_level,
+               struct_uc_50_cc, struct_uc_100, struct_uc_100_cc]
+    seeds: [1, 2, 3]
+    profile: large
+    calls: 400
+  - settings: [struct_c_50, struct_c_50_cc, struct_c_100, struct_c_100_cc,
+               Cologne-v1, Cologne-v1-critical-budget, Cologne-v1-moderate-budget, Cologne-v1-unconstrained]
+    seeds: [1, 2, 3]
+    profile: large
+    calls: 400
+  - {settings: [CologneBonnDusseldorf-v1, CologneBonnDusseldorf-v1-unconstrained], seeds: [1, 2, 3], profile: large, calls: 400}

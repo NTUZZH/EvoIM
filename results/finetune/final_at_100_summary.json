@@ -1,0 +1,150 @@
+{
+ "budget": 100,
+ "rehearsal": false,
+ "stream": "test",
+ "episodes": 10000,
+ "equal_percent": 0.05,
+ "measures": {
+  "test": {
+   "searches_per_arm": 60,
+   "settings": 20,
+   "median_change_percent": -3.115092809238246,
+   "lowest_change_percent": -51.585061534915646,
+   "highest_change_percent": 11.128733877093833,
+   "highest_setting": "Cologne-v1-moderate-budget",
+   "lower": 15,
+   "equal": 4,
+   "higher": 1,
+   "wilcoxon_p": 0.003783246451258581,
+   "types": {
+    "structures": {
+     "settings": 8,
+     "median_change_percent": -3.8167628155270803,
+     "lowest_change_percent": -9.025379374658304,
+     "highest_change_percent": -0.130777624475642,
+     "highest_setting": "struct_uc_50",
+     "lower": 8,
+     "equal": 0,
+     "higher": 0,
+     "wilcoxon_p": 0.0078125
+    },
+    "farms": {
+     "settings": 6,
+     "median_change_percent": -22.077601203323432,
+     "lowest_change_percent": -51.585061534915646,
+     "highest_change_percent": -2.397278017581428,
+     "highest_setting": "owf_50_per_level",
+     "lower": 6,
+     "equal": 0,
+     "higher": 0,
+     "wilcoxon_p": 0.03125
+    },
+    "roads": {
+     "settings": 6,
+     "median_change_percent": 0.0,
+     "lowest_change_percent": -0.9806069138609486,
+     "highest_change_percent": 11.128733877093833,
+     "highest_setting": "Cologne-v1-moderate-budget",
+     "lower": 1,
+     "equal": 4,
+     "higher": 1,
+     "wilcoxon_p": 1.0
+    }
+   }
+  },
+  "search": {
+   "searches_per_arm": 60,
+   "settings": 20,
+   "median_change_percent": -3.9587470374410074,
+   "lowest_change_percent": -51.60231840386273,
+   "highest_change_percent": 10.628503698114633,
+   "highest_setting": "Cologne-v1-moderate-budget",
+   "lower": 15,
+   "equal": 4,
+   "higher": 1,
+   "wilcoxon_p": 0.0032045855456292547,
+   "types": {
+    "structures": {
+     "settings": 8,
+     "median_change_percent": -4.18497169642057,
+     "lowest_change_percent": -9.701790001621713,
+     "highest_change_percent": -0.14100812860151635,
+     "highest_setting": "struct_uc_50",
+     "lower": 8,
+     "equal": 0,
+     "higher": 0,
+     "wilcoxon_p": 0.0078125
+    },
+    "farms": {
+     "settings": 6,
+     "median_change_percent": -22.111556054331476,
+     "lowest_change_percent": -51.60231840386273,
+     "highest_change_percent": -2.4245249836350458,
+     "highest_setting": "owf_50_per_level",
+     "lower": 6,
+     "equal": 0,
+     "higher": 0,
+     "wilcoxon_p": 0.03125
+    },
+    "roads": {
+     "settings": 6,
+     "median_change_percent": 0.0,
+     "lowest_change_percent": -1.4907263048639874,
+     "highest_change_percent": 10.628503698114633,
+     "highest_setting": "Cologne-v1-moderate-budget",
+     "lower": 1,
+     "equal": 4,
+     "higher": 1,
+     "wilcoxon_p": 1.0
+    }
+   }
+  },
+  "search_best": {
+   "searches_per_arm": 60,
+   "settings": 20,
+   "median_change_percent": -3.754628938127502,
+   "lowest_change_percent": -51.1326075255379,
+   "highest_change_percent": 10.453360313101467,
+   "highest_setting": "Cologne-v1-moderate-budget",
+   "lower": 16,
+   "equal": 3,
+   "higher": 1,
+   "wilcoxon_p": 0.0003948211669921875,
+   "types": {
+    "structures": {
+     "settings": 8,
+     "median_change_percent": -4.23251431416784,
+     "lowest_change_percent": -9.524170550660582,
+     "highest_change_percent": -0.03031263294797082,
+     "highest_setting": "struct_uc_50",
+     "lower": 7,
+     "equal": 1,
+     "higher": 0,
+     "wilcoxon_p": 0.0078125
+    },
+    "farms": {
+     "settings": 6,
+     "median_change_percent": -22.176184422653705,
+     "lowest_change_percent": -51.1326075255379,
+     "highest_change_percent": -2.416693417590199,
+     "highest_setting": "owf_50_per_level",
+     "lower": 6,
+     "equal": 0,
+     "higher": 0,
+     "wilcoxon_p": 0.03125
+    },
+    "roads": {
+     "settings": 6,
+     "median_change_percent": -0.036370640550204,
+     "lowest_change_percent": -1.4445652374288964,
+     "highest_change_percent": 10.453360313101467,
+     "highest_setting": "Cologne-v1-moderate-budget",
+     "lower": 3,
+     "equal": 2,
+     "higher": 1,
+     "wilcoxon_p": 0.6875
+    }
+   }
+  }
+ }
+}

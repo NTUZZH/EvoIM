@@ -1,0 +1,13 @@
+# Searches with Variant without relabeling on the held-out settings: as main_large.yaml, with another engine and 100 calls.
+# They are compared with the searches of the base model, cut after 100 calls.
+runs: runs/finetune/eval
+engine: scripts/finetune/engines/variant_stored.yaml
+limits: {requests: 12, workers: 4}
+per_run: {requests: 3, workers: 1}
+memory_gb: {available: 6.0, project: 8.0, per_run: 1.0}
+jobs:
+  - {settings: [owf_25, owf_25_cc, owf_25_per_level, owf_50, owf_50_cc, owf_50_per_level, struct_uc_50, struct_uc_50_cc,
+                struct_uc_100, struct_uc_100_cc], seeds: [1, 2, 3], profile: large, calls: 100}
+  - {settings: [struct_c_50, struct_c_50_cc, struct_c_100, struct_c_100_cc, Cologne-v1, Cologne-v1-critical-budget,
+                Cologne-v1-moderate-budget, Cologne-v1-unconstrained], seeds: [1, 2, 3], profile: large, calls: 100}
+  - {settings: [CologneBonnDusseldorf-v1, CologneBonnDusseldorf-v1-unconstrained], seeds: [1, 2, 3], profile: large, calls: 100}

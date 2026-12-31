@@ -1,0 +1,52 @@
+{
+ "system": "pop_test_owf_00",
+ "n": 6,
+ "best_fixed": 127.41373242784131,
+ "cost": {
+  "searched": 124.482207430309,
+  "portable 1": 132.22958777067754,
+  "portable tuned 1": 127.95326294550736,
+  "portable 2": 129.36593889669183,
+  "portable tuned 2": 127.45718702769776,
+  "portable 3": 136.5753153768161,
+  "portable tuned 3": 127.35671478335752,
+  "R-cb tuned": 129.80196514325212
+ },
+ "se": {
+  "searched": 0.2857506692817038,
+  "portable 1": 0.3929100963372764,
+  "portable tuned 1": 0.38256214697469176,
+  "portable 2": 0.3469042620228871,
+  "portable tuned 2": 0.3574881850047385,
+  "portable 3": 0.3646082064759679,
+  "portable tuned 3": 0.3943946497460091,
+  "R-cb tuned": 0.38422485044922927
+ },
+ "gap": {
+  "searched": 0.0,
+  "portable 1": 0.06223684894651221,
+  "portable tuned 1": 0.02788394893416087,
+  "portable 2": 0.03923236555004832,
+  "portable tuned 2": 0.023898833888001927,
+  "portable 3": 0.09714728069292461,
+  "portable tuned 3": 0.023091712561875977,
+  "R-cb tuned": 0.042735084979284084
+ },
+ "gap_se": {
+  "searched": 0.0,
+  "portable 1": 0.003176078214836271,
+  "portable tuned 1": 0.0030303850433409407,
+  "portable 2": 0.0024738346541555273,
+  "portable tuned 2": 0.002803631455129292,
+  "portable 3": 0.003056513422635971,
+  "portable tuned 3": 0.0026393275396757853,
+  "R-cb tuned": 0.0029610676181122332
+ },
+ "calls": 400,
+ "cpu_hours": 0.20944595621888892,
+ "complexity": 13,
+ "lines": 9,
+ "constants": 6,
+ "search_objective": 0.9683283382251432,
+ "text": "PARAMS = {\n    # name: (value, low, high, scale)\n    \"num1\":       (4,     1,   10,    \"int\"),\n    \"num2\":       (2,     1,   18,    \"int\"),\n    \"h_idx\":      (12,    3,   20,    \"int\"),\n    \"rep_thresh\": (59.6,  0.0, 100.0, \"linear\"),\n    \"ins_thresh\": (0.595, 0.0, 50.0,  \"linear\"),\n    \"risk_min\":   (0.144, 0.0, 1.0,   \"linear\"),\n}\n\ndef policy(assets, system, t, memory, c):\n    # Determine the best available lookahead horizon based on steps left\n    h_val = np.where(system[\"steps_left\"] >= c[\"h_idx\"], c[\"h_idx\"], c[\"num1\"])\n\n    # Select corresponding gain and inspection value\n    # We use a simple mapping: if h_val is high (12) use 12, else use 3 or 6\n    gain = np.where(h_val >= c[\"num2\"], assets[\"repair_gain_6\"], assets[\"repair_gain_3\"])\n    val = np.where(h_val >= c[\"num2\"], assets[\"inspection_value_6\"], assets[\"inspection_value_3\"])\n\n    # Net benefit calculations\n    # Repair: gain minus shared risk and cost\n    net_rep = gain - assets[\"shared_risk\"] - assets[\"cost_repair\"]\n    # Inspection: value minus cost\n    net_ins = val - assets[\"cost_inspect\"]\n\n    # Decision Logic\n    # Repair if net benefit exceeds threshold or if a detection occurred\n    do_repair = (net_rep > c[\"rep_thresh\"]) | (assets[\"last_outcome\"] == 1)\n\n    # Inspect if no repair and inspection value is positive and risk is significant\n    do_inspect = (net_ins > c[\"ins_thresh\"]) & (~do_repair) & (assets[\"risk_next\"] > c[\"risk_min\"])\n\n    action = np.where(do_repair, 2, np.where(do_inspect, 1, 0))\n\n    # Priority is the probability of failure\n    return action, assets[\"pf\"]\n"
+}

@@ -1,0 +1,14 @@
+# Base model on the server that also holds the adapter (README, section EvoIM-12B); as configs/engines/gemma.yaml except for the port.
+name: gemma-4-12b
+kind: openai
+model: gemma-4-12b-it
+base_url: http://127.0.0.1:8128/v1
+revision: 43c9d014b231474fa7212dbb48a762566c2b255d
+license: Apache-2.0
+quantization: fp8_per_tensor
+training_use: true
+temperature: 0.8
+top_p: 0.95
+max_tokens: 2000
+extra_body: {top_k: 64, chat_template_kwargs: {enable_thinking: false}}
+timeout_s: 180

@@ -1,0 +1,29 @@
+\begin{table}[tbp]
+\centering
+\caption{Cost above that of the rule found for the system (\%), by system. Bold marks the lowest cost in each row}
+\label{tab:price_systems}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l@{\hspace{5pt}}r@{\hspace{8pt}}rrr@{\hspace{9pt}}rrr@{\hspace{8pt}}rr@{\hspace{7pt}}r@{}}
+\toprule
+ & & \multicolumn{3}{c}{Portable, unchanged} & \multicolumn{3}{c}{Portable, tuned} & Cost- & Best & Searched \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Type & $n$ & 1 & 2 & 3 & 1 & 2 & 3 & benefit & of five & rule, cost \\
+\midrule
+$k$-out-of-$n$ & 7 & 37.8 & 24.6 & 24.1 & 17.1 & 11.6 & 11.0 & 11.8 & 3.2 & \textbf{26.69} \\
+$k$-out-of-$n$ & 7 & 7.6 & 6.9 & 12.2 & 2.4 & $-$0.8 & $-$0.8 & 0.3 & \textbf{$-$1.1} & 73.47 \\
+$k$-out-of-$n$ & 41 & 3.2 & 9.5 & 8.3 & 2.8 & 1.7 & 0.8 & 8.9 & \textbf{$-$3.6} & 228.69 \\
+$k$-out-of-$n$ & 86 & 12.3 & 8.6 & 31.5 & 4.5 & 6.1 & 3.2 & 4.5 & 4.5 & \textbf{148.33} \\
+Wind farm & 4 & 2.7 & $-$1.6 & 3.8 & 0.8 & $-$1.6 & \textbf{$-$1.9} & 2.2 & 1.5 & 134.61 \\
+Wind farm & 6 & 6.2 & 3.9 & 9.7 & 2.8 & 2.4 & 2.3 & 4.3 & 2.4 & \textbf{124.48} \\
+Wind farm & 52 & 3.9 & 6.9 & 11.3 & 1.4 & 1.1 & 3.4 & 4.3 & 1.3 & \textbf{2,216.48} \\
+Wind farm & 78 & 1.3 & 3.3 & 46.2 & 0.7 & 1.1 & 0.2 & 0.2 & 0.2 & \textbf{727.24} \\
+\midrule
+Mean &  & 9.4 & 7.8 & 18.4 & 4.1 & 2.7 & 2.3 & 4.6 & 1.1 & \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\noindent\begin{minipage}{\textwidth}
+\textit{\textbf{Note:} Columns 1 to 3 are the search seeds. The cost-benefit rule and the best of the five hand-written rules are tuned for the system.}
+\end{minipage}
+\end{table}

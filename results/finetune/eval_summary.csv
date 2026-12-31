@@ -1,0 +1,4 @@
+arm,complete,searches,settings,base_failed,failed,base_median_calls,median_calls,criterion_a,criterion_b,criterion
+variant_stored,False,54,18,14,11,189.5,inf,False,False,False
+variant_added,False,54,18,14,13,189.5,inf,False,False,False
+evoim12b,True,60,20,17,13,173.5,45.5,False,True,True

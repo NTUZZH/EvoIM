@@ -1,0 +1,75 @@
+{
+ "config": {
+  "name": "variant_stored",
+  "objective": "sft",
+  "engines": [
+   "gemma-4-12b"
+  ],
+  "pool": "strict",
+  "rank": 16,
+  "alpha": 16,
+  "learning_rate": 0.0001,
+  "epochs": 1,
+  "batch_size": 16,
+  "beta": 0.1,
+  "sft_weight": 0.5,
+  "sft_per_batch": 8,
+  "max_cost_pairs": 0,
+  "max_validity_pairs": 0,
+  "warmup_share": 0.03,
+  "clip": 1.0,
+  "seed": 1,
+  "load": "bf16",
+  "memory_gib": 34.0,
+  "save_every": 50,
+  "validate_every": 100
+ },
+ "data": {
+  "sft_val.jsonl": {
+   "rows": 307,
+   "bytes": 4139596,
+   "sha256": "4f5a9b182ff52db32f3dd68f640d3aa5bdfe19ed4d703dbe20b0a3059c1f8080"
+  },
+  "sft_train.jsonl": {
+   "rows": 7958,
+   "bytes": 107526393,
+   "sha256": "45f4efd9b439356be588662de370821888339df6fefd5f3efbd76811673baa7b"
+  },
+  "pairs_cost_val.jsonl": {
+   "rows": 187,
+   "bytes": 2772360,
+   "sha256": "6136a13cf33fdf110064a42392afcda636a93fdaf07b714aa4dae397768f4b37"
+  },
+  "pairs_cost_train.jsonl": {
+   "rows": 5741,
+   "bytes": 85819884,
+   "sha256": "ea8f80670dc47b31396176ced38e21e72ac78f212c48af90b5b532f1f7fb02ca"
+  },
+  "pairs_validity_val.jsonl": {
+   "rows": 46,
+   "bytes": 697317,
+   "sha256": "de3a3374f1a618b93b282fe5375db1abffb689c2bc4781f13e4e6ec244d03605"
+  },
+  "pairs_validity_train.jsonl": {
+   "rows": 1237,
+   "bytes": 18703554,
+   "sha256": "7c3d39fd21d03097b7ac58475d4e656a2665eda1a1b2a65b1edfe546c4e5dc90"
+  }
+ },
+ "examples": {
+  "sft": 2970,
+  "pairs": 0
+ },
+ "adapter_weights": 65568768,
+ "model": "gemma-4-12b-it",
+ "python": "3.11.15",
+ "versions": {
+  "torch": "2.11.0+cu128",
+  "transformers": "5.14.1",
+  "peft": "0.22.0",
+  "accelerate": "1.16.0",
+  "bitsandbytes": "0.51.0",
+  "tokenizers": "0.22.2",
+  "safetensors": "0.8.0"
+ }
+}

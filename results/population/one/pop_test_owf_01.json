@@ -1,0 +1,52 @@
+{
+ "system": "pop_test_owf_01",
+ "n": 4,
+ "best_fixed": 136.66037921766284,
+ "cost": {
+  "searched": 134.61332176078574,
+  "portable 1": 138.20026672086672,
+  "portable tuned 1": 135.72736286057145,
+  "portable 2": 132.48831861454968,
+  "portable tuned 2": 132.48831861454968,
+  "portable 3": 139.79480384109053,
+  "portable tuned 3": 132.0699889767254,
+  "R-cb tuned": 137.63931360111187
+ },
+ "se": {
+  "searched": 0.5459726421252051,
+  "portable 1": 0.4763010621356244,
+  "portable tuned 1": 0.530735351347109,
+  "portable 2": 0.551641476724273,
+  "portable tuned 2": 0.551641476724273,
+  "portable 3": 0.5972341826228673,
+  "portable tuned 3": 0.5463240768726875,
+  "R-cb tuned": 0.47656553537864105
+ },
+ "gap": {
+  "searched": 0.0,
+  "portable 1": 0.026646285175661574,
+  "portable tuned 1": 0.008275860703930908,
+  "portable 2": -0.015785979563094802,
+  "portable tuned 2": -0.015785979563094802,
+  "portable 3": 0.03849159958709369,
+  "portable tuned 3": -0.018893618780019154,
+  "R-cb tuned": 0.02247914099990383
+ },
+ "gap_se": {
+  "searched": 0.0,
+  "portable 1": 0.0044097475232481404,
+  "portable tuned 1": 0.004093752561188674,
+  "portable 2": 0.0039714226656656386,
+  "portable tuned 2": 0.0039714226656656386,
+  "portable 3": 0.0040767522602265065,
+  "portable tuned 3": 0.004171368329716657,
+  "R-cb tuned": 0.004435781941966113
+ },
+ "calls": 400,
+ "cpu_hours": 0.18054006907861103,
+ "complexity": 10,
+ "lines": 9,
+ "constants": 5,
+ "search_objective": 0.986534810554574,
+ "text": "PARAMS = {\n    # name: (value, low, high, scale)\n    \"tau_ins\": (0.0832, 0.001,  10.0,   \"log\"),\n    \"tau_rep\": (413.0,  0.01,   1000.0, \"log\"),\n    \"tau_det\": (0.147,  0.0001, 10.0,   \"log\"),\n    \"e_rep\":   (0,      0,      5,      \"int\"),\n    \"e_ins\":   (5,      0,      5,      \"int\"),\n}\n\ndef policy(assets, system, t, memory, c):\n    # Risk level based on importance and failure probability\n    risk_val = assets[\"cost_failure\"] * assets[\"importance\"] * assets[\"pf\"]\n    left = system[\"steps_left\"]\n\n    # Detection logic\n    detected = (assets[\"last_outcome\"] == 1)\n\n    # Net repair gain adjusted for shared risk\n    net_repair_gain = assets[\"repair_gain_all\"] - assets[\"shared_risk\"]\n\n    # Repair decision:\n    # Trigger repair if detected and risk is significant,\n    # OR if the net repair gain is very high (mitigates risk cost),\n    # OR if the importance-weighted risk is extremely high.\n    repair = (detected & (risk_val > c[\"tau_det\"] * assets[\"cost_repair\"]) & (left > c[\"e_rep\"])) | \\\n              (net_repair_gain > c[\"tau_rep\"]) & (left > c[\"e_rep\"]) | \\\n              (risk_val > c[\"tau_rep\"] * assets[\"cost_repair\"])\n\n    # Inspection decision:\n    # Inspect if risk is high and we have time, and we aren't repairing.\n    inspect = (risk_val > c[\"tau_ins\"] * assets[\"cost_inspect\"]) & \\\n               (left > c[\"e_ins\"]) & ~repair\n\n    # Action mapping: 0: NO_ACTION, 1: INSPECT, 2: REPAIR\n    action = np.where(repair, 2, np.where(inspect, 1, 0))\n\n    return action, risk_val\n"
+}

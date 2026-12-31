@@ -1,0 +1,144 @@
+setting,reference,kind,cost,se,to_expert,to_expert_se,median,lowest,highest,seeds,chosen,select_cost,complexity,inspections,repairs,budget_episodes,note
+owf_1,"expert heuristic, published constants",measured,58.434,0.109571,0,0,58.434,58.434,58.434,1,expert_published,58.4698,6,6,1.4154,,
+owf_1,no action,measured,115.701,2.84231e-16,57.2672,0.109571,115.701,115.701,115.701,1,no_action,115.701,0,0,0,,
+owf_1,"initial rule: expert heuristic, tuned",measured,58.434,0.109571,0,0,58.434,58.434,58.434,5,initial__expert_heuristic__0,58.4698,6,6,1.4154,,
+owf_1,"initial rule: threshold, tuned",measured,62.3235,0.152026,3.88946,0.145681,62.3235,62.3235,62.9213,5,initial__threshold__0,62.2682,5,9.9544,2.1515,,
+owf_1,value at call 0,measured,58.434,0.109571,0,0,58.434,58.434,58.434,5,initial__expert_heuristic__0,58.4698,6,6,1.4154,,lowest select cost of the initial rules per seed
+owf_1,"B4 constant search, best rule",measured,55.4657,0.113795,-2.96834,0.156661,55.4657,55.4657,55.4657,5,threshold_best__1,55.7421,14,6,1.3024,7.9461e+07,
+owf_1,"B4 constant search, reported rule",measured,55.4657,0.113795,-2.96834,0.156661,55.4657,55.4657,55.4657,5,threshold_reported__1,55.7421,14,6,1.3024,7.9461e+07,
+owf_1,"B3 genetic programming, best rule",measured,24.0743,0.088513,-34.3597,0.133669,24.4917,24.0743,24.6122,5,gp_best__1,24.1342,9,16.7344,1.2656,6.895e+07,
+owf_1,"B3 genetic programming, reported rule",measured,24.0811,0.088549,-34.3529,0.133691,24.6097,24.0811,24.6207,5,gp_reported__1,24.1462,7,16.732,1.268,6.895e+07,
+owf_1,B10 luque_straub,measured,56.9636,0.13394,-1.4704,0.171129,56.9636,56.9636,57.5995,5,form__luque_straub__0,57.3013,8,8.5714,1.8643,,
+owf_1,B10 bismut_straub,measured,53.9551,0.120669,-4.47891,0.120921,53.9551,53.9551,54.0014,5,form__bismut_straub__0,54.1948,10,7.5946,1.6262,,
+owf_1,B10 bismut_straub_repair,measured,53.8169,0.115436,-4.61711,0.118141,54.0141,53.8169,54.1597,5,form__bismut_straub_repair__2,53.9857,12,7.9793,1.5924,,
+owf_1,B10 bismut_straub_cost,measured,53.9844,0.124762,-4.44963,0.0856347,54.3069,53.9844,55.6515,5,form__bismut_straub_cost__1,54.0356,13,8.5111,1.6854,,
+owf_1,"B10, chosen form per seed",measured,53.8169,0.115436,-4.61711,0.118141,53.9551,53.8169,53.9844,5,form__bismut_straub_repair__2,53.9857,12,7.9793,1.5924,,
+owf_1,"level-0 rule, given constants",measured,24.3519,0.0915821,-34.0821,0.135228,24.3519,24.3519,24.3519,1,level0_published,24.3916,5,16.7365,1.2635,,
+owf_1,"level-0 rule, tuned",measured,24.3306,0.092607,-34.1034,0.135994,24.3306,24.3304,24.3306,5,level0__0,24.371,5,16.7721,1.2279,,
+owf_1,B9 dynamic program on a belief grid,measured,23.8929,0.085517,-34.5411,0.132776,23.8929,23.8929,23.8929,1,dynamic,24.1616,,16.6843,1.2706,,"simulated cost of a policy, upper bound of the optimum up to the sampling error"
+owf_1,B9 exact optimum,exact,23.917,0,,,,,,,,,,,,,"expected cost, exact up to rounding"
+owf_1,"published learned, best seed",published,23.2004,,,,,,,,,,,,,,"lowest value over the checkpoints of a run, other episodes"
+owf_1,"published learned, median seed of qmix",published,23.3714,,,,,,,,,,,,,,"lowest value over the checkpoints of a run, other episodes"
+owf_1,"released networks, chosen on the search stream",measured,24.0185,0.0856389,-34.4155,0.132309,24.1992,23.9121,115.701,60,network__qvmix_uc_10_owf_1_1__2023-03-17_14-48-20,23.9198,,16.676,1.2833,,
+owf_1,released network with the best published cost,measured,23.9563,0.0875277,-34.4777,0.133241,23.9563,23.9563,23.9563,1,network__qplex_uc_10_owf_1_2__2023-03-15_16-58-07,24.0092,,16.7752,1.2248,,published 23.2
+owf_1,"released networks, qmix",measured,23.9299,0.085973,-34.5041,0.133052,23.967,23.9299,23.9909,10,network__qmix_uc_10_owf_1_4__2023-03-15_10-48-27,23.9976,,16.6895,1.2781,,
+owf_1_per_level,"expert heuristic, published constants",measured,61.4636,0.117771,0,0,61.4636,61.4636,61.4636,1,expert_published,61.5044,6,6,1.4154,,
+owf_1_per_level,no action,measured,115.701,2.84231e-16,54.2377,0.117771,115.701,115.701,115.701,1,no_action,115.701,0,0,0,,
+owf_1_per_level,"initial rule: expert heuristic, tuned",measured,61.4636,0.117771,0,0,61.4636,61.4636,61.4636,5,initial__expert_heuristic__0,61.5044,6,6,1.4154,,
+owf_1_per_level,"initial rule: threshold, tuned",measured,59.8037,0.129168,-1.65989,0.158013,59.8037,59.8037,59.8037,5,initial__threshold__0,59.802,5,7.9642,1.7397,,
+owf_1_per_level,value at call 0,measured,59.8037,0.129168,-1.65989,0.158013,59.8037,59.8037,59.8037,5,initial__threshold__0,59.802,5,7.9642,1.7397,,lowest select cost of the initial rules per seed
+owf_1_per_level,"B4 constant search, best rule",measured,53.9935,0.11647,-7.47006,0.132219,53.9935,53.9935,53.9935,5,threshold_best__1,53.931,14,6.9727,1.4912,7.9461e+07,
+owf_1_per_level,"B4 constant search, reported rule",measured,53.9935,0.11647,-7.47006,0.132219,53.9935,53.9935,53.9935,5,threshold_reported__1,53.931,14,6.9727,1.4912,7.9461e+07,
+owf_1_per_level,"B3 genetic programming, best rule",measured,50.5996,0.0974092,-10.8639,0.150664,51.9521,50.5996,53.5947,5,gp_best__4,50.435,10,7.6666,1.7576,7.15228e+07,
+owf_1_per_level,"B3 genetic programming, reported rule",measured,50.5996,0.0974092,-10.8639,0.150664,52.1043,50.5996,53.5132,5,gp_reported__4,50.435,10,7.6666,1.7576,7.15228e+07,
+owf_1_per_level,B10 luque_straub,measured,61.4636,0.117771,0,0,61.4636,61.4636,61.4636,5,form__luque_straub__0,61.5044,8,6,1.4154,,
+owf_1_per_level,B10 bismut_straub,measured,58.2732,0.124844,-3.19043,0.161902,58.7667,58.2732,58.8468,5,form__bismut_straub__2,58.2758,10,7.1081,1.5503,,
+owf_1_per_level,B10 bismut_straub_repair,measured,58.2811,0.126298,-3.18246,0.145722,58.5985,58.2811,60.2637,5,form__bismut_straub_repair__2,58.5024,12,7.0649,1.5484,,
+owf_1_per_level,B10 bismut_straub_cost,measured,53.9792,0.128986,-7.48442,0.168793,53.9792,53.9721,55.4314,5,form__bismut_straub_cost__4,54.1076,13,9.5803,2.1214,,
+owf_1_per_level,"B10, chosen form per seed",measured,53.9792,0.128986,-7.48442,0.168793,53.9792,53.9721,55.4314,5,form__bismut_straub_cost__4,54.1076,13,9.5803,2.1214,,
+owf_1_per_level,"level-0 rule, given constants",measured,59.3844,0.0618731,-2.0792,0.130705,59.3844,59.3844,59.3844,1,level0_published,59.4426,5,16.7365,1.2635,,
+owf_1_per_level,"level-0 rule, tuned",measured,59.1557,0.0679791,-2.3079,0.133616,59.1557,59.154,59.1557,5,level0__0,59.2898,5,16.9427,1.0573,,
+owf_1_per_level,B9 dynamic program on a belief grid,measured,49.154,0.0947991,-12.3096,0.150459,49.154,49.154,49.154,1,dynamic,49.1819,,9.3404,1.5582,,"simulated cost of a policy, upper bound of the optimum up to the sampling error"
+owf_1_per_level,"released networks, chosen on the search stream",measured,59.1315,0.0599875,-2.33212,0.13004,59.6221,59.1315,115.701,60,network__qplex_uc_10_owf_1_5__2023-03-15_16-58-07,59.1977,,16.7642,1.2001,,trained under the official accounting
+struct_uc_10,"expert heuristic, published constants",measured,64.3888,0.158044,0,0,64.3888,64.3888,64.3888,1,expert_published,64.0057,6,30,4.0544,,
+struct_uc_10,no action,measured,404.547,0,340.158,0.158044,404.547,404.547,404.547,1,no_action,404.547,0,0,0,,
+struct_uc_10,"initial rule: expert heuristic, tuned",measured,64.3888,0.158044,0,0,64.3888,64.3888,64.3888,5,initial__expert_heuristic__0,64.0057,6,30,4.0544,,
+struct_uc_10,"initial rule: threshold, tuned",measured,53.2806,0.161783,-11.1082,0.148423,53.2806,53.2792,53.286,5,initial__threshold__1,53.2757,5,52.3816,2.0164,,
+struct_uc_10,value at call 0,measured,53.2806,0.161783,-11.1082,0.148423,53.2806,53.2792,53.286,5,initial__threshold__1,53.2757,5,52.3816,2.0164,,lowest select cost of the initial rules per seed
+struct_uc_10,"B4 constant search, best rule",measured,51.2444,0.152134,-13.1444,0.194597,51.1707,51.158,51.2444,5,threshold_best__2,51.1333,14,50.2266,1.8495,7.9461e+07,
+struct_uc_10,"B4 constant search, reported rule",measured,51.2444,0.152134,-13.1444,0.194597,51.1707,51.158,51.2444,5,threshold_reported__2,51.1333,14,50.2266,1.8495,7.9461e+07,
+struct_uc_10,"B3 genetic programming, best rule",measured,51.1353,0.151681,-13.2535,0.20383,51.6014,51.1353,52.5563,5,gp_best__2,51.1095,11,50.1185,1.8931,7.58926e+07,
+struct_uc_10,"B3 genetic programming, reported rule",measured,51.271,0.15202,-13.1179,0.198847,51.6465,51.2349,52.5848,5,gp_reported__3,51.2401,7,50.2518,1.9023,7.58926e+07,
+struct_uc_10,B10 luque_straub,measured,62.1337,0.15401,-2.25519,0.193539,62.4193,62.1337,62.488,5,form__luque_straub__3,61.944,8,30.9835,4.0043,,
+struct_uc_10,B10 bismut_straub,measured,62.1731,0.153589,-2.2157,0.190093,62.2605,62.1694,62.5073,5,form__bismut_straub__1,61.9547,10,30.234,3.9634,,
+struct_uc_10,B10 bismut_straub_repair,measured,54.108,0.162271,-10.2808,0.204144,54.1582,54.108,54.1963,5,form__bismut_straub_repair__4,54.1762,12,50.8394,2.0836,,
+struct_uc_10,"B10, chosen form per seed",measured,54.108,0.162271,-10.2808,0.204144,54.1582,54.108,54.1963,5,form__bismut_straub_repair__4,54.1762,12,50.8394,2.0836,,
+struct_uc_10,"published learned, best seed",published,50.9723,,,,,,,,,,,,,,"lowest value over the checkpoints of a run, other episodes"
+struct_uc_10,"published learned, median seed of qplex",published,52.1788,,,,,,,,,,,,,,"lowest value over the checkpoints of a run, other episodes"
+struct_uc_10,"released networks, chosen on the search stream",measured,51.7638,0.152585,-12.625,0.197642,57.7767,51.7638,404.547,60,network__qplex_uc_10_struct_uc_10_10__2023-03-10_20-55-27,51.6737,,42.2913,1.7797,,
+struct_uc_10,released network with the best published cost,measured,52.1951,0.156775,-12.1937,0.210558,52.1951,52.1951,52.1951,1,network__qmix_uc_10_struct_uc_10_7__2023-03-10_17-47-39,51.9053,,45.2237,1.8106,,published 50.97
+struct_uc_10,"released networks, qplex",measured,51.7638,0.152585,-12.625,0.197642,52.861,51.7638,57.7167,10,network__qplex_uc_10_struct_uc_10_10__2023-03-10_20-55-27,51.6737,,42.2913,1.7797,,
+struct_uc_50,"expert heuristic, published constants",measured,267.643,0.327957,0,0,267.643,267.643,267.643,1,expert_published,267.777,6,120,16.7654,,
+struct_uc_50,no action,measured,1991.12,0,1723.48,0.327957,1991.12,1991.12,1991.12,1,no_action,1991.12,0,0,0,,
+struct_uc_50,"initial rule: expert heuristic, tuned",measured,267.56,0.343365,-0.0830676,0.122012,267.56,267.56,267.56,5,initial__expert_heuristic__0,268.038,6,125,17.3178,,
+struct_uc_50,"initial rule: threshold, tuned",measured,213.256,0.331507,-54.3874,0.435671,213.256,213.252,213.259,5,initial__threshold__1,213.449,5,243.446,8.6549,,
+struct_uc_50,value at call 0,measured,213.256,0.331507,-54.3874,0.435671,213.256,213.252,213.259,5,initial__threshold__1,213.449,5,243.446,8.6549,,lowest select cost of the initial rules per seed
+struct_uc_50,"B4 constant search, best rule",measured,199.104,0.313261,-68.5395,0.415832,199.332,199.104,199.953,5,threshold_best__3,198.393,14,191.314,8.129,2.73403e+07,
+struct_uc_50,"B4 constant search, reported rule",measured,199.104,0.313261,-68.5395,0.415832,199.332,199.104,199.953,5,threshold_reported__3,198.393,14,191.314,8.129,2.73403e+07,
+struct_uc_50,"B3 genetic programming, best rule",measured,198.306,0.301919,-69.3376,0.430033,200.806,198.306,204.083,5,gp_best__3,199.306,11,198.537,8.3026,1.86879e+07,
+struct_uc_50,"B3 genetic programming, reported rule",measured,199.162,0.317823,-68.4812,0.438267,200.806,199.162,204.083,5,gp_reported__1,199.489,8,193.055,8.2395,1.86879e+07,
+struct_uc_50,B10 luque_straub,measured,248.585,0.334177,-19.0589,0.457572,249.472,248.585,250.251,5,form__luque_straub__0,248.193,8,139.562,18.6357,,
+struct_uc_50,B10 bismut_straub,measured,246.05,0.319338,-21.5938,0.446222,247.501,246.05,249.255,5,form__bismut_straub__3,245.386,10,132.869,17.9478,,
+struct_uc_50,B10 bismut_straub_repair,measured,212.34,0.313296,-55.303,0.423887,214.418,212.34,216.446,5,form__bismut_straub_repair__0,211.758,12,243.132,9.6781,,
+struct_uc_50,"B10, chosen form per seed",measured,212.34,0.313296,-55.303,0.423887,214.418,212.34,216.446,5,form__bismut_straub_repair__0,211.758,12,243.132,9.6781,,
+struct_uc_50,"published learned, best seed",published,212.785,,,,,,,,,,,,,,"lowest value over the checkpoints of a run, other episodes"
+struct_uc_50,"published learned, median seed of qmix",published,243.276,,,,,,,,,,,,,,"lowest value over the checkpoints of a run, other episodes"
+owf_5_cc,"expert heuristic, published constants",measured,266.561,0.320507,0,0,266.561,266.561,266.561,1,expert_published,268.141,6,40,8.8882,,
+owf_5_cc,no action,measured,578.506,1.13693e-15,311.945,0.320507,578.506,578.506,578.506,1,no_action,578.506,0,0,0,,
+owf_5_cc,"initial rule: expert heuristic, tuned",measured,266.561,0.320507,0,0,266.561,266.561,266.561,5,initial__expert_heuristic__0,268.141,6,40,8.8882,,
+owf_5_cc,"initial rule: threshold, tuned",measured,232.177,0.388789,-34.3837,0.412854,232.244,232.177,232.244,5,initial__threshold__2,233.472,5,133.227,7.7138,,
+owf_5_cc,value at call 0,measured,232.177,0.388789,-34.3837,0.412854,232.244,232.177,232.244,5,initial__threshold__2,233.472,5,133.227,7.7138,,lowest select cost of the initial rules per seed
+owf_5_cc,"B4 constant search, best rule",measured,230.054,0.385516,-36.5073,0.413297,230.08,230.054,230.308,5,threshold_best__1,231.202,14,134.85,6.9577,7.94608e+07,
+owf_5_cc,"B4 constant search, reported rule",measured,230.054,0.385516,-36.5073,0.413297,230.08,230.054,230.308,5,threshold_reported__1,231.202,14,134.85,6.9577,7.94608e+07,
+owf_5_cc,"B3 genetic programming, best rule",measured,134.417,0.20541,-132.144,0.36284,134.661,134.417,138.505,5,gp_best__2,133.923,8,83.9,6.1,7.10724e+07,
+owf_5_cc,"B3 genetic programming, reported rule",measured,134.661,0.206175,-131.9,0.362902,134.662,134.661,138.504,5,gp_reported__4,134.148,6,83.6683,6.3317,7.10724e+07,
+owf_5_cc,B10 luque_straub,measured,262.079,0.365096,-4.48259,0.458412,262.079,262.055,262.209,5,form__luque_straub__4,263.312,8,85.9294,14.7152,,
+owf_5_cc,B10 bismut_straub,measured,242.047,0.315077,-24.5145,0.422203,242.056,242.047,242.223,5,form__bismut_straub__2,242.076,10,42.3388,8.9829,,
+owf_5_cc,B10 bismut_straub_repair,measured,223.062,0.395735,-43.4995,0.414883,223.934,223.062,230.933,5,form__bismut_straub_repair__3,224.203,12,134.318,6.8844,,
+owf_5_cc,B10 bismut_straub_cost,measured,222.819,0.40496,-43.7426,0.419763,223.295,222.819,232.084,5,form__bismut_straub_cost__2,224.211,13,137.821,6.6514,,
+owf_5_cc,"B10, chosen form per seed",measured,223.062,0.395735,-43.4995,0.414883,223.295,222.819,223.934,5,form__bismut_straub_repair__3,224.203,12,134.318,6.8844,,
+owf_5_cc,"level-0 rule, given constants",measured,135.986,0.212248,-130.575,0.365512,135.986,135.986,135.986,1,level0_published,135.49,5,83.6696,6.3304,,
+owf_5_cc,"level-0 rule, tuned",measured,135.644,0.213119,-130.917,0.365896,135.644,135.644,135.644,5,level0__0,135.143,5,83.8213,6.1787,,
+owf_5_cc,B9 dynamic program on a belief grid,measured,122.072,0.188833,-144.489,0.335316,122.072,122.072,122.072,1,dynamic,122.455,,98.9235,3.4121,,"simulated cost of a policy, upper bound of the optimum up to the sampling error"
+owf_5_cc,B9 lower bound of the optimum,bound,88.9484,0,,,,,,,,,,,,,every turbine pays its share of the campaign cost only
+owf_5_cc,"published learned, best seed",published,129.309,,,,,,,,,,,,,,"lowest value over the checkpoints of a run, other episodes"
+owf_5_cc,"published learned, median seed of qvmix",published,137.415,,,,,,,,,,,,,,"lowest value over the checkpoints of a run, other episodes"
+struct_c_10,"expert heuristic, published constants",measured,69.6838,0.488461,0,0,69.6838,69.6838,69.6838,1,expert_published,69.6911,6,30,4.2001,,
+struct_c_10,no action,measured,398.295,0,328.611,0.488461,398.295,398.295,398.295,1,no_action,398.295,0,0,0,,
+struct_c_10,"initial rule: expert heuristic, tuned",measured,69.6838,0.488461,0,0,69.6838,69.6838,69.6838,5,initial__expert_heuristic__0,69.6911,6,30,4.2001,,
+struct_c_10,"initial rule: threshold, tuned",measured,45.9385,0.388666,-23.7453,0.338546,45.9615,45.9385,45.9803,5,initial__threshold__2,44.4356,5,44.1326,1.9453,,
+struct_c_10,value at call 0,measured,45.9385,0.388666,-23.7453,0.338546,45.9615,45.9385,45.9803,5,initial__threshold__2,44.4356,5,44.1326,1.9453,,lowest select cost of the initial rules per seed
+struct_c_10,"B4 constant search, seed 1 unfinished, best after 411 starts",measured,44.0633,0.378169,-25.6205,0.363072,44.0633,44.0633,44.0633,1,threshold_partial__1__411,42.6438,14,42.5028,1.8028,266456450,run not finished
+struct_c_10,"B3 genetic programming, best rule",measured,43.6811,0.363992,-26.0027,0.332421,43.6811,43.6811,43.6811,1,gp_best__1,42.3679,9,38.6382,1.9586,2.38683e+08,
+struct_c_10,"B3 genetic programming, reported rule",measured,43.5867,0.363886,-26.0971,0.330835,43.5867,43.5867,43.5867,1,gp_reported__1,42.6334,7,40.2087,1.9213,2.38683e+08,
+struct_c_10,B10 luque_straub,measured,57.8373,0.484712,-11.8465,0.43769,57.8373,57.7744,58.9189,5,form__luque_straub__1,57.3014,8,25.3842,3.9155,,
+struct_c_10,B10 bismut_straub,measured,58.6667,0.501083,-11.0171,0.475575,58.8523,58.3256,59.4994,5,form__bismut_straub__2,57.4682,10,26.946,4.0939,,
+struct_c_10,B10 bismut_straub_repair,measured,47.4905,0.433834,-22.1933,0.411991,49.1235,47.4905,49.3073,5,form__bismut_straub_repair__2,46.2063,12,45.1565,2.1081,,
+struct_c_10,"B10, chosen form per seed",measured,47.4905,0.433834,-22.1933,0.411991,49.1235,47.4905,49.3073,5,form__bismut_straub_repair__2,46.2063,12,45.1565,2.1081,,
+struct_c_10,"published learned, best seed",published,45.2142,,,,,,,,,,,,,,"lowest value over the checkpoints of a run, other episodes"
+struct_c_10,"published learned, median seed of qplex",published,48.0297,,,,,,,,,,,,,,"lowest value over the checkpoints of a run, other episodes"
+owf_5,"expert heuristic, published constants",measured,292.588,0.249456,0,0,292.588,292.588,292.588,1,expert_published,292.181,6,30,7.1277,,
+owf_5,no action,measured,578.506,1.13693e-15,285.918,0.249456,578.506,578.506,578.506,1,no_action,578.506,0,0,0,,
+owf_5,"initial rule: expert heuristic, tuned",measured,292.588,0.249456,0,0,292.588,292.588,292.588,5,initial__expert_heuristic__0,292.181,6,30,7.1277,,
+owf_5,"initial rule: threshold, tuned",measured,306.164,0.376641,13.5764,0.391504,306.162,306.162,306.164,5,initial__threshold__1,305.48,5,80.1899,9.5569,,
+owf_5,value at call 0,measured,292.588,0.249456,0,0,292.588,292.588,292.588,5,initial__expert_heuristic__0,292.181,6,30,7.1277,,lowest select cost of the initial rules per seed
+owf_5,B10 luque_straub,measured,290.118,0.253406,-2.47027,0.101649,292.588,290.118,292.588,5,form__luque_straub__0,290.235,8,33.7984,7.8039,,
+owf_5,B10 bismut_straub,measured,274.024,0.293861,-18.5635,0.299136,274.064,274.024,278.874,5,form__bismut_straub__3,273.09,10,42.0074,8.9347,,
+owf_5,B10 bismut_straub_repair,measured,274.023,0.293773,-18.5647,0.299232,274.804,274.023,279,5,form__bismut_straub_repair__1,273.034,12,42.0922,8.9445,,
+owf_5,B10 bismut_straub_cost,measured,279.23,0.317762,-13.3577,0.274102,280.088,279.224,292.588,5,form__bismut_straub_cost__0,278.811,13,46.2169,9.7251,,
+owf_5,"B10, chosen form per seed",measured,274.023,0.293773,-18.5647,0.299232,274.059,274.023,274.804,5,form__bismut_straub_repair__1,273.034,12,42.0922,8.9445,,
+owf_5,"level-0 rule, given constants",measured,121.82,0.199785,-170.768,0.301734,121.82,121.82,121.82,1,level0_published,122.602,5,83.6812,6.3188,,
+owf_5,"level-0 rule, tuned",measured,121.577,0.200544,-171.011,0.302471,121.577,121.577,121.591,5,level0__0,122.345,5,83.8252,6.1748,,
+owf_5,B9 dynamic program on a belief grid,measured,119.564,0.188168,-173.024,0.296656,119.564,119.564,119.564,1,dynamic,119.057,,83.4157,6.3545,,"simulated cost of a policy, upper bound of the optimum up to the sampling error"
+owf_5,B9 exact optimum,exact,119.585,0,,,,,,,,,,,,,"expected cost, exact up to rounding"
+owf_5,"published learned, best seed",published,118.443,,,,,,,,,,,,,,"lowest value over the checkpoints of a run, other episodes"
+owf_5,"published learned, median seed of qplex",published,118.855,,,,,,,,,,,,,,"lowest value over the checkpoints of a run, other episodes"
+owf_5,"released networks, chosen on the search stream",measured,119.761,0.191178,-172.827,0.297463,123.341,119.761,578.506,60,network__qplex_uc_10_owf_5_7__2023-03-15_20-05-11,119.532,,83.9065,6.0561,,
+owf_5,released network with the best published cost,measured,120.276,0.190703,-172.312,0.297511,120.276,120.276,120.276,1,network__qmix_uc_10_owf_5_10__2023-03-15_13-30-27,120.032,,83.4896,6.3838,,published 118.4
+owf_5,"released networks, qplex",measured,119.761,0.191178,-172.827,0.297463,120.126,119.761,308.462,10,network__qplex_uc_10_owf_5_7__2023-03-15_20-05-11,119.532,,83.9065,6.0561,,
+owf_5_per_level,"expert heuristic, published constants",measured,308.081,0.265549,0,0,308.081,308.081,308.081,1,expert_published,307.7,6,30,7.1277,,
+owf_5_per_level,no action,measured,578.506,1.13693e-15,270.425,0.265549,578.506,578.506,578.506,1,no_action,578.506,0,0,0,,
+owf_5_per_level,"initial rule: expert heuristic, tuned",measured,296.61,0.252483,-11.4709,0.367406,296.61,296.61,296.61,5,initial__expert_heuristic__0,297.1,6,32,7.5508,,
+owf_5_per_level,"initial rule: threshold, tuned",measured,293.573,0.2943,-14.5084,0.392535,295.142,293.573,295.142,5,initial__threshold__3,292.863,5,40.9134,8.6166,,
+owf_5_per_level,value at call 0,measured,293.573,0.2943,-14.5084,0.392535,295.142,293.573,295.142,5,initial__threshold__3,292.863,5,40.9134,8.6166,,lowest select cost of the initial rules per seed
+owf_5_per_level,"B3 genetic programming, best rule",measured,251.246,0.222989,-56.8351,0.340392,256.439,251.246,261.788,5,gp_best__5,250.623,10,38.1754,7.9808,7.13954e+07,
+owf_5_per_level,"B3 genetic programming, reported rule",measured,251.646,0.219286,-56.4347,0.336741,256.775,251.646,261.788,5,gp_reported__5,251.427,8,39.5697,8.4701,7.13954e+07,
+owf_5_per_level,B10 luque_straub,measured,297.817,0.279855,-10.2646,0.386819,297.817,297.817,302.367,5,form__luque_straub__0,298.524,8,36,8.2551,,
+owf_5_per_level,B10 bismut_straub,measured,296.698,0.252968,-11.3836,0.36758,297.863,296.698,303.421,5,form__bismut_straub__2,297.243,10,32,7.5525,,
+owf_5_per_level,B10 bismut_straub_repair,measured,296.718,0.253052,-11.3634,0.367605,297.089,296.698,303.419,5,form__bismut_straub_repair__0,297.231,12,32,7.5535,,
+owf_5_per_level,B10 bismut_straub_cost,measured,272.79,0.260811,-35.2912,0.35022,272.834,272.79,272.918,5,form__bismut_straub_cost__2,272.817,13,44.3875,9.6126,,
+owf_5_per_level,"B10, chosen form per seed",measured,272.79,0.260811,-35.2912,0.35022,272.834,272.79,272.918,5,form__bismut_straub_cost__2,272.817,13,44.3875,9.6126,,
+owf_5_per_level,"level-0 rule, given constants",measured,296.904,0.135904,-11.1771,0.292396,296.904,296.904,296.904,1,level0_published,297.444,5,83.6812,6.3188,,
+owf_5_per_level,"level-0 rule, tuned",measured,295.897,0.149602,-12.1842,0.299629,295.897,295.897,295.897,5,level0__0,296.23,5,84.6443,5.3557,,
+owf_5_per_level,B9 dynamic program on a belief grid,measured,245.776,0.211533,-62.3048,0.336699,245.776,245.776,245.776,1,dynamic,245.068,,46.1457,7.7869,,"simulated cost of a policy, upper bound of the optimum up to the sampling error"
+owf_5_per_level,"released networks, chosen on the search stream",measured,295.679,0.133272,-12.4021,0.291437,301.458,295.679,726.652,60,network__qplex_uc_10_owf_5_7__2023-03-15_20-05-11,295.478,,83.9065,6.0561,,trained under the official accounting

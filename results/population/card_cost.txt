@@ -1,0 +1,54 @@
+Task: one rule, with one set of constants, for a population of systems. A rule is called for one system at a time: all
+E rows of a call belong to episodes of the same system. Systems differ in family, size, prices, deterioration speed and
+inspection quality. The rule reads the size and the prices from its inputs and must work for every n.
+The constants are tuned once on 12 training systems. The rule is then used without tuning on other systems of the
+population.
+
+Families:
+- k-out-of-n system: n = 3 to 100 components of one type, one unit. The system works while at most "tolerated" of its
+  components have failed. tolerated is 1 to 6. 30 steps.
+- Wind farm: n = 4 to 100 components, two per turbine, ordered turbine by turbine: level 0, level 1. One turbine is one
+  unit. A turbine fails when level 0, level 1 or a third level, which cannot be acted on, fails. 20 steps.
+Costs of step t are multiplied by 0.95^t.
+
+Deterioration: fatigue damage of a component grows over time and is hidden. pf is the current probability that a
+component has failed, given all actions and inspection outcomes so far. The speed of the damage growth depends on the
+number of steps since the last repair. It differs between systems by a factor of up to 2.7. In a system of average speed
+in which no action is ever taken, pf after 5, 10 and 20 steps is 0.00035, 0.004 and 0.027 (k-out-of-n), 0.0032, 0.034 and
+0.16 (wind farm, level 0), 0.00068, 0.0093 and 0.058 (wind farm, level 1).
+Course of a step: the requested actions are executed, the damage of the components without a repair grows by one step,
+then the outcomes of the inspections arrive and update pf. The rule sees them at the next step.
+Actions per component and step: no action, inspect, repair.
+
+Prices, constant over time and given as inputs:
+- Inspection, cost_inspect: k-out-of-n 0.06 to 3.2, wind farm 0.06 to 3.2 at level 0 and 0.32 to 12.6 at level 1. The
+  outcome is detection or no detection. The probability of a detection grows with the damage; p_detect is its current value.
+- Repair, cost_repair: k-out-of-n 20, wind farm 10 at level 0 and 30 at level 1. The component returns to the damage
+  distribution of a new component.
+- Campaign, campaign_price: 0 in half of the systems, 1.6 to 15.8 in the others. It is paid once per step for the whole
+  system, in every step with at least one inspection or repair (wind farm: at least one inspection or one repair at level 1).
+- Failure, cost_failure = F: k-out-of-n 3,200 to 31,600, wind farm 320 to 3,160 per turbine.
+
+Risk cost of a step, summed over the units: F times the increase of the failure probability of the unit in the step. When
+the new value is lower than the value at the start of the step, it is F times the new value. The outcomes of the
+inspections of the step are not yet used in this calculation. The change of the failure probability by an inspection
+outcome is not charged in any step.
+
+Quantities in money, given as inputs for every component i. I(h) is the derivative of the failure probability of the unit
+with respect to pf of component i, h steps ahead when no component of the system receives an action; p(h) is pf of
+component i h steps ahead without action; r(h) is pf h steps after a repair has taken effect. A repair takes one step. h
+is never larger than the steps left. The values are not discounted.
+- risk_next = F I(0) [p(1) - p(0)].
+- risk_wait(h) = F [I(h) p(h) - I(0) p(0)].
+- repair_gain(h) = F [I(h) (p(h) - r(h-1)) - I(0) (p(0) - r(0))]: change of the risk over h steps through a repair now, by
+  the increases alone.
+- shared_risk = F P', where P' is the present failure probability of the unit with pf of component i replaced by r(0). This
+  is what the risk cost charges, once per unit, in a step in which a repair of component i makes the failure probability of
+  the unit fall. When it does not fall in spite of the repair, shared_risk = -F I(0) (p(0) - r(0)). For one repair and
+  without discounting, the risk cost avoided by the repair is repair_gain(h) - shared_risk.
+- inspection_value(h) = sum over the outcomes o of P(o) max(0, g(o) - C) - max(0, sum over o of P(o) g(o) - C), with
+  the repair price C and g(o) = F [I(h) (p(h|o) - r(h-2)) - I(1) (p(1|o) - r(0))], the gain of a repair in the next step after
+  outcome o. It does not contain the inspection price.
+Objective: lowest mean normalized cost. The expected total discounted cost of a system is divided by a fixed reference
+cost of this system, the lowest cost of five fixed rules whose constants were tuned for this system alone. The mean over the
+systems is the cost of the rule.

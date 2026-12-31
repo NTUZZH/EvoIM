@@ -1,0 +1,52 @@
+{
+ "system": "pop_test_owf_18",
+ "n": 78,
+ "best_fixed": 728.463991139932,
+ "cost": {
+  "searched": 727.236966421234,
+  "portable 1": 736.7842591338996,
+  "portable tuned 1": 732.2725810362873,
+  "portable 2": 751.4627333814227,
+  "portable tuned 2": 735.5155205126108,
+  "portable 3": 1063.0306028683774,
+  "portable tuned 3": 728.463991139932,
+  "R-cb tuned": 728.463991139932
+ },
+ "se": {
+  "searched": 0.612892771565729,
+  "portable 1": 0.6676953891323985,
+  "portable tuned 1": 0.6468060479485525,
+  "portable 2": 0.3748554722653919,
+  "portable tuned 2": 0.6568381936668398,
+  "portable 3": 0.0,
+  "portable tuned 3": 0.6591348738587689,
+  "R-cb tuned": 0.6591348738587689
+ },
+ "gap": {
+  "searched": 0.0,
+  "portable 1": 0.013128173007552398,
+  "portable tuned 1": 0.006924310572156141,
+  "portable 2": 0.033312067563623406,
+  "portable tuned 2": 0.011383571619187524,
+  "portable 3": 0.4617389543598135,
+  "portable tuned 3": 0.0016872419518718553,
+  "R-cb tuned": 0.0016872419518718553
+ },
+ "gap_se": {
+  "searched": 0.0,
+  "portable 1": 0.0010766308559429427,
+  "portable tuned 1": 0.0012021593735253942,
+  "portable 2": 0.0009979532197962123,
+  "portable tuned 2": 0.0012108845562893741,
+  "portable 3": 0.0008427690008413653,
+  "portable tuned 3": 0.0012009577407337219,
+  "R-cb tuned": 0.0012009577407337219
+ },
+ "calls": 400,
+ "cpu_hours": 0.6666650021158326,
+ "complexity": 10,
+ "lines": 15,
+ "constants": 6,
+ "search_objective": 0.9993957955782667,
+ "text": "PARAMS = {\n    # name: (value, low, high, scale)\n    \"repair_gain_threshold\":  (40.7,    0.0, 100.0, \"linear\"),\n    \"inspect_gain_threshold\": (58.1,    0.0, 100.0, \"linear\"),\n    \"risk_wait_weight\":       (4.43,    0.0, 5.0,   \"linear\"),\n    \"level_0_repair_bias\":    (9.94,    0.0, 10.0,  \"linear\"),\n    \"level_1_repair_bias\":    (4.37,    0.0, 10.0,  \"linear\"),\n    \"min_pf_for_inspect\":     (0.00125, 0.0, 0.1,   \"linear\"),\n}\n\ndef policy(assets, system, t, memory, c):\n    # Repair logic: Focus on components where repair_gain_all covers cost and exceeds a threshold.\n    # We add a bias based on the level to encourage repairs on critical level 0 components.\n    repair_gain = assets[\"repair_gain_all\"]\n    repair_cost = assets[\"cost_repair\"]\n\n    # Level-specific bias: level 0 is often more critical but cheaper to fix.\n    bias = np.where(assets[\"level\"] == 0, c[\"level_0_repair_bias\"], c[\"level_1_repair_bias\"])\n\n    repair_mask = (repair_gain > repair_cost) & (repair_gain > c[\"repair_gain_threshold\"]) & (repair_gain > bias)\n\n    # Inspection logic:\n    # Inspect if repair is not happening, and inspection_value is high relative to cost.\n    # Also consider risk_wait_all to catch components that are deteriorating fast.\n    inspect_gain = assets[\"inspection_value_all\"]\n    inspect_cost = assets[\"cost_inspect\"]\n\n    # Use risk_wait_all as a secondary trigger for inspection if the gain is borderline\n    risk_trigger = assets[\"risk_wait_all\"] > (c[\"risk_wait_weight\"] * inspect_cost)\n\n    inspect_mask = (~repair_mask) & (\n        ((inspect_gain > inspect_cost) & (inspect_gain > c[\"inspect_gain_threshold\"])) |\n        (risk_trigger & (assets[\"pf\"] > c[\"min_pf_for_inspect\"]))\n    )\n\n    action = np.zeros_like(assets[\"pf\"])\n    action[repair_mask] = 2\n    action[inspect_mask] = 1\n\n    # Priority is pf, but we can weight it by importance to ensure critical components are handled first\n    priority = assets[\"pf\"] * assets[\"importance\"]\n\n    return action, priority\n"
+}

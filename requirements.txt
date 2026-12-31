@@ -1,0 +1,23 @@
+# Python 3.11
+# simulators, rules, tuning, search
+numpy==2.4.6
+numba==0.68.0
+scipy==1.17.1
+cma==4.6.0
+PyYAML==6.0.3
+# clients of the language models
+openai==3.76.1
+anthropic==2.25.0
+# figures and tables
+pandas==3.0.3
+matplotlib==3.11.0
+# tests
+pytest==9.1.1
+# benchmark code of IMP-MARL and IMP-act: official environments and final evaluation
+gymnasium==1.3.0
+jax==0.4.30
+jaxlib==0.4.30
+flax==0.8.5
+chex==0.1.88
+gymnax==0.0.6
+gym==0.26.2

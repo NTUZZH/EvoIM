@@ -1,0 +1,33 @@
+# Options of the search (evoim/loop.py, SearchConfig). A profile is chosen with --profile; without it the size
+# class of the setting decides. Entries of a profile replace the common ones. Everything under "evaluation"
+# replaces entries of the evaluation budget (evoim/evaluator.py, Budget); entries that are not given follow the
+# size class and the episodes of the setting in evoim/settings.py.
+common:
+  requests_in_flight: 8
+  workers: 3
+  repair: true
+  tasks: {new: 0.35, edit: 0.50, simplify: 0.15}
+  archive: {capacity: 60, islands: 4, exploit: 0.7, second_parent: 0.5, migration_interval: 40}
+  max_prompt_chars: 18000
+  # Feedback without statistics of learned policies. The profiles *_learned add the group "learned".
+  feedback_groups: [breakdown, actions, constraints, heuristic, tail]
+
+profiles:
+  # Tuner evaluations are given per start: 2 x 450 = 900 per structure in small, 1 x 300 in large.
+  small:
+    calls: 400
+    evaluation: &small {starts: 2, evaluations: 450}
+  large:                       # seeded with the best rules of the small settings: --initial FILE ...
+    calls: 150
+    evaluation: &large {starts: 1, evaluations: 300}
+  small_learned:
+    calls: 400
+    evaluation: *small
+    feedback_groups: &all [breakdown, actions, constraints, heuristic, learned, tail]
+  large_learned:
+    calls: 150
+    evaluation: *large
+    feedback_groups: *all
+  ablation:
+    calls: 200
+    evaluation: {starts: 1, evaluations: 100, tune_episodes: 200}

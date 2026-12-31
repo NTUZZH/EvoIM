@@ -1,0 +1,4 @@
+arm,complete,searches,settings,median_change_percent,wilcoxon_p,settings_lower,settings_higher,cost_criterion,trivial_settings,searches_without_trivial,base_median_calls_without_trivial,median_calls_without_trivial,criterion_b_without_trivial,cost_or_criterion_b
+variant_stored,False,54,18,-0.3653745480868442,0.19610818609418723,11,5,False,Cologne-v1 Cologne-v1-critical-budget Cologne-v1-unconstrained,45,206,inf,False,False
+variant_added,False,54,18,0.13650177911147532,0.28682732924443755,8,9,False,Cologne-v1 Cologne-v1-critical-budget Cologne-v1-unconstrained,45,206,inf,False,False
+evoim12b,True,60,20,-3.754628938127502,0.0003948211669921875,18,2,True,Cologne-v1 Cologne-v1-critical-budget Cologne-v1-unconstrained CologneBonnDusseldorf-v1-unconstrained,48,206.0,62.5,True,True

@@ -1,0 +1,4 @@
+Commits of the benchmark code (24 December 2026)
+imp-act a8e891a4f8dcbc667b74ea053017e04875703932 https://github.com/AI-for-Infrastructure-Management/imp-act.git
+imp-act-JaxMARL 0c715de9ccb472baa729a2f8062fe1b6ebaa1c74 https://github.com/AI-for-Infrastructure-Management/imp-act-JaxMARL.git
+imp_marl f6ee772ea4ec97be174360aa64faab18cb1e1dad https://github.com/moratodpg/imp_marl.git

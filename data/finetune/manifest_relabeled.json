@@ -1,0 +1,405 @@
+{
+ "seed": 20261230,
+ "engines": [
+  "gemma-4-12b"
+ ],
+ "prompt_version": "6815d1f859b774da",
+ "source_hash": "718646e54873cc77",
+ "validation_runs": [
+  "ToyExample-v2-unconstrained__small__full__gemma-4-12b__s3",
+  "owf_2__small__full__gemma-4-12b__s2",
+  "struct_c_10__small__full__gemma-4-12b__s5",
+  "struct_uc_3__small__full__gemma-4-12b__s1"
+ ],
+ "limits": {
+  "weak": 0.1,
+  "strong": 0.05,
+  "large": 0.05,
+  "per_setting": 100,
+  "per_target": 4,
+  "per_prompt": 4,
+  "same_task_per_setting": 60,
+  "same_task_all": 600,
+  "total": 2500,
+  "relabeled_in_full_settings": 100
+ },
+ "runs": 79,
+ "files": {
+  "sft_relabeled_train.jsonl": {
+   "rows": 2435,
+   "bytes": 31320040,
+   "sha256": "fbc4d304efe27b0d9a0433a0053785ca9b8b4b3bb9e4f354e027f1a492e24055"
+  },
+  "sft_relabeled_val.jsonl": {
+   "rows": 109,
+   "bytes": 1403711,
+   "sha256": "573c0b6c360324ba1eee7999210bf808a8951629c4ab8146f8ae88d31ee12938"
+  }
+ },
+ "settings": {
+  "struct_uc_3": {
+   "best_cost": 10.028668945824277,
+   "weak_prompts": 63,
+   "distinct": 48,
+   "distinct_early": 28,
+   "strong_answers": 79,
+   "usable_as_target": 28,
+   "relabeled": 76,
+   "large_gain": 1,
+   "task_qualify": 7,
+   "same_task": 4,
+   "validation": 28
+  },
+  "struct_uc_3_cc": {
+   "best_cost": 14.693429401231322,
+   "weak_prompts": 93,
+   "distinct": 63,
+   "distinct_early": 33,
+   "strong_answers": 334,
+   "usable_as_target": 82,
+   "relabeled": 100,
+   "large_gain": 0,
+   "task_qualify": 23,
+   "same_task": 9,
+   "validation": 0
+  },
+  "struct_uc_5": {
+   "best_cost": 20.46352257796835,
+   "weak_prompts": 44,
+   "distinct": 25,
+   "distinct_early": 15,
+   "strong_answers": 498,
+   "usable_as_target": 150,
+   "relabeled": 76,
+   "large_gain": 0,
+   "task_qualify": 1,
+   "same_task": 1,
+   "validation": 0
+  },
+  "struct_uc_5_cc": {
+   "best_cost": 26.886321443991022,
+   "weak_prompts": 37,
+   "distinct": 21,
+   "distinct_early": 17,
+   "strong_answers": 225,
+   "usable_as_target": 63,
+   "relabeled": 94,
+   "large_gain": 1,
+   "task_qualify": 4,
+   "same_task": 3,
+   "validation": 0
+  },
+  "struct_uc_10": {
+   "best_cost": 50.966756387261455,
+   "weak_prompts": 85,
+   "distinct": 50,
+   "distinct_early": 32,
+   "strong_answers": 805,
+   "usable_as_target": 268,
+   "relabeled": 100,
+   "large_gain": 0,
+   "task_qualify": 22,
+   "same_task": 12,
+   "validation": 0
+  },
+  "struct_uc_10_cc": {
+   "best_cost": 51.987353582654045,
+   "weak_prompts": 236,
+   "distinct": 190,
+   "distinct_early": 76,
+   "strong_answers": 79,
+   "usable_as_target": 23,
+   "relabeled": 82,
+   "large_gain": 17,
+   "task_qualify": 26,
+   "same_task": 15,
+   "validation": 0
+  },
+  "struct_c_3": {
+   "best_cost": 9.801869090239895,
+   "weak_prompts": 133,
+   "distinct": 98,
+   "distinct_early": 61,
+   "strong_answers": 179,
+   "usable_as_target": 50,
+   "relabeled": 100,
+   "large_gain": 5,
+   "task_qualify": 19,
+   "same_task": 5,
+   "validation": 0
+  },
+  "struct_c_3_cc": {
+   "best_cost": 13.097668809299321,
+   "weak_prompts": 118,
+   "distinct": 94,
+   "distinct_early": 60,
+   "strong_answers": 329,
+   "usable_as_target": 107,
+   "relabeled": 100,
+   "large_gain": 6,
+   "task_qualify": 25,
+   "same_task": 6,
+   "validation": 0
+  },
+  "struct_c_5": {
+   "best_cost": 18.82149370617805,
+   "weak_prompts": 70,
+   "distinct": 42,
+   "distinct_early": 18,
+   "strong_answers": 283,
+   "usable_as_target": 89,
+   "relabeled": 98,
+   "large_gain": 0,
+   "task_qualify": 6,
+   "same_task": 5,
+   "validation": 0
+  },
+  "struct_c_5_cc": {
+   "best_cost": 22.63099512673726,
+   "weak_prompts": 162,
+   "distinct": 120,
+   "distinct_early": 71,
+   "strong_answers": 138,
+   "usable_as_target": 50,
+   "relabeled": 100,
+   "large_gain": 20,
+   "task_qualify": 6,
+   "same_task": 3,
+   "validation": 0
+  },
+  "struct_c_10": {
+   "best_cost": 42.370795131916026,
+   "weak_prompts": 36,
+   "distinct": 31,
+   "distinct_early": 14,
+   "strong_answers": 502,
+   "usable_as_target": 158,
+   "relabeled": 100,
+   "large_gain": 0,
+   "task_qualify": 10,
+   "same_task": 8,
+   "validation": 26
+  },
+  "struct_c_10_cc": {
+   "best_cost": 42.334084128403234,
+   "weak_prompts": 134,
+   "distinct": 99,
+   "distinct_early": 66,
+   "strong_answers": 145,
+   "usable_as_target": 52,
+   "relabeled": 100,
+   "large_gain": 20,
+   "task_qualify": 35,
+   "same_task": 10,
+   "validation": 0
+  },
+  "owf_1": {
+   "best_cost": 24.368685306384293,
+   "weak_prompts": 585,
+   "distinct": 448,
+   "distinct_early": 141,
+   "strong_answers": 109,
+   "usable_as_target": 46,
+   "relabeled": 100,
+   "large_gain": 46,
+   "task_qualify": 61,
+   "same_task": 24,
+   "validation": 0
+  },
+  "owf_1_cc": {
+   "best_cost": 58.66382154944985,
+   "weak_prompts": 96,
+   "distinct": 77,
+   "distinct_early": 24,
+   "strong_answers": 212,
+   "usable_as_target": 89,
+   "relabeled": 100,
+   "large_gain": 0,
+   "task_qualify": 62,
+   "same_task": 18,
+   "validation": 0
+  },
+  "owf_1_per_level": {
+   "best_cost": 49.9796355875336,
+   "weak_prompts": 196,
+   "distinct": 148,
+   "distinct_early": 95,
+   "strong_answers": 647,
+   "usable_as_target": 245,
+   "relabeled": 100,
+   "large_gain": 48,
+   "task_qualify": 40,
+   "same_task": 13,
+   "validation": 0
+  },
+  "owf_2": {
+   "best_cost": 50.18886982287139,
+   "weak_prompts": 227,
+   "distinct": 183,
+   "distinct_early": 39,
+   "strong_answers": 3,
+   "usable_as_target": 3,
+   "relabeled": 12,
+   "large_gain": 37,
+   "task_qualify": 25,
+   "same_task": 15,
+   "validation": 49
+  },
+  "owf_2_cc": {
+   "best_cost": 86.25424247096886,
+   "weak_prompts": 317,
+   "distinct": 246,
+   "distinct_early": 77,
+   "strong_answers": 26,
+   "usable_as_target": 12,
+   "relabeled": 48,
+   "large_gain": 10,
+   "task_qualify": 45,
+   "same_task": 25,
+   "validation": 0
+  },
+  "owf_2_per_level": {
+   "best_cost": 99.73697577421548,
+   "weak_prompts": 133,
+   "distinct": 96,
+   "distinct_early": 60,
+   "strong_answers": 342,
+   "usable_as_target": 111,
+   "relabeled": 100,
+   "large_gain": 12,
+   "task_qualify": 16,
+   "same_task": 8,
+   "validation": 0
+  },
+  "owf_5": {
+   "best_cost": 125.65990290381596,
+   "weak_prompts": 358,
+   "distinct": 270,
+   "distinct_early": 87,
+   "strong_answers": 4,
+   "usable_as_target": 3,
+   "relabeled": 8,
+   "large_gain": 40,
+   "task_qualify": 57,
+   "same_task": 24,
+   "validation": 0
+  },
+  "owf_5_cc": {
+   "best_cost": 135.06704032066017,
+   "weak_prompts": 582,
+   "distinct": 436,
+   "distinct_early": 139,
+   "strong_answers": 77,
+   "usable_as_target": 31,
+   "relabeled": 96,
+   "large_gain": 29,
+   "task_qualify": 51,
+   "same_task": 19,
+   "validation": 0
+  },
+  "owf_5_per_level": {
+   "best_cost": 248.15310742643592,
+   "weak_prompts": 92,
+   "distinct": 71,
+   "distinct_early": 53,
+   "strong_answers": 449,
+   "usable_as_target": 154,
+   "relabeled": 100,
+   "large_gain": 19,
+   "task_qualify": 3,
+   "same_task": 3,
+   "validation": 0
+  },
+  "ToyExample-v2": {
+   "best_cost": 437277669.99555105,
+   "weak_prompts": 55,
+   "distinct": 49,
+   "distinct_early": 25,
+   "strong_answers": 126,
+   "usable_as_target": 37,
+   "relabeled": 100,
+   "large_gain": 0,
+   "task_qualify": 0,
+   "same_task": 0,
+   "validation": 0
+  },
+  "ToyExample-v2-unconstrained": {
+   "best_cost": 132678214.52236815,
+   "weak_prompts": 1,
+   "distinct": 1,
+   "distinct_early": 0,
+   "strong_answers": 412,
+   "usable_as_target": 107,
+   "relabeled": 4,
+   "large_gain": 0,
+   "task_qualify": 0,
+   "same_task": 0,
+   "validation": 6
+  }
+ },
+ "dropped": {
+  "possible targets with the text of a rule of another engine": 1,
+  "prompts whose text also stands in a validation run, or quotes a rule of another engine": 188,
+  "large gains lost to these checks": 1
+ },
+ "checks": [
+  "every row is written by the local engine",
+  "every row is of a training setting, target and prompt of the same one",
+  "no prompt or target of a validation run in training",
+  "only prompts and targets of validation runs in validation",
+  "no prompt text of a validation run in training",
+  "no rule text or structure of a validation target in training",
+  "no answer or quoted rule with the text of a rule of another engine",
+  "no example occurs twice",
+  "relabeled: parents and targets as defined",
+  "same_task: task, parent, cost and size of the change as defined",
+  "no structure is a chosen target more often than allowed"
+ ],
+ "tokens": {
+  "train": {
+   "prompt_mean": 2995.4,
+   "answer_mean": 533.0,
+   "total_mean": 3528.4,
+   "total_p95": 4622,
+   "total_max": 5827,
+   "above_limit": 0,
+   "limit": 8192
+  },
+  "val": {
+   "prompt_mean": 3025.3,
+   "answer_mean": 500.7,
+   "total_mean": 3526.0,
+   "total_p95": 4782,
+   "total_max": 5272,
+   "above_limit": 0,
+   "limit": 8192
+  }
+ },
+ "copied": {
+  "relabeled": {
+   "examples": 500,
+   "first_parent": 0.213,
+   "either_parent": 0.243,
+   "tokens_per_answer": 560.8
+  },
+  "large_gain": {
+   "examples": 311,
+   "first_parent": 0.545,
+   "either_parent": 0.633,
+   "tokens_per_answer": 530.3
+  },
+  "same_task": {
+   "examples": 230,
+   "first_parent": 0.579,
+   "either_parent": 0.607,
+   "tokens_per_answer": 380.3
+  },
+  "validation": {
+   "examples": 109,
+   "first_parent": 0.324,
+   "either_parent": 0.411,
+   "tokens_per_answer": 499.7
+  }
+ },
+ "rules_of_other_engines_checked": 32928
+}

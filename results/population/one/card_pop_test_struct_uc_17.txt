@@ -1,0 +1,41 @@
+Task: one rule for one system. The size and the prices are fixed and are also inputs of the rule.
+
+System: a k-out-of-n system with n = 86 components of one type, one unit. It works while at most tolerated = 2 of its
+components have failed. 30 steps.
+Costs of step t are multiplied by 0.95^t.
+
+Deterioration: fatigue damage of a component grows over time and is hidden. pf is the current probability that a component has failed, given all
+actions and inspection outcomes so far. The speed of the damage growth depends on the number of steps since the last repair. When no action
+is ever taken, pf after 5, 10 and 20 steps is 7.2e-05, 0.00097, 0.0082.
+Course of a step: the requested actions are executed, the damage of the components without a repair grows by one step,
+then the outcomes of the inspections arrive and update pf. The rule sees them at the next step.
+Actions per component and step: no action, inspect, repair.
+
+Prices: inspection 0.4188; repair 20; failure F = 3396. Campaign price 3.333, paid once per step for the whole system in every step
+with at least one inspection or repair.
+An inspection returns detection or no detection. The probability of a detection grows with the damage; p_detect is its current value. After a repair
+the component returns to the damage distribution of a new component.
+
+Risk cost of a step, summed over the units: F times the increase of the failure probability of the unit in the step. When
+the new value is lower than the value at the start of the step, it is F times the new value. The outcomes of the
+inspections of the step are not yet used in this calculation. The change of the failure probability by an inspection
+outcome is not charged in any step.
+
+Quantities in money, given as inputs for every component i. I(h) is the derivative of the failure probability of the unit
+with respect to pf of component i, h steps ahead when no component of the system receives an action; p(h) is pf of
+component i h steps ahead without action; r(h) is pf h steps after a repair has taken effect. A repair takes one step. h
+is never larger than the steps left. The values are not discounted.
+- risk_next = F I(0) [p(1) - p(0)].
+- risk_wait(h) = F [I(h) p(h) - I(0) p(0)].
+- repair_gain(h) = F [I(h) (p(h) - r(h-1)) - I(0) (p(0) - r(0))]: change of the risk over h steps through a repair now, by
+  the increases alone.
+- shared_risk = F P', where P' is the present failure probability of the unit with pf of component i replaced by r(0). This
+  is what the risk cost charges, once per unit, in a step in which a repair of component i makes the failure probability of
+  the unit fall. When it does not fall in spite of the repair, shared_risk = -F I(0) (p(0) - r(0)). For one repair and
+  without discounting, the risk cost avoided by the repair is repair_gain(h) - shared_risk.
+- inspection_value(h) = sum over the outcomes o of P(o) max(0, g(o) - C) - max(0, sum over o of P(o) g(o) - C), with
+  the repair price C and g(o) = F [I(h) (p(h|o) - r(h-2)) - I(1) (p(1|o) - r(0))], the gain of a repair in the next step after
+  outcome o. It does not contain the inspection price.
+
+Objective: lowest expected total discounted cost. The report divides it by a fixed reference cost of this system, the lowest cost of five fixed rules whose
+constants were tuned for it.

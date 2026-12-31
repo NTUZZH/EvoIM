@@ -1,0 +1,20 @@
+# EvoIM-12B: supervised training on relabeled search records (scripts/finetune/build_relabeled.py): stored prompts with weak
+# parents, answered by strong rules of the same setting; edit and simplify requests, answered by the best answer to the same task
+# on the same parent; large verified gains. All answers are written by the base model itself.
+# Compared with variant_stored.yaml: other data, twice the learning rate, two epochs, validation and an
+# adapter at every half epoch. Rank, scaling, batch size, warm-up share, cosine decay to zero, seed and precision are equal.
+name: evoim12b
+objective: sft
+engines: [gemma-4-12b]
+data: sft_relabeled
+pool: all
+rank: 16
+alpha: 16
+learning_rate: 2.0e-4
+epochs: 2
+batch_size: 16
+seed: 1
+load: bf16
+memory_gib: 34.0
+adapters_per_epoch: 2
+validate_every: 1000000   # no validation inside a part; it runs before the training and at the end of every half epoch

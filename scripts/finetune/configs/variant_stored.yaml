@@ -1,0 +1,13 @@
+# Variant without relabeling: supervised training on stored answers of the base model that lowered the cost.
+name: variant_stored
+objective: sft
+engines: [gemma-4-12b]
+pool: strict
+rank: 16
+alpha: 16
+learning_rate: 1.0e-4
+epochs: 1
+batch_size: 16
+seed: 1
+load: bf16
+memory_gib: 34.0

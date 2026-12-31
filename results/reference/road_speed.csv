@@ -1,0 +1,9 @@
+setting,episodes,repetitions,episodes_per_cpu_second,fastest,slowest,share_assignment,share_rule,assignments_per_episode,table_hits_per_episode,microseconds_per_assignment,official_numpy_one_core,official_jax_gpu
+ToyExample-v2,10000,5,28215.5,28385.2,28098.8,0.095,0.132,0.2133,21.9677,15.9,12.97,142.9
+ToyExample-v2-unconstrained,10000,5,39001.3,39224.5,38560.5,0.116,0.052,0.1855,29.1752,16.2,12.97,142.9
+Cologne-v1-critical-budget,1000,5,1432.3,1442.4,622.0,0.737,0.052,30.234,12.606,17.1,1.85,142.9
+Cologne-v1,1000,5,1296.2,1302.7,1288.8,0.77,0.047,34.729,10.175,17.1,1.85,142.9
+Cologne-v1-moderate-budget,1000,5,1223.4,1249.9,1220.8,0.818,0.022,38.837,7.792,17.0,1.85,142.9
+Cologne-v1-unconstrained,1000,5,1258.6,1268.5,1255.7,0.851,0.009,40.811,7.866,16.6,1.85,142.9
+CologneBonnDusseldorf-v1,300,5,250.6,252.3,242.4,0.869,0.029,43.17666666666667,3.79,80.3,0.16,37.9
+CologneBonnDusseldorf-v1-unconstrained,300,5,233.7,234.8,221.0,0.917,0.006,49.973333333333336,0.006666666666666667,78.5,0.16,37.9

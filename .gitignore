@@ -1,0 +1,6 @@
+runs/
+third_party/
+/data/*
+!/data/finetune/
+__pycache__/
+*.pyc

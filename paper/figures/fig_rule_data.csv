@@ -1,0 +1,139 @@
+panel,quantity,system,rule,step,value
+a,"def policy(components, system):",,,,
+a,"    a, w, b, m = 3.91, 0.473, 10.2, 3.42",,,,
+a,,,,,
+a,    rank = argsort(argsort(-repair_gain)),,,,
+a,"    gain = repair_gain * exp(-rank * single_unit / max(tolerated, 1))",,,,
+a,    hurdle = (a + (1 - a) * level) * repair_price,,,,
+a,    net = gain - hurdle - w * shared_risk,,,,
+a,    repair = net > 0,,,,
+a,,,,,
+a,    value = inspection_value + 0.5 * waiting_risk,,,,
+a,    price = b * inspection_price,,,,
+a,"    collected = sum(max(value - price, 0) * ~repair)",,,,
+a,    size = n / (n + 2),,,,
+a,    open_campaign = collected > m * size * campaign_price,,,,
+a,    share = 1 - 0.5 * has_campaign_price,,,,
+a,    inspect = (value > share * price) & ~repair & open_campaign,,,,
+a,,,,,
+a,    return REPAIR * repair + INSPECT * inspect,,,,
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,1,0
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,2,0
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,3,0
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,4,0
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,5,0
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,6,0
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,7,0
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,8,0
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,9,0
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,10,100
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,11,64.4278
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,12,30.7806
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,13,35.3778
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,14,26.9417
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,15,35.3417
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,16,31.7056
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,17,31.7083
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,18,30.5333
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,19,27.8472
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,20,30.2222
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,21,28.3139
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,22,30.3056
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,23,29.5778
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,24,29.2111
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,25,27.4833
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,26,10.5722
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,27,5.21944
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,28,2.08889
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,29,0.583333
+b,"Components inspected, %",pop_test_struct_uc_15,Portable rule,30,0.180556
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,1,0
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,2,0
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,3,0
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,4,0
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,5,0
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,6,0
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,7,0
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,8,0
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,9,0
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,10,100
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,11,33.5611
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,12,21.5
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,13,14.05
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,14,39.5444
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,15,15.1639
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,16,14.3889
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,17,11.775
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,18,29.525
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,19,28.0167
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,20,18.3139
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,21,15.2528
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,22,18.5361
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,23,21.8
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,24,29.0639
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,25,23.3778
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,26,4.61944
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,27,1.61944
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,28,0.152778
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,29,0.0333333
+b,"Components inspected, %",pop_test_struct_uc_15,Hand-written rule,30,0
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,1,0
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,2,0
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,3,0
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,4,0
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,5,0
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,6,0
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,7,0
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,8,0
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,9,0
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,10,0
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,11,0.908333
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,12,2.52222
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,13,0.725
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,14,0.841667
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,15,0.955556
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,16,0.683333
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,17,0.847222
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,18,0.738889
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,19,0.802778
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,20,0.797222
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,21,0.638889
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,22,0.722222
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,23,0.738889
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,24,0.713889
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,25,0.747222
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,26,0.366667
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,27,0.266667
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,28,0.130556
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,29,0.0361111
+c,"Components repaired, %",pop_test_struct_uc_15,Portable rule,30,0.00277778
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,1,0
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,2,0
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,3,0
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,4,0
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,5,0
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,6,0
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,7,0
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,8,0
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,9,0
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,10,0
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,11,7.41944
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,12,1.08333
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,13,1.03056
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,14,0.716667
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,15,3.24167
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,16,0.813889
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,17,0.758333
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,18,0.483333
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,19,1.71389
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,20,1.76667
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,21,1.05
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,22,0.825
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,23,0.941667
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,24,1.28333
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,25,1.68611
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,26,0.658333
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,27,0.352778
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,28,0.05
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,29,0.0166667
+c,"Components repaired, %",pop_test_struct_uc_15,Hand-written rule,30,0.00277778

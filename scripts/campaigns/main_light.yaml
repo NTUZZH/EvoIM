@@ -1,0 +1,18 @@
+# Main campaign, part 1: light settings (n <= 10 and the small road network), 3 search seeds, 400 calls, same method as the
+# search study (study_gemma.yaml).
+# Not repeated here: owf_1, owf_1_per_level, owf_5_cc, struct_uc_10, struct_c_10 (runs/study/gemma, seeds 1 to 3).
+# The limits change with the load of the machine; per_run is fixed, because it decides how old the archive of a prompt is.
+runs: runs/main/gemma
+engine: configs/engines/gemma.yaml
+limits: {requests: 12, workers: 4}
+per_run: {requests: 3, workers: 1}
+memory_gb: {available: 6.0, project: 5.0, per_run: 0.65}
+jobs:
+  - settings: [owf_1_cc, owf_2, owf_2_cc, owf_2_per_level, owf_5, owf_5_per_level,
+               struct_uc_3, struct_uc_3_cc, struct_uc_5, struct_uc_5_cc, struct_uc_10_cc,
+               ToyExample-v2, ToyExample-v2-unconstrained,
+               struct_c_3, struct_c_3_cc, struct_c_5, struct_c_5_cc]
+    seeds: [1, 2, 3]
+    profile: small
+    calls: 400
+  - {settings: [struct_c_10_cc], seeds: [1, 2, 3], profile: small, calls: 400}

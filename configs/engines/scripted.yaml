@@ -1,0 +1,5 @@
+# Engine without a server for tests of the pipeline: canned rules, one answer in four is faulty.
+name: scripted
+kind: scripted
+fault_rate: 0.25
+delay_s: 0.0

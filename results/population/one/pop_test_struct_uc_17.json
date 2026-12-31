@@ -1,0 +1,52 @@
+{
+ "system": "pop_test_struct_uc_17",
+ "n": 86,
+ "best_fixed": 155.0430621277155,
+ "cost": {
+  "searched": 148.3301928953622,
+  "portable 1": 166.57001461054426,
+  "portable tuned 1": 155.03622909487106,
+  "portable 2": 161.13881909782597,
+  "portable tuned 2": 157.42308635803525,
+  "portable 3": 195.03446236859793,
+  "portable tuned 3": 153.01124865229107,
+  "R-cb tuned": 155.05259865118757
+ },
+ "se": {
+  "searched": 0.5029143691673049,
+  "portable 1": 0.6039948088084978,
+  "portable tuned 1": 0.5898636970359106,
+  "portable 2": 0.6218893464956665,
+  "portable tuned 2": 0.5777056220165215,
+  "portable 3": 1.171067687608677,
+  "portable tuned 3": 0.5174161635893763,
+  "R-cb tuned": 0.5573519399392713
+ },
+ "gap": {
+  "searched": 0.0,
+  "portable 1": 0.12296769362424494,
+  "portable tuned 1": 0.045210189972850444,
+  "portable 2": 0.08635211720852738,
+  "portable tuned 2": 0.06130170321485076,
+  "portable 3": 0.3148669098420355,
+  "portable tuned 3": 0.03155834739749227,
+  "R-cb tuned": 0.045320548868750025
+ },
+ "gap_se": {
+  "searched": 0.0,
+  "portable 1": 0.00503801335622928,
+  "portable tuned 1": 0.0050106901032495625,
+  "portable 2": 0.005099200768950315,
+  "portable tuned 2": 0.0031753000090901425,
+  "portable 3": 0.008135970405251295,
+  "portable tuned 3": 0.0043877171300912175,
+  "R-cb tuned": 0.004852074838341215
+ },
+ "calls": 400,
+ "cpu_hours": 1.383313709088055,
+ "complexity": 17,
+ "lines": 16,
+ "constants": 10,
+ "search_objective": 0.955891134959847,
+ "text": "PARAMS = {\n    # name: (value, low, high, scale)\n    \"num1\":             (0.447,   0.01, 1.0,  \"log\"),\n    \"risk_weight_next\": (0.998,   0.0,  1.0,  \"linear\"),\n    \"risk_weight_wait\": (0.241,   0.0,  1.0,  \"linear\"),\n    \"pf_penalty\":       (0.722,   0.0,  1.0,  \"linear\"),\n    \"rep_cost_mult\":    (0.689,   0.0,  1.0,  \"linear\"),\n    \"ins_cost_mult\":    (9.49,    0.0,  10.0, \"linear\"),\n    \"rep_threshold\":    (0.0337,  0.0,  0.5,  \"linear\"),\n    \"ins_threshold\":    (0.00231, 0.0,  0.1,  \"linear\"),\n    \"camp_thresh\":      (0.462,   0.0,  1.0,  \"linear\"),\n    \"urgent_mult\":      (2.92,    1.0,  5.0,  \"linear\"),\n}\n\ndef policy(assets, system, t, memory, c):\n    gain_rep = (assets[\"repair_gain_3\"] + assets[\"repair_gain_6\"] +\n                 assets[\"repair_gain_12\"] + assets[\"repair_gain_all\"]) * c[\"num1\"]\n    gain_ins = (assets[\"inspection_value_3\"] + assets[\"inspection_value_6\"] +\n                 assets[\"inspection_value_12\"] + assets[\"inspection_value_all\"]) * c[\"num1\"]\n\n    risk_score = (c[\"risk_weight_next\"] * assets[\"risk_next\"] +\n                   c[\"risk_weight_wait\"] * assets[\"risk_wait_all\"] -\n                   c[\"pf_penalty\"] * assets[\"pf\"])\n\n    net_rep = np.maximum(gain_rep + risk_score - c[\"rep_cost_mult\"] * assets[\"cost_repair\"], 0)\n    net_ins = np.maximum(gain_ins + risk_score - c[\"ins_cost_mult\"] * assets[\"cost_inspect\"], 0)\n\n    is_rep = (net_rep > net_ins) & (net_rep > 0) & (assets[\"pf\"] > c[\"rep_threshold\"])\n    is_ins = (net_ins > 0) & (~is_rep) & (assets[\"pf\"] > c[\"ins_threshold\"])\n\n    action = np.where(is_rep, 2, np.where(is_ins, 1, 0))\n\n    total_gain = system_sum(np.maximum(net_rep, net_ins))\n    worth_campaign = total_gain > (c[\"camp_thresh\"] * system[\"campaign_price\"])\n\n    urgent_rep = (net_rep > assets[\"risk_next\"] * c[\"urgent_mult\"]) & (assets[\"pf\"] > 0.5)\n\n    final_action = np.where(worth_campaign | urgent_rep, action, 0)\n\n    return final_action, assets[\"pf\"]\n"
+}

@@ -1,0 +1,39 @@
+Task: one rule, with one set of constants, for a population of systems. A rule is called for one system at a time: all
+E rows of a call belong to episodes of the same system. Systems differ in family, size, prices, deterioration speed and
+inspection quality. The rule reads the size and the prices from its inputs and must work for every n.
+The constants are tuned once on 12 training systems. The rule is then used without tuning on other systems of the
+population.
+
+Families:
+- k-out-of-n system: n = 3 to 100 components of one type, one unit. The system works while at most "tolerated" of its
+  components have failed. tolerated is 1 to 6. 30 steps.
+- Wind farm: n = 4 to 100 components, two per turbine, ordered turbine by turbine: level 0, level 1. One turbine is one
+  unit. A turbine fails when level 0, level 1 or a third level, which cannot be acted on, fails. 20 steps.
+Costs of step t are multiplied by 0.95^t.
+
+Deterioration: fatigue damage of a component grows over time and is hidden. pf is the current probability that a
+component has failed, given all actions and inspection outcomes so far. The speed of the damage growth depends on the
+number of steps since the last repair. It differs between systems by a factor of up to 2.7. In a system of average speed
+in which no action is ever taken, pf after 5, 10 and 20 steps is 0.00035, 0.004 and 0.027 (k-out-of-n), 0.0032, 0.034 and
+0.16 (wind farm, level 0), 0.00068, 0.0093 and 0.058 (wind farm, level 1).
+Course of a step: the requested actions are executed, the damage of the components without a repair grows by one step,
+then the outcomes of the inspections arrive and update pf. The rule sees them at the next step.
+Actions per component and step: no action, inspect, repair.
+
+Prices, constant over time and given as inputs:
+- Inspection, cost_inspect: k-out-of-n 0.06 to 3.2, wind farm 0.06 to 3.2 at level 0 and 0.32 to 12.6 at level 1. The
+  outcome is detection or no detection. The probability of a detection grows with the damage; p_detect is its current value.
+- Repair, cost_repair: k-out-of-n 20, wind farm 10 at level 0 and 30 at level 1. The component returns to the damage
+  distribution of a new component.
+- Campaign, campaign_price: 0 in half of the systems, 1.6 to 15.8 in the others. It is paid once per step for the whole
+  system, in every step with at least one inspection or repair (wind farm: at least one inspection or one repair at level 1).
+- Failure, cost_failure = F: k-out-of-n 3,200 to 31,600, wind farm 320 to 3,160 per turbine.
+
+Risk cost of a step, summed over the units: F times the increase of the failure probability of the unit in the step. When
+the new value is lower than the value at the start of the step, it is F times the new value. The outcomes of the
+inspections of the step are not yet used in this calculation. The change of the failure probability by an inspection
+outcome is not charged in any step.
+{quantities}
+Objective: lowest mean normalized cost. The expected total discounted cost of a system is divided by a fixed reference
+cost of this system, the lowest cost of five fixed rules whose constants were tuned for this system alone. The mean over the
+systems is the cost of the rule.

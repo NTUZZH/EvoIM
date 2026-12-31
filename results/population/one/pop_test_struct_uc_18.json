@@ -1,0 +1,52 @@
+{
+ "system": "pop_test_struct_uc_18",
+ "n": 41,
+ "best_fixed": 220.56768703159503,
+ "cost": {
+  "searched": 228.68847145590087,
+  "portable 1": 236.03771080046667,
+  "portable tuned 1": 235.18499181654383,
+  "portable 2": 250.34391388825279,
+  "portable tuned 2": 232.53009446309937,
+  "portable 3": 247.7326483026771,
+  "portable tuned 3": 230.52059439243044,
+  "R-cb tuned": 249.14348169847344
+ },
+ "se": {
+  "searched": 0.8643851554049499,
+  "portable 1": 0.974849892719331,
+  "portable tuned 1": 0.9383115784487975,
+  "portable 2": 1.1317274081463233,
+  "portable tuned 2": 0.9577480999516025,
+  "portable 3": 0.9738838771991322,
+  "portable tuned 3": 0.9123603648048265,
+  "R-cb tuned": 0.9479350774941945
+ },
+ "gap": {
+  "searched": 0.0,
+  "portable 1": 0.03213646624938409,
+  "portable tuned 1": 0.02840773004115204,
+  "portable 2": 0.09469407134730795,
+  "portable tuned 2": 0.016798498773206768,
+  "portable 3": 0.08327563136670217,
+  "portable tuned 3": 0.00801143549067297,
+  "R-cb tuned": 0.0894448684376161
+ },
+ "gap_se": {
+  "searched": 0.0,
+  "portable 1": 0.004449215330913385,
+  "portable tuned 1": 0.0045209119545296635,
+  "portable 2": 0.005073716964034155,
+  "portable tuned 2": 0.004538878211650082,
+  "portable 3": 0.004581053212391215,
+  "portable tuned 3": 0.0043981033646051755,
+  "R-cb tuned": 0.004589013766922029
+ },
+ "calls": 400,
+ "cpu_hours": 1.3696709489697219,
+ "complexity": 17,
+ "lines": 12,
+ "constants": 9,
+ "search_objective": 1.0199692500464683,
+ "text": "PARAMS = {\n    # name: (value, low, high, scale)\n    \"tau_ins\":         (0.00266, 0.001,  1000.0, \"log\"),\n    \"tau_rep\":         (9.46,    0.01,   1000.0, \"log\"),\n    \"tau_det\":         (6.43,    0.0001, 100.0,  \"log\"),\n    \"e_rep\":           (8,       0,      15,     \"int\"),\n    \"e_ins\":           (4,       0,      7,      \"int\"),\n    \"share\":           (0.394,   0.01,   1.0,    \"log\"),\n    \"period\":          (1,       1,      5,      \"int\"),\n    \"rep_gain_thresh\": (2.09,    0.0,    20.0,   \"linear\"),\n    \"risk_weight\":     (9.91,    0.0,    10.0,   \"linear\"),\n}\n\ndef policy(assets, system, t, memory, c):\n    level = assets[\"cost_failure\"] * assets[\"importance\"] * assets[\"pf\"]\n    left = system[\"steps_left\"]\n    detected = assets[\"last_outcome\"] == 1\n\n    # Use net repair gain logic to lower repair costs\n    adj_gain = assets[\"repair_gain_3\"] - assets[\"shared_risk\"] - c[\"risk_weight\"] * assets[\"risk_next\"]\n    repair_gain_cond = adj_gain > c[\"rep_gain_thresh\"] * assets[\"cost_repair\"]\n\n    repair = (detected & (level > c[\"tau_det\"] * assets[\"cost_repair\"]) & (left > c[\"e_rep\"])) | \\\n              (level > c[\"tau_rep\"] * assets[\"cost_repair\"]) | repair_gain_cond\n\n    due = (left > c[\"e_ins\"]) & (t % c[\"period\"] == 0)\n    count = max(1, c[\"share\"] * system[\"n\"])\n    inspect = top(level, count, (level > c[\"tau_ins\"] * assets[\"cost_inspect\"]) & ~repair) & due\n\n    action = np.where(repair, 2, np.where(inspect, 1, 0))\n    return action, level\n"
+}

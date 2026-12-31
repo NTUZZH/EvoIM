@@ -1,0 +1,14 @@
+# EvoIM-12B on the local server (README, section EvoIM-12B); same request settings as the base model.
+name: evoim12b
+kind: openai
+model: evoim12b
+base_url: http://127.0.0.1:8128/v1
+revision: 43c9d014b231474fa7212dbb48a762566c2b255d
+license: Apache-2.0
+quantization: fp8_per_tensor
+training_use: false
+temperature: 0.8
+top_p: 0.95
+max_tokens: 2000
+extra_body: {top_k: 64, chat_template_kwargs: {enable_thinking: false}}
+timeout_s: 180

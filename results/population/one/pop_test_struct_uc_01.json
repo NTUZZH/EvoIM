@@ -1,0 +1,52 @@
+{
+ "system": "pop_test_struct_uc_01",
+ "n": 7,
+ "best_fixed": 72.63853669152566,
+ "cost": {
+  "searched": 73.47329648424623,
+  "portable 1": 79.03918944115925,
+  "portable tuned 1": 75.23101158770238,
+  "portable 2": 78.55802485103409,
+  "portable tuned 2": 72.87783453670995,
+  "portable 3": 82.44670420846249,
+  "portable tuned 3": 72.91829183616304,
+  "R-cb tuned": 73.67473051777164
+ },
+ "se": {
+  "searched": 0.3897978150562498,
+  "portable 1": 0.39983109261786154,
+  "portable tuned 1": 0.4171470823804201,
+  "portable 2": 0.4256361337561183,
+  "portable tuned 2": 0.3573516295227948,
+  "portable 3": 0.5437293418259674,
+  "portable tuned 3": 0.3615481817802132,
+  "R-cb tuned": 0.3879764267597081
+ },
+ "gap": {
+  "searched": 0.0,
+  "portable 1": 0.07575395719595139,
+  "portable tuned 1": 0.02392318281013899,
+  "portable 2": 0.0692051209091741,
+  "portable tuned 2": -0.008104467555283096,
+  "portable 3": 0.12213155191887051,
+  "portable tuned 3": -0.007553828052375364,
+  "R-cb tuned": 0.002741595153126008
+ },
+ "gap_se": {
+  "searched": 0.0,
+  "portable 1": 0.0073182974409415685,
+  "portable tuned 1": 0.00442317666691347,
+  "portable 2": 0.0049244004860092856,
+  "portable tuned 2": 0.006682604900942807,
+  "portable 3": 0.00842884843313971,
+  "portable tuned 3": 0.006960068193362199,
+  "R-cb tuned": 0.0019250834589389955
+ },
+ "calls": 400,
+ "cpu_hours": 0.3699208083630558,
+ "complexity": 16,
+ "lines": 12,
+ "constants": 6,
+ "search_objective": 0.9969213742887748,
+ "text": "PARAMS = {\n    # name: (value, low, high, scale)\n    \"num1\":          (12,   1,   12,  \"int\"),\n    \"num2\":          (8,    1,   12,  \"int\"),\n    \"repair_mult\":   (2.12, 0.1, 5.0, \"linear\"),\n    \"inspect_mult\":  (3.9,  0.1, 5.0, \"linear\"),\n    \"campaign_mult\": (2.0,  0.5, 2.0, \"linear\"),\n    \"look_ahead\":    (12,   1,   12,  \"int\"),\n}\n\ndef policy(assets, system, t, memory, c):\n    # Select look-ahead metrics based on the look_ahead parameter\n    gain = assets[\"repair_gain_6\"] if c[\"look_ahead\"] == c[\"num1\"] else (assets[\"repair_gain_12\"] if c[\"look_ahead\"] == c[\"num2\"] else assets[\"repair_gain_all\"])\n    value = assets[\"inspection_value_6\"] if c[\"look_ahead\"] == c[\"num1\"] else (assets[\"inspection_value_12\"] if c[\"look_ahead\"] == c[\"num2\"] else assets[\"inspection_value_all\"])\n\n    # Calculate net benefits with multipliers to tune the sensitivity of actions\n    # Reduced repair_mult to decrease the cost penalty of repairs\n    net_repair = np.maximum(gain - assets[\"shared_risk\"] - c[\"repair_mult\"] * assets[\"cost_repair\"], 0)\n    net_inspect = np.where(net_repair > 0, 0, np.maximum(value - c[\"inspect_mult\"] * assets[\"cost_inspect\"], 0))\n\n    # Campaign check\n    total_benefit = system_sum(net_repair + net_inspect)\n    worth = np.where(system[\"campaign_price\"] > 0,\n                      total_benefit > c[\"campaign_mult\"] * system[\"campaign_price\"],\n                      np.ones((system[\"units\"], 1)))\n\n    action = np.where(net_repair > 0, 2, np.where(net_inspect > 0, 1, 0))\n    return np.where(worth, action, 0), assets[\"pf\"]\n"
+}

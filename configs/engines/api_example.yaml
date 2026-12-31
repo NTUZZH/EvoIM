@@ -1,0 +1,18 @@
+# Template for a paid engine. The name, the model, the address, the variable of the key, and the prices are
+# placeholders. The key is read from the environment variable, never from this file.
+# cap_usd holds for all runs that use the same ledger file.
+name: my-model
+kind: openai
+model: my-model
+base_url: https://api.example.com/v1
+api_key_env: MY_API_KEY
+training_use: false
+temperature: 0.8
+top_p: 1.0
+max_tokens: 2000
+send_seed: false
+price_input: 0.30              # USD per million tokens
+price_output: 1.20
+cap_usd: 100.0
+ledger: runs/api_ledger.jsonl
+timeout_s: 180
